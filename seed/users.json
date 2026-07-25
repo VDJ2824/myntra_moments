@@ -1,0 +1,386 @@
+[
+  {
+    "id": "user-001",
+    "name": "Demo User 1",
+    "email": "demo.user1@example.com",
+    "phone": "+91-9000000001",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$pbbVImE73yAI1Bn1UwgTQg$HoanqYQOS+eK9urZSrU19v/1ZewizZbHSGDtjqz6xCY",
+    "preferredSizes": [
+      "S",
+      "M"
+    ],
+    "preferredColours": [
+      "Black",
+      "Blue"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-001",
+        "label": "Home",
+        "recipientName": "Demo User 1",
+        "phone": "+91-9000000001",
+        "addressLine1": "11 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "postalCode": "560001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-001",
+    "createdAt": "2026-06-15T10:00:00+00:00",
+    "updatedAt": "2026-06-15T10:00:00+00:00"
+  },
+  {
+    "id": "user-002",
+    "name": "Demo User 2",
+    "email": "demo.user2@example.com",
+    "phone": "+91-9000000002",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$MBSU/X87nVZuNIPMcYVOTw$poUf8GSpyXF9PlSBkMFaCf3S7/pBDmMne/F3+1oYi5Y",
+    "preferredSizes": [
+      "M",
+      "L"
+    ],
+    "preferredColours": [
+      "Pink",
+      "Ivory"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-002",
+        "label": "Home",
+        "recipientName": "Demo User 2",
+        "phone": "+91-9000000002",
+        "addressLine1": "12 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-002",
+    "createdAt": "2026-06-16T10:00:00+00:00",
+    "updatedAt": "2026-06-16T10:00:00+00:00"
+  },
+  {
+    "id": "user-003",
+    "name": "Demo User 3",
+    "email": "demo.user3@example.com",
+    "phone": "+91-9000000003",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$7eWeu7HH4BT8HHAxwRuUgw$4mE9Ivv4W/Lonp+NpIhDYTofHy7EEQ+tigdZiC/usB4",
+    "preferredSizes": [
+      "S",
+      "M"
+    ],
+    "preferredColours": [
+      "Black",
+      "Blue"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-003",
+        "label": "Home",
+        "recipientName": "Demo User 3",
+        "phone": "+91-9000000003",
+        "addressLine1": "13 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "postalCode": "560001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-003",
+    "createdAt": "2026-06-17T10:00:00+00:00",
+    "updatedAt": "2026-06-17T10:00:00+00:00"
+  },
+  {
+    "id": "user-004",
+    "name": "Demo User 4",
+    "email": "demo.user4@example.com",
+    "phone": "+91-9000000004",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$0oWebSmQ9tvIg2lluAguPg$qnQ/8YIsbVof5I1Rzs1ZmhkHiTtVrhMCp0EVSoADzZs",
+    "preferredSizes": [
+      "M",
+      "L"
+    ],
+    "preferredColours": [
+      "Pink",
+      "Ivory"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-004",
+        "label": "Home",
+        "recipientName": "Demo User 4",
+        "phone": "+91-9000000004",
+        "addressLine1": "14 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-004",
+    "createdAt": "2026-06-18T10:00:00+00:00",
+    "updatedAt": "2026-06-18T10:00:00+00:00"
+  },
+  {
+    "id": "user-005",
+    "name": "Demo User 5",
+    "email": "demo.user5@example.com",
+    "phone": "+91-9000000005",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$BWZFQg83oNBMJxD2nA0x+Q$zo4DgEkwttzxpUmS2RRVe0d9oWZFtyhP716jIu3yA3Q",
+    "preferredSizes": [
+      "S",
+      "M"
+    ],
+    "preferredColours": [
+      "Black",
+      "Blue"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-005",
+        "label": "Home",
+        "recipientName": "Demo User 5",
+        "phone": "+91-9000000005",
+        "addressLine1": "15 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "postalCode": "560001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-005",
+    "createdAt": "2026-06-19T10:00:00+00:00",
+    "updatedAt": "2026-06-19T10:00:00+00:00"
+  },
+  {
+    "id": "user-006",
+    "name": "Demo User 6",
+    "email": "demo.user6@example.com",
+    "phone": "+91-9000000006",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$3YYxOhaQb6Q9kKuwViVffg$+nZIU5BUl/HWZPcN2kbyg871owuMegwbdYf9xt4CTU0",
+    "preferredSizes": [
+      "M",
+      "L"
+    ],
+    "preferredColours": [
+      "Pink",
+      "Ivory"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-006",
+        "label": "Home",
+        "recipientName": "Demo User 6",
+        "phone": "+91-9000000006",
+        "addressLine1": "16 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-006",
+    "createdAt": "2026-06-20T10:00:00+00:00",
+    "updatedAt": "2026-06-20T10:00:00+00:00"
+  },
+  {
+    "id": "user-007",
+    "name": "Demo User 7",
+    "email": "demo.user7@example.com",
+    "phone": "+91-9000000007",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$OPKQOdb6c2Jy7pFxEDj8qA$hiJSLPyZsMASNyVK8Az2mmE/4wF+HjmLJZY/sLQkihI",
+    "preferredSizes": [
+      "S",
+      "M"
+    ],
+    "preferredColours": [
+      "Black",
+      "Blue"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-007",
+        "label": "Home",
+        "recipientName": "Demo User 7",
+        "phone": "+91-9000000007",
+        "addressLine1": "17 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "postalCode": "560001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-007",
+    "createdAt": "2026-06-21T10:00:00+00:00",
+    "updatedAt": "2026-06-21T10:00:00+00:00"
+  },
+  {
+    "id": "user-008",
+    "name": "Demo User 8",
+    "email": "demo.user8@example.com",
+    "phone": "+91-9000000008",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$wc4i/4jN9AVKPdNDt+nVag$BjQBHHZC01ea4kuI6I8qb3Vha44Lu8w2N1haKWZYrgE",
+    "preferredSizes": [
+      "M",
+      "L"
+    ],
+    "preferredColours": [
+      "Pink",
+      "Ivory"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-008",
+        "label": "Home",
+        "recipientName": "Demo User 8",
+        "phone": "+91-9000000008",
+        "addressLine1": "18 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-008",
+    "createdAt": "2026-06-22T10:00:00+00:00",
+    "updatedAt": "2026-06-22T10:00:00+00:00"
+  },
+  {
+    "id": "user-009",
+    "name": "Demo User 9",
+    "email": "demo.user9@example.com",
+    "phone": "+91-9000000009",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$d4IrvyhJUP/YACYS/6bYnA$XX6BbN+QtRVZbgpVfLlbxe6Z5+DAZSqUlWcKyInx0NU",
+    "preferredSizes": [
+      "S",
+      "M"
+    ],
+    "preferredColours": [
+      "Black",
+      "Blue"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-009",
+        "label": "Home",
+        "recipientName": "Demo User 9",
+        "phone": "+91-9000000009",
+        "addressLine1": "19 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "postalCode": "560001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-009",
+    "createdAt": "2026-06-23T10:00:00+00:00",
+    "updatedAt": "2026-06-23T10:00:00+00:00"
+  },
+  {
+    "id": "user-010",
+    "name": "Demo User 10",
+    "email": "demo.user10@example.com",
+    "phone": "+91-9000000010",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$19DCkKpa8H6cPrSaq4aXtw$kaZQM433hvZpy/sk8Op6Bo98hjA6FXw0lR72aj40Qck",
+    "preferredSizes": [
+      "M",
+      "L"
+    ],
+    "preferredColours": [
+      "Pink",
+      "Ivory"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-010",
+        "label": "Home",
+        "recipientName": "Demo User 10",
+        "phone": "+91-9000000010",
+        "addressLine1": "20 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-010",
+    "createdAt": "2026-06-24T10:00:00+00:00",
+    "updatedAt": "2026-06-24T10:00:00+00:00"
+  },
+  {
+    "id": "user-011",
+    "name": "Demo User 11",
+    "email": "demo.user11@example.com",
+    "phone": "+91-9000000011",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$PNq2CSIjYx8akClbcXxfVQ$SIQHtCo/LRnNv3rZ7F1PMiZ44DDNPT/BCHP4j30ZNNA",
+    "preferredSizes": [
+      "S",
+      "M"
+    ],
+    "preferredColours": [
+      "Black",
+      "Blue"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-011",
+        "label": "Home",
+        "recipientName": "Demo User 11",
+        "phone": "+91-9000000011",
+        "addressLine1": "21 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "postalCode": "560001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-011",
+    "createdAt": "2026-06-25T10:00:00+00:00",
+    "updatedAt": "2026-06-25T10:00:00+00:00"
+  },
+  {
+    "id": "user-012",
+    "name": "Demo User 12",
+    "email": "demo.user12@example.com",
+    "phone": "+91-9000000012",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$0Xs/GZr0H7RD9dHtYVs8dw$7YoqicTF1kjDpricPXzjy16VouUiWOlJhudcrnPZt88",
+    "preferredSizes": [
+      "M",
+      "L"
+    ],
+    "preferredColours": [
+      "Pink",
+      "Ivory"
+    ],
+    "addresses": [
+      {
+        "id": "addr-user-012",
+        "label": "Home",
+        "recipientName": "Demo User 12",
+        "phone": "+91-9000000012",
+        "addressLine1": "22 Residency Road",
+        "addressLine2": "Near Central Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001",
+        "country": "India"
+      }
+    ],
+    "defaultAddressId": "addr-user-012",
+    "createdAt": "2026-06-26T10:00:00+00:00",
+    "updatedAt": "2026-06-26T10:00:00+00:00"
+  }
+]

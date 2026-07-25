@@ -1,0 +1,8 @@
+{
+  "name": "Myntra Moments",
+  "short_name": "Moments",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f2",
+  "theme_color": "#ff3f6c"
+}

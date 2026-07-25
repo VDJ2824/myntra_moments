@@ -1,0 +1,56 @@
+[
+  {
+    "id": "slide-festive-edit",
+    "title": "Festive Colour Stories",
+    "subtitle": "Explore radiant occasion edits built around coral drapes, statement accessories and bright celebration layers.",
+    "ctaLabel": "Start a Moment",
+    "ctaHref": "/moments",
+    "image": {
+      "url": "/images/register/festive-pulse.png",
+      "publicId": "local-homepage/slide-1",
+      "alt": "Model in a festive coral outfit with accessories",
+      "isPrimary": true,
+      "width": 1600,
+      "height": 900,
+      "format": "png",
+      "optimizedUrls": {
+        "thumbnail": "/images/register/festive-pulse.png",
+        "card": "/images/register/festive-pulse.png",
+        "hero": "/images/register/festive-pulse.png",
+        "detail": "/images/register/festive-pulse.png"
+      },
+      "thumbnailUrl": "/images/register/festive-pulse.png",
+      "cardUrl": "/images/register/festive-pulse.png",
+      "detailUrl": "/images/register/festive-pulse.png"
+    },
+    "order": 0,
+    "isActive": true
+  },
+  {
+    "id": "slide-brunch-palette",
+    "title": "Brunch-Ready Layers",
+    "subtitle": "Soft tailoring, playful colours and lightweight accessories curated for easy daytime dressing.",
+    "ctaLabel": "Browse Moments",
+    "ctaHref": "/saved-moments",
+    "image": {
+      "url": "/images/register/sunset-soiree.png",
+      "publicId": "local-homepage/slide-2",
+      "alt": "Fashion model wearing a vibrant brunch outfit",
+      "isPrimary": true,
+      "width": 1600,
+      "height": 900,
+      "format": "png",
+      "optimizedUrls": {
+        "thumbnail": "/images/register/sunset-soiree.png",
+        "card": "/images/register/sunset-soiree.png",
+        "hero": "/images/register/sunset-soiree.png",
+        "detail": "/images/register/sunset-soiree.png"
+      },
+      "thumbnailUrl": "/images/register/sunset-soiree.png",
+      "cardUrl": "/images/register/sunset-soiree.png",
+      "detailUrl": "/images/register/sunset-soiree.png"
+    },
+    "order": 1,
+    "isActive": true
+  }
+]

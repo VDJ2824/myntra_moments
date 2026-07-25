@@ -1,0 +1,45 @@
+node_modules
+dist
+coverage
+.env.local
+.pytest_cache
+__pycache__
+.venv
+server/.pytest_cache
+client/node_modules
+client/dist
+
+# OS files
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.venv/
+
+# Python/tooling caches
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+**/.pytest_cache/
+.ruff_cache/
+**/.ruff_cache/
+coverage/
+.coverage
+server/.coverage
+
+# Local/generated backups
+backend/data/backups/
+seed/backups/
+
+# Accidental nested npm install folder
+client/client/

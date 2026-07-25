@@ -1,0 +1,326 @@
+[
+  {
+    "id": "delivery-delhi-delhi",
+    "sourceCity": "Delhi",
+    "destinationCity": "Delhi",
+    "estimatedDays": 1,
+    "shippingCost": 0,
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "id": "delivery-delhi-mumbai",
+    "sourceCity": "Delhi",
+    "destinationCity": "Mumbai",
+    "estimatedDays": 3,
+    "shippingCost": 89,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-delhi-bengaluru",
+    "sourceCity": "Delhi",
+    "destinationCity": "Bengaluru",
+    "estimatedDays": 4,
+    "shippingCost": 99,
+    "priority": 4,
+    "isActive": true
+  },
+  {
+    "id": "delivery-delhi-pune",
+    "sourceCity": "Delhi",
+    "destinationCity": "Pune",
+    "estimatedDays": 5,
+    "shippingCost": 109,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-delhi-kolkata",
+    "sourceCity": "Delhi",
+    "destinationCity": "Kolkata",
+    "estimatedDays": 2,
+    "shippingCost": 119,
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "id": "delivery-delhi-chandigarh",
+    "sourceCity": "Delhi",
+    "destinationCity": "Chandigarh",
+    "estimatedDays": 3,
+    "shippingCost": 129,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-mumbai-delhi",
+    "sourceCity": "Mumbai",
+    "destinationCity": "Delhi",
+    "estimatedDays": 3,
+    "shippingCost": 94,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-mumbai-mumbai",
+    "sourceCity": "Mumbai",
+    "destinationCity": "Mumbai",
+    "estimatedDays": 1,
+    "shippingCost": 0,
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "id": "delivery-mumbai-bengaluru",
+    "sourceCity": "Mumbai",
+    "destinationCity": "Bengaluru",
+    "estimatedDays": 5,
+    "shippingCost": 114,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-mumbai-pune",
+    "sourceCity": "Mumbai",
+    "destinationCity": "Pune",
+    "estimatedDays": 2,
+    "shippingCost": 124,
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "id": "delivery-mumbai-kolkata",
+    "sourceCity": "Mumbai",
+    "destinationCity": "Kolkata",
+    "estimatedDays": 3,
+    "shippingCost": 134,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-mumbai-chandigarh",
+    "sourceCity": "Mumbai",
+    "destinationCity": "Chandigarh",
+    "estimatedDays": 4,
+    "shippingCost": 144,
+    "priority": 4,
+    "isActive": true
+  },
+  {
+    "id": "delivery-bengaluru-delhi",
+    "sourceCity": "Bengaluru",
+    "destinationCity": "Delhi",
+    "estimatedDays": 4,
+    "shippingCost": 109,
+    "priority": 4,
+    "isActive": true
+  },
+  {
+    "id": "delivery-bengaluru-mumbai",
+    "sourceCity": "Bengaluru",
+    "destinationCity": "Mumbai",
+    "estimatedDays": 5,
+    "shippingCost": 119,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-bengaluru-bengaluru",
+    "sourceCity": "Bengaluru",
+    "destinationCity": "Bengaluru",
+    "estimatedDays": 1,
+    "shippingCost": 0,
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "id": "delivery-bengaluru-pune",
+    "sourceCity": "Bengaluru",
+    "destinationCity": "Pune",
+    "estimatedDays": 3,
+    "shippingCost": 139,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-bengaluru-kolkata",
+    "sourceCity": "Bengaluru",
+    "destinationCity": "Kolkata",
+    "estimatedDays": 4,
+    "shippingCost": 149,
+    "priority": 4,
+    "isActive": true
+  },
+  {
+    "id": "delivery-bengaluru-chandigarh",
+    "sourceCity": "Bengaluru",
+    "destinationCity": "Chandigarh",
+    "estimatedDays": 5,
+    "shippingCost": 159,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-pune-delhi",
+    "sourceCity": "Pune",
+    "destinationCity": "Delhi",
+    "estimatedDays": 5,
+    "shippingCost": 124,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-pune-mumbai",
+    "sourceCity": "Pune",
+    "destinationCity": "Mumbai",
+    "estimatedDays": 2,
+    "shippingCost": 134,
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "id": "delivery-pune-bengaluru",
+    "sourceCity": "Pune",
+    "destinationCity": "Bengaluru",
+    "estimatedDays": 3,
+    "shippingCost": 144,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-pune-pune",
+    "sourceCity": "Pune",
+    "destinationCity": "Pune",
+    "estimatedDays": 1,
+    "shippingCost": 0,
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "id": "delivery-pune-kolkata",
+    "sourceCity": "Pune",
+    "destinationCity": "Kolkata",
+    "estimatedDays": 5,
+    "shippingCost": 164,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-pune-chandigarh",
+    "sourceCity": "Pune",
+    "destinationCity": "Chandigarh",
+    "estimatedDays": 2,
+    "shippingCost": 174,
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "id": "delivery-kolkata-delhi",
+    "sourceCity": "Kolkata",
+    "destinationCity": "Delhi",
+    "estimatedDays": 2,
+    "shippingCost": 139,
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "id": "delivery-kolkata-mumbai",
+    "sourceCity": "Kolkata",
+    "destinationCity": "Mumbai",
+    "estimatedDays": 3,
+    "shippingCost": 149,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-kolkata-bengaluru",
+    "sourceCity": "Kolkata",
+    "destinationCity": "Bengaluru",
+    "estimatedDays": 4,
+    "shippingCost": 159,
+    "priority": 4,
+    "isActive": true
+  },
+  {
+    "id": "delivery-kolkata-pune",
+    "sourceCity": "Kolkata",
+    "destinationCity": "Pune",
+    "estimatedDays": 5,
+    "shippingCost": 169,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-kolkata-kolkata",
+    "sourceCity": "Kolkata",
+    "destinationCity": "Kolkata",
+    "estimatedDays": 1,
+    "shippingCost": 0,
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "id": "delivery-kolkata-chandigarh",
+    "sourceCity": "Kolkata",
+    "destinationCity": "Chandigarh",
+    "estimatedDays": 3,
+    "shippingCost": 189,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-chandigarh-delhi",
+    "sourceCity": "Chandigarh",
+    "destinationCity": "Delhi",
+    "estimatedDays": 3,
+    "shippingCost": 154,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-chandigarh-mumbai",
+    "sourceCity": "Chandigarh",
+    "destinationCity": "Mumbai",
+    "estimatedDays": 4,
+    "shippingCost": 164,
+    "priority": 4,
+    "isActive": true
+  },
+  {
+    "id": "delivery-chandigarh-bengaluru",
+    "sourceCity": "Chandigarh",
+    "destinationCity": "Bengaluru",
+    "estimatedDays": 5,
+    "shippingCost": 174,
+    "priority": 5,
+    "isActive": true
+  },
+  {
+    "id": "delivery-chandigarh-pune",
+    "sourceCity": "Chandigarh",
+    "destinationCity": "Pune",
+    "estimatedDays": 2,
+    "shippingCost": 184,
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "id": "delivery-chandigarh-kolkata",
+    "sourceCity": "Chandigarh",
+    "destinationCity": "Kolkata",
+    "estimatedDays": 3,
+    "shippingCost": 194,
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "id": "delivery-chandigarh-chandigarh",
+    "sourceCity": "Chandigarh",
+    "destinationCity": "Chandigarh",
+    "estimatedDays": 1,
+    "shippingCost": 0,
+    "priority": 1,
+    "isActive": true
+  }
+]

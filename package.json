@@ -1,0 +1,20 @@
+{
+  "name": "myntra-moments",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n client,server -c \"#ff3f6c,#1e3a8a\" \"npm run dev --prefix client\" \"cd server && ../.venv/bin/python -m uvicorn app.main:app --reload\"",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "cd server && ../.venv/bin/python -m uvicorn app.main:app --reload",
+    "lint": "npm run lint --prefix client",
+    "lint:server": "cd server && ../.venv/bin/python -m ruff check .",
+    "format:check:server": "cd server && ../.venv/bin/python -m ruff format --check .",
+    "build": "npm run build --prefix client",
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "cd server && ../.venv/bin/python -m pytest",
+    "test:client": "npm run test --prefix client",
+    "docs:gemini": "cd server && ../.venv/bin/python -m app.utils.generate_gemini_docs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

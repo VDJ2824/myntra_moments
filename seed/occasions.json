@@ -1,0 +1,171 @@
+[
+  {
+    "id": "occasion-interview",
+    "name": "Interview",
+    "slug": "interview",
+    "description": "Sharp, composed formal looks with clean lines, polished finishing pieces, and reliable tailoring for a confident professional impression.",
+    "gradientStart": "#1B365D",
+    "gradientEnd": "#5C7AEA",
+    "accentColour": "#C4D7FF",
+    "heroImage": {
+      "url": "",
+      "publicId": "myntra-moments/occasions/interview/hero",
+      "alt": "Interview-ready formal outfit collection",
+      "isPrimary": true,
+      "imageStatus": "pending"
+    },
+    "supportedCategories": [
+      "Blazers",
+      "Formal Shirts",
+      "Formal Trousers",
+      "Belts",
+      "Ties",
+      "Laptop Bags",
+      "Watches",
+      "Formal Shoes"
+    ],
+    "suggestedAccessoryTypes": [
+      "Watches",
+      "Belts",
+      "Ties",
+      "Laptop Bags",
+      "Formal Shoes"
+    ],
+    "styleKeywords": [
+      "Formal",
+      "Minimalist",
+      "Elegant",
+      "Professional"
+    ],
+    "outfitTemplates": [
+      {
+        "name": "Sharp Interview Edit",
+        "requiredGroups": [
+          [
+            "Formal Shirts"
+          ],
+          [
+            "Formal Trousers"
+          ]
+        ],
+        "optionalGroups": [
+          [
+            "Blazers"
+          ],
+          [
+            "Watches"
+          ],
+          [
+            "Belts"
+          ],
+          [
+            "Ties"
+          ],
+          [
+            "Laptop Bags"
+          ],
+          [
+            "Formal Shoes"
+          ]
+        ],
+        "defaultAccessorySuggestions": [
+          "Watches",
+          "Belts"
+        ],
+        "neutralColours": [
+          "Black",
+          "White",
+          "Navy",
+          "Grey",
+          "Brown"
+        ],
+        "styleKeywords": [
+          "Formal",
+          "Minimal",
+          "Elegant"
+        ]
+      }
+    ],
+    "formalityLevel": "high",
+    "isActive": true
+  },
+  {
+    "id": "occasion-wedding",
+    "name": "Wedding",
+    "slug": "wedding",
+    "description": "Rose, gold and jewel-toned Indian wedding outfits with optional handbags, jewellery and watches.",
+    "gradientStart": "#E93D72",
+    "gradientEnd": "#D89A2B",
+    "accentColour": "#FFE2C7",
+    "heroImage": {
+      "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785001229/Ivory_Ruby_Royal_Bridal_Lehenga_%EF%B8%8F___Fairytale_Wedding_Elegance_nctvyl.jpg",
+      "publicId": "Ivory_Ruby_Royal_Bridal_Lehenga_️___Fairytale_Wedding_Elegance_nctvyl",
+      "alt": "Indian wedding fashion collection",
+      "imageStatus": "ready",
+      "width": 735,
+      "height": 1105,
+      "format": "jpg"
+    },
+    "supportedCategories": [
+      "Lehengas",
+      "Sarees",
+      "Kurta Sets",
+      "Handbags",
+      "Jewellery",
+      "Watches"
+    ],
+    "suggestedAccessoryTypes": [
+      "Handbags",
+      "Jewellery",
+      "Watches"
+    ],
+    "styleKeywords": [
+      "Elegant",
+      "Traditional",
+      "Glamorous",
+      "Festive"
+    ],
+    "outfitTemplates": [
+      {
+        "name": "Wedding Core Edit",
+        "requiredGroups": [
+          [
+            "Lehengas",
+            "Sarees",
+            "Kurta Sets"
+          ]
+        ],
+        "optionalGroups": [
+          [
+            "Handbags"
+          ],
+          [
+            "Jewellery"
+          ],
+          [
+            "Watches"
+          ]
+        ],
+        "defaultAccessorySuggestions": [
+          "Handbags",
+          "Jewellery",
+          "Watches"
+        ],
+        "neutralColours": [
+          "Gold",
+          "Silver",
+          "Beige",
+          "Ivory"
+        ],
+        "styleKeywords": [
+          "Elegant",
+          "Traditional",
+          "Glamorous",
+          "Festive"
+        ]
+      }
+    ],
+    "formalityLevel": "high",
+    "isActive": true
+  }
+]

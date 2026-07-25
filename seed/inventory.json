@@ -1,0 +1,1206 @@
+[
+  {
+    "sku": "PROD-001-PNK-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 2,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-001-PNK-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 3,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-001-PNK-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 3,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-001-PNK-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 4,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-001-PNK-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 5,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-001-PNK-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 5,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-002-MRN-S",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 5,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-002-MRN-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 6,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-002-MRN-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 7,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-002-MRN-L",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 7,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-002-MRN-XL",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 8,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-002-MRN-XL",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-003-EMR-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 8,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-003-EMR-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 9,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-003-EMR-M",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 9,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-003-EMR-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 10,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-003-EMR-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 11,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-003-EMR-XL",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 11,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-004-LAV-S",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 11,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-004-LAV-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 12,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-004-LAV-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-004-LAV-L",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 13,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-004-LAV-XL",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 14,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-004-LAV-XL",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-005-IVR-FREE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 14,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-005-IVR-FREE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 15,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-006-RED-FREE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 3,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-007-TEL-FREE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 6,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-007-TEL-FREE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 7,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-008-NVY-FREE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 9,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-009-GLD-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 12,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-009-GLD-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-009-GLD-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 13,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-009-GLD-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 14,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-009-GLD-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-009-GLD-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-010-BEG-S",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 15,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-010-BEG-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 2,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-010-BEG-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 3,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-010-BEG-L",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 3,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-010-BEG-XL",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 4,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-010-BEG-XL",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 5,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-011-WIN-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 4,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-011-WIN-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 5,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-011-WIN-M",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 5,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-011-WIN-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 6,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-011-WIN-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 7,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-011-WIN-XL",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 7,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-012-EMR-S",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 7,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-012-EMR-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 8,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-012-EMR-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-012-EMR-L",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-012-EMR-XL",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 10,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-012-EMR-XL",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 11,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-013-GLD-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 10,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-013-GLD-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 11,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-014-SLV-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 13,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-015-MRN-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 2,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-015-MRN-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 3,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-016-IVR-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 5,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-017-SLV-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 8,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-017-SLV-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-018-GLD-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 11,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-019-EMR-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 14,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-019-EMR-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-020-GLD-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 3,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-021-GLD-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 6,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-021-GLD-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 7,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-022-SLV-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-023-NVY-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 12,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-023-NVY-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 13,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-024-GLD-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-025-BLK-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 3,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-025-BLK-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 4,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-025-BLK-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 5,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-025-BLK-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 2,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-026-NVY-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 4,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-026-NVY-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 5,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-026-NVY-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 3,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-026-NVY-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 6,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-027-CHR-S",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 5,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-027-CHR-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 6,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-027-CHR-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 4,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-027-CHR-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 7,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-028-BGE-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 6,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-028-BGE-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 7,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-028-BGE-L",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 5,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-028-BGE-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 8,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-029-WHT-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 8,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-029-WHT-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-029-WHT-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 7,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-029-WHT-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 10,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-030-LBL-S",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-030-LBL-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 10,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-030-LBL-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 8,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-030-LBL-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 11,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-031-LGR-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 10,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-031-LGR-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 11,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-031-LGR-L",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-031-LGR-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 12,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-032-PNK-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 11,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-032-PNK-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 12,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-032-PNK-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 10,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-032-PNK-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 13,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-033-BLK-S",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 12,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-033-BLK-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-033-BLK-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 11,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-033-BLK-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 14,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-034-NVY-S",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-034-NVY-M",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 14,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-034-NVY-L",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 12,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-034-NVY-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-035-CHR-S",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 14,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-035-CHR-M",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 15,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-035-CHR-L",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-035-CHR-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 2,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-036-BGE-S",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 15,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-036-BGE-M",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 2,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-036-BGE-L",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 14,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-036-BGE-XL",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 3,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-037-BLK-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 3,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-037-BLK-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 4,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-038-BRN-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 5,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-038-BRN-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 6,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-039-TAN-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 7,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-039-TAN-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 8,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-040-DBR-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 9,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-040-DBR-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 10,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-041-NVY-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 11,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-041-NVY-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 12,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-042-BRG-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-042-BRG-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 14,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-043-CHR-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 15,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-043-CHR-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 2,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-044-BLK-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 3,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-044-BLK-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 4,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-045-BLK-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 5,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-045-BLK-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 6,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-046-BRN-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 7,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-046-BRN-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 8,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-047-NVY-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 9,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-047-NVY-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 10,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-048-GRY-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 11,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-048-GRY-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 12,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-049-BLK-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 13,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-049-BLK-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 14,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-050-SLV-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 15,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-050-SLV-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 2,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-051-BRN-ONE",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 3,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-051-BRN-ONE",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 4,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-052-RGL-ONE",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 5,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-052-RGL-ONE",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 6,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-053-BLK-6",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 7,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-053-BLK-7",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 8,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-053-BLK-8",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 9,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-053-BLK-9",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 10,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-053-BLK-10",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 11,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-054-BRN-6",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 12,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-054-BRN-7",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 13,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-054-BRN-8",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 14,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-054-BRN-9",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 15,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-054-BRN-10",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 2,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-055-TAN-6",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 3,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-055-TAN-7",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 4,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-055-TAN-8",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 5,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-055-TAN-9",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 6,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-055-TAN-10",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 7,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-056-BRG-6",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 8,
+    "dispatchHours": 12
+  },
+  {
+    "sku": "PROD-056-BRG-7",
+    "warehouse": "Mumbai Occasion Hub",
+    "city": "Mumbai",
+    "quantity": 9,
+    "dispatchHours": 24
+  },
+  {
+    "sku": "PROD-056-BRG-8",
+    "warehouse": "Bengaluru Celebration Store",
+    "city": "Bengaluru",
+    "quantity": 10,
+    "dispatchHours": 36
+  },
+  {
+    "sku": "PROD-056-BRG-9",
+    "warehouse": "Pune Festive Fulfilment",
+    "city": "Pune",
+    "quantity": 11,
+    "dispatchHours": 48
+  },
+  {
+    "sku": "PROD-056-BRG-10",
+    "warehouse": "Delhi Wedding Warehouse",
+    "city": "Delhi",
+    "quantity": 12,
+    "dispatchHours": 12
+  }
+]

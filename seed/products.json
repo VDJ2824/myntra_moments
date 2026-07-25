@@ -1,0 +1,4940 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Kalki Fashion Blush Pink Mirrorwork Lehenga",
+    "slug": "kalki-fashion-blush-pink-mirrorwork-lehenga",
+    "brand": "Kalki Fashion",
+    "description": "Kalki Fashion Blush Pink Mirrorwork Lehenga is curated for Indian wedding styling with blush pink tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Lehengas",
+    "subcategory": "Lehengas",
+    "gender": "Women",
+    "originalPrice": 6999,
+    "discountedPrice": 4499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "embroidered",
+      "traditional",
+      "glamorous"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Mirrorwork",
+      "Floral"
+    ],
+    "materials": [
+      "Georgette",
+      "Net"
+    ],
+    "colours": [
+      "Blush Pink"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Store with muslin cover"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-001-PNK-S",
+        "colour": "Blush Pink",
+        "colourFamily": "Pink",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-001-PNK-M",
+        "colour": "Blush Pink",
+        "colourFamily": "Pink",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-001-PNK-L",
+        "colour": "Blush Pink",
+        "colourFamily": "Pink",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-001-PNK-XL",
+        "colour": "Blush Pink",
+        "colourFamily": "Pink",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784986700/Pin_by_sardarni__dsgose.jpg",
+        "publicId": "Pin_by_sardarni__dsgose",
+        "alt": "Blush Pink Lehenga by Kalki Fashion for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 675,
+        "height": 1200,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "bridal guest",
+      "sangeet",
+      "mirrorwork",
+      "lehengas"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-002",
+    "name": "Koskii Maroon Zari Panel Lehenga",
+    "slug": "koskii-maroon-zari-panel-lehenga",
+    "brand": "Koskii",
+    "description": "Koskii Maroon Zari Panel Lehenga is curated for Indian wedding styling with maroon tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Lehengas",
+    "subcategory": "Lehengas",
+    "gender": "Women",
+    "originalPrice": 8999,
+    "discountedPrice": 5999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "regal",
+      "festive"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Zari",
+      "Panelled"
+    ],
+    "materials": [
+      "Silk Blend",
+      "Organza"
+    ],
+    "colours": [
+      "Maroon"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Avoid direct perfume"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-002-MRN-S",
+        "colour": "Maroon",
+        "colourFamily": "Red",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-002-MRN-M",
+        "colour": "Maroon",
+        "colourFamily": "Red",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-002-MRN-L",
+        "colour": "Maroon",
+        "colourFamily": "Red",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-002-MRN-XL",
+        "colour": "Maroon",
+        "colourFamily": "Red",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784987908/__13_mqqeuf.jpg",
+        "publicId": "__13_mqqeuf",
+        "alt": "Maroon Lehenga by Koskii for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "reception",
+      "zari",
+      "ceremony",
+      "lehengas"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-003",
+    "name": "Mohey Emerald Sequin Lehenga",
+    "slug": "mohey-emerald-sequin-lehenga",
+    "brand": "Mohey",
+    "description": "Mohey Emerald Sequin Lehenga is curated for Indian wedding styling with emerald green tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Lehengas",
+    "subcategory": "Lehengas",
+    "gender": "Women",
+    "originalPrice": 10999,
+    "discountedPrice": 7499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "glamorous",
+      "statement",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Sequinned",
+      "Chevron"
+    ],
+    "materials": [
+      "Velvet",
+      "Net"
+    ],
+    "colours": [
+      "Emerald Green"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Steam lightly from reverse"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-003-EMR-S",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-003-EMR-M",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-003-EMR-L",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-003-EMR-XL",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784987982/Emerald_Elegance__A_Regal_Dark_Green_Lehenga_Look_zodlgo.jpg",
+        "publicId": "Emerald_Elegance__A_Regal_Dark_Green_Lehenga_Look_zodlgo",
+        "alt": "Emerald Green Lehenga by Mohey for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "cocktail",
+      "sangeet",
+      "sequin",
+      "lehengas"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-004",
+    "name": "Aza Fashions Lavender Organza Lehenga",
+    "slug": "aza-fashions-lavender-organza-lehenga",
+    "brand": "Aza Fashions",
+    "description": "Aza Fashions Lavender Organza Lehenga is curated for Indian wedding styling with lavender tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Lehengas",
+    "subcategory": "Lehengas",
+    "gender": "Women",
+    "originalPrice": 12999,
+    "discountedPrice": 8999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "romantic",
+      "elegant",
+      "traditional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Embroidered",
+      "Butti"
+    ],
+    "materials": [
+      "Organza",
+      "Satin"
+    ],
+    "colours": [
+      "Lavender"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Fold flat after use"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-004-LAV-S",
+        "colour": "Lavender",
+        "colourFamily": "Purple",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-004-LAV-M",
+        "colour": "Lavender",
+        "colourFamily": "Purple",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-004-LAV-L",
+        "colour": "Lavender",
+        "colourFamily": "Purple",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-004-LAV-XL",
+        "colour": "Lavender",
+        "colourFamily": "Purple",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988072/I_love_levender_outfits_dtjdp9.jpg",
+        "publicId": "I_love_levender_outfits_dtjdp9",
+        "alt": "Lavender Lehenga by Aza Fashions for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 735,
+        "height": 1105,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "day wedding",
+      "pastel",
+      "organza",
+      "lehengas"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-005",
+    "name": "Biba Ivory Gold Banarasi Saree",
+    "slug": "biba-ivory-gold-banarasi-saree",
+    "brand": "Biba",
+    "description": "Biba Ivory Gold Banarasi Saree is curated for Indian wedding styling with ivory tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Sarees",
+    "subcategory": "Sarees",
+    "gender": "Women",
+    "originalPrice": 4299,
+    "discountedPrice": 2499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "elegant",
+      "minimal"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Banarasi",
+      "Woven"
+    ],
+    "materials": [
+      "Art Silk",
+      "Zari"
+    ],
+    "colours": [
+      "Ivory"
+    ],
+    "careInstructions": [
+      "Dry clean preferred",
+      "Iron on low heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-005-IVR-FREE",
+        "colour": "Ivory",
+        "colourFamily": "White",
+        "size": "FREE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988419/Cream_Organza_Saree_Sequinned_Embellished_Border_Wedding_Festive_Ethnic_Wear_wcgumv.jpg",
+        "publicId": "Cream_Organza_Saree_Sequinned_Embellished_Border_Wedding_Festive_Ethnic_Wear_wcgumv",
+        "alt": "Ivory Saree by Biba for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 980,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "banarasi",
+      "ceremony",
+      "lightweight",
+      "sarees"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-006",
+    "name": "Soch Red Woven Festive Saree",
+    "slug": "soch-red-woven-festive-saree",
+    "brand": "Soch",
+    "description": "Soch Red Woven Festive Saree is curated for Indian wedding styling with red tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Sarees",
+    "subcategory": "Sarees",
+    "gender": "Women",
+    "originalPrice": 5499,
+    "discountedPrice": 3499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "festive",
+      "classic"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Woven",
+      "Temple Border"
+    ],
+    "materials": [
+      "Silk Blend",
+      "Zari"
+    ],
+    "colours": [
+      "Red"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Keep away from moisture"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-006-RED-FREE",
+        "colour": "Red",
+        "colourFamily": "Red",
+        "size": "FREE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988474/__13_copy_2_vry9cv.jpg",
+        "publicId": "__13_copy_2_vry9cv",
+        "alt": "Red Saree by Soch for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "wedding guest",
+      "red saree",
+      "classic",
+      "sarees"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-007",
+    "name": "Nalli Teal Chiffon Embellished Saree",
+    "slug": "nalli-teal-chiffon-embellished-saree",
+    "brand": "Nalli",
+    "description": "Nalli Teal Chiffon Embellished Saree is curated for Indian wedding styling with teal tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Sarees",
+    "subcategory": "Sarees",
+    "gender": "Women",
+    "originalPrice": 7999,
+    "discountedPrice": 5499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "elegant",
+      "contemporary",
+      "soft"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Embellished",
+      "Ombre"
+    ],
+    "materials": [
+      "Chiffon",
+      "Sequin"
+    ],
+    "colours": [
+      "Teal"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Do not wring"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-007-TEL-FREE",
+        "colour": "Teal",
+        "colourFamily": "Cool",
+        "size": "FREE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988534/Buy_Teal_Blue_Crape_Silk_Embroidered_Saree_Online_-_NRF52405_-_YourDesignerWear_dgxwwe.jpg",
+        "publicId": "Buy_Teal_Blue_Crape_Silk_Embroidered_Saree_Online_-_NRF52405_-_YourDesignerWear_dgxwwe",
+        "alt": "Teal Saree by Nalli for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 600,
+        "height": 900,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "cocktail",
+      "teal",
+      "draped",
+      "sarees"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-008",
+    "name": "Suta Navy Velvet Border Saree",
+    "slug": "suta-navy-velvet-border-saree",
+    "brand": "Suta",
+    "description": "Suta Navy Velvet Border Saree is curated for Indian wedding styling with navy tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Sarees",
+    "subcategory": "Sarees",
+    "gender": "Women",
+    "originalPrice": 9499,
+    "discountedPrice": 6999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "regal",
+      "minimal",
+      "evening"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid",
+      "Velvet Border"
+    ],
+    "materials": [
+      "Crepe",
+      "Velvet"
+    ],
+    "colours": [
+      "Navy"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Steam gently"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-008-NVY-FREE",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "FREE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784986700/Saree_ideas_jin6uc.jpg",
+        "publicId": "Saree_ideas_jin6uc",
+        "alt": "Navy Saree by Suta for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1308,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "reception",
+      "navy",
+      "evening",
+      "sarees"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-009",
+    "name": "Libas Gold Printed Kurta Set",
+    "slug": "libas-gold-printed-kurta-set",
+    "brand": "Libas",
+    "description": "Libas Gold Printed Kurta Set is curated for Indian wedding styling with gold tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Kurta Sets",
+    "subcategory": "Kurta Sets",
+    "gender": "Women",
+    "originalPrice": 3999,
+    "discountedPrice": 2799,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "comfortable",
+      "festive"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Block Print",
+      "Foil"
+    ],
+    "materials": [
+      "Cotton Silk",
+      "Viscose"
+    ],
+    "colours": [
+      "Gold"
+    ],
+    "careInstructions": [
+      "Gentle hand wash",
+      "Dry in shade"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-009-GLD-S",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-009-GLD-M",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-009-GLD-L",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-009-GLD-XL",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988583/Golden_Noor_Embroidered_Sharara_Set_Champagne_Elegance_Sharara_Ensemble_ahmpdo.jpg",
+        "publicId": "Golden_Noor_Embroidered_Sharara_Set_Champagne_Elegance_Sharara_Ensemble_ahmpdo",
+        "alt": "Gold Kurta Set by Libas for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "haldi",
+      "mehendi",
+      "comfortable",
+      "kurta sets"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-010",
+    "name": "Aurelia Beige Embroidered Kurta Set",
+    "slug": "aurelia-beige-embroidered-kurta-set",
+    "brand": "Aurelia",
+    "description": "Aurelia Beige Embroidered Kurta Set is curated for Indian wedding styling with beige tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Kurta Sets",
+    "subcategory": "Kurta Sets",
+    "gender": "Women",
+    "originalPrice": 5499,
+    "discountedPrice": 3999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "elegant",
+      "minimal",
+      "traditional"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Embroidered",
+      "Paisley"
+    ],
+    "materials": [
+      "Chanderi",
+      "Cotton Lining"
+    ],
+    "colours": [
+      "Beige"
+    ],
+    "careInstructions": [
+      "Dry clean preferred",
+      "Iron inside out"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-010-BEG-S",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-010-BEG-M",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-010-BEG-L",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-010-BEG-XL",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988647/pakistani_fenci_dress_pv7qom.jpg",
+        "publicId": "pakistani_fenci_dress_pv7qom",
+        "alt": "Beige Kurta Set by Aurelia for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "day function",
+      "beige",
+      "embroidered",
+      "kurta sets"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-011",
+    "name": "Indya Wine Silk Blend Kurta Set",
+    "slug": "indya-wine-silk-blend-kurta-set",
+    "brand": "Indya",
+    "description": "Indya Wine Silk Blend Kurta Set is curated for Indian wedding styling with wine tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Kurta Sets",
+    "subcategory": "Kurta Sets",
+    "gender": "Women",
+    "originalPrice": 7499,
+    "discountedPrice": 5499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "regal",
+      "traditional",
+      "polished"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Jacquard",
+      "Butti"
+    ],
+    "materials": [
+      "Silk Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Wine"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Store folded"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-011-WIN-S",
+        "colour": "Wine",
+        "colourFamily": "Red",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-011-WIN-M",
+        "colour": "Wine",
+        "colourFamily": "Red",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-011-WIN-L",
+        "colour": "Wine",
+        "colourFamily": "Red",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-011-WIN-XL",
+        "colour": "Wine",
+        "colourFamily": "Red",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988701/Elegant_Wine_Purple_Suit_Set_lvuwcj.jpg",
+        "publicId": "Elegant_Wine_Purple_Suit_Set_lvuwcj",
+        "alt": "Wine Kurta Set by Indya for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 735,
+        "height": 1105,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "family ceremony",
+      "wine",
+      "jacquard",
+      "kurta sets"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-012",
+    "name": "House of Pataudi Emerald Angrakha Kurta Set",
+    "slug": "house-of-pataudi-emerald-angrakha-kurta-set",
+    "brand": "House of Pataudi",
+    "description": "House of Pataudi Emerald Angrakha Kurta Set is curated for Indian wedding styling with emerald green tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Kurta Sets",
+    "subcategory": "Kurta Sets",
+    "gender": "Women",
+    "originalPrice": 8499,
+    "discountedPrice": 6499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "statement",
+      "comfortable"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Angrakha",
+      "Printed"
+    ],
+    "materials": [
+      "Viscose Silk",
+      "Cotton"
+    ],
+    "colours": [
+      "Emerald Green"
+    ],
+    "careInstructions": [
+      "Dry clean preferred",
+      "Avoid bleach"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-012-EMR-S",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-012-EMR-M",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-012-EMR-L",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-012-EMR-XL",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988745/Emerald_Green_Gold_Embroidered_Dhoti_Suit___Luxury_Ethnic_Wear_elid5h.jpg",
+        "publicId": "Emerald_Green_Gold_Embroidered_Dhoti_Suit___Luxury_Ethnic_Wear_elid5h",
+        "alt": "Emerald Green Kurta Set by House of Pataudi for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1308,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "mehendi",
+      "green",
+      "angrakha",
+      "kurta sets"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-013",
+    "name": "Kalki Fashion Gold Potli Handbag",
+    "slug": "kalki-fashion-gold-potli-handbag",
+    "brand": "Kalki Fashion",
+    "description": "Kalki Fashion Gold Potli Handbag is curated for Indian wedding styling with gold tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Handbags",
+    "subcategory": "Potli Bags",
+    "gender": "Women",
+    "originalPrice": 1299,
+    "discountedPrice": 799,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "compact",
+      "festive"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Embroidered",
+      "Drawstring"
+    ],
+    "materials": [
+      "Brocade",
+      "Beads"
+    ],
+    "colours": [
+      "Gold"
+    ],
+    "careInstructions": [
+      "Spot clean only",
+      "Store stuffed"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-013-GLD-ONE",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988888/Bridal_crystal_Clutch_Luxury_Gold_Evening_Bag_Rhinestone_Wedding_Purse_ulcapd.jpg",
+        "publicId": "Bridal_crystal_Clutch_Luxury_Gold_Evening_Bag_Rhinestone_Wedding_Purse_ulcapd",
+        "alt": "Gold Handbag by Kalki Fashion for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "potli",
+      "gold bag",
+      "accessory",
+      "handbags"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-014",
+    "name": "Koskii Silver Beaded Clutch",
+    "slug": "koskii-silver-beaded-clutch",
+    "brand": "Koskii",
+    "description": "Koskii Silver Beaded Clutch is curated for Indian wedding styling with silver tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Handbags",
+    "subcategory": "Clutches",
+    "gender": "Women",
+    "originalPrice": 1799,
+    "discountedPrice": 1199,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "glamorous",
+      "evening",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Beaded",
+      "Geometric"
+    ],
+    "materials": [
+      "Satin",
+      "Glass Beads"
+    ],
+    "colours": [
+      "Silver"
+    ],
+    "careInstructions": [
+      "Spot clean only",
+      "Keep in dust bag"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-014-SLV-ONE",
+        "colour": "Silver",
+        "colourFamily": "Silver",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784989874/Silver_Embellished_Evening_Bag___Color__Silver___Size__Os_s3xm88.jpg",
+        "publicId": "Silver_Embellished_Evening_Bag___Color__Silver___Size__Os_s3xm88",
+        "alt": "Silver Handbag by Koskii for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 981,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "clutch",
+      "silver",
+      "reception",
+      "handbags"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-015",
+    "name": "Mohey Maroon Velvet Box Bag",
+    "slug": "mohey-maroon-velvet-box-bag",
+    "brand": "Mohey",
+    "description": "Mohey Maroon Velvet Box Bag is curated for Indian wedding styling with maroon tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Handbags",
+    "subcategory": "Box Bags",
+    "gender": "Women",
+    "originalPrice": 2799,
+    "discountedPrice": 1799,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "regal",
+      "statement",
+      "traditional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Velvet",
+      "Embellished"
+    ],
+    "materials": [
+      "Velvet",
+      "Metal Frame"
+    ],
+    "colours": [
+      "Maroon"
+    ],
+    "careInstructions": [
+      "Spot clean only",
+      "Avoid crushing"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-015-MRN-ONE",
+        "colour": "Maroon",
+        "colourFamily": "Red",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784989949/Maroon_Velvet_Bridal_Clutch_Purse_with_Crystal_Floral_Embellishment_Rose_Clasp_rxuxkg.jpg",
+        "publicId": "Maroon_Velvet_Bridal_Clutch_Purse_with_Crystal_Floral_Embellishment_Rose_Clasp_rxuxkg",
+        "alt": "Maroon Handbag by Mohey for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 735,
+        "height": 588,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "box bag",
+      "maroon",
+      "statement",
+      "handbags"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-016",
+    "name": "Aza Fashions Ivory Pearl Handle Bag",
+    "slug": "aza-fashions-ivory-pearl-handle-bag",
+    "brand": "Aza Fashions",
+    "description": "Aza Fashions Ivory Pearl Handle Bag is curated for Indian wedding styling with ivory tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Handbags",
+    "subcategory": "Handle Bags",
+    "gender": "Women",
+    "originalPrice": 3499,
+    "discountedPrice": 2499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "elegant",
+      "romantic",
+      "minimal"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Pearl",
+      "Quilted"
+    ],
+    "materials": [
+      "Faux Leather",
+      "Pearl"
+    ],
+    "colours": [
+      "Ivory"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Store in dust bag"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-016-IVR-ONE",
+        "colour": "Ivory",
+        "colourFamily": "White",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990020/Ivory_Floral_Embellished_Bridal_Clutch_Purse_with_Pearl_Crystal_Detailing_xn3sah.jpg",
+        "publicId": "Ivory_Floral_Embellished_Bridal_Clutch_Purse_with_Pearl_Crystal_Detailing_xn3sah",
+        "alt": "Ivory Handbag by Aza Fashions for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 735,
+        "height": 588,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "pearl bag",
+      "ivory",
+      "minimal",
+      "handbags"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-017",
+    "name": "Biba Silver Kundan Choker",
+    "slug": "biba-silver-kundan-choker",
+    "brand": "Biba",
+    "description": "Biba Silver Kundan Choker is curated for Indian wedding styling with silver tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Jewellery",
+    "subcategory": "Necklaces",
+    "gender": "Women",
+    "originalPrice": 1299,
+    "discountedPrice": 699,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "elegant",
+      "ornate"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Kundan",
+      "Choker"
+    ],
+    "materials": [
+      "Alloy",
+      "Glass Stone"
+    ],
+    "colours": [
+      "Silver"
+    ],
+    "careInstructions": [
+      "Wipe after use",
+      "Keep away from water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-017-SLV-ONE",
+        "colour": "Silver",
+        "colourFamily": "Silver",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990091/Diamond_jewelry_fymhyc.jpg",
+        "publicId": "Diamond_jewelry_fymhyc",
+        "alt": "Silver Jewellery by Biba for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 735,
+        "height": 920,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "kundan",
+      "choker",
+      "necklace",
+      "jewellery"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-018",
+    "name": "Soch Gold Jhumka Set",
+    "slug": "soch-gold-jhumka-set",
+    "brand": "Soch",
+    "description": "Soch Gold Jhumka Set is curated for Indian wedding styling with gold tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Jewellery",
+    "subcategory": "Earrings",
+    "gender": "Women",
+    "originalPrice": 1699,
+    "discountedPrice": 999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "traditional",
+      "festive",
+      "classic"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Jhumka",
+      "Filigree"
+    ],
+    "materials": [
+      "Brass",
+      "Pearl Beads"
+    ],
+    "colours": [
+      "Gold"
+    ],
+    "careInstructions": [
+      "Store separately",
+      "Avoid perfume contact"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-018-GLD-ONE",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990141/Mehnaaz_Pearl_Drop_Necklace_Set_-_Champagne_hxa7ad.jpg",
+        "publicId": "Mehnaaz_Pearl_Drop_Necklace_Set_-_Champagne_hxa7ad",
+        "alt": "Gold Jewellery by Soch for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 981,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "jhumka",
+      "earrings",
+      "gold",
+      "jewellery"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-019",
+    "name": "Kalki Fashion Emerald Polki Necklace Set",
+    "slug": "kalki-fashion-emerald-polki-necklace-set",
+    "brand": "Kalki Fashion",
+    "description": "Kalki Fashion Emerald Polki Necklace Set is curated for Indian wedding styling with emerald green tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Jewellery",
+    "subcategory": "Necklace Sets",
+    "gender": "Women",
+    "originalPrice": 2999,
+    "discountedPrice": 1799,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "regal",
+      "statement",
+      "traditional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Polki",
+      "Stone Studded"
+    ],
+    "materials": [
+      "Alloy",
+      "Synthetic Stones"
+    ],
+    "colours": [
+      "Emerald Green"
+    ],
+    "careInstructions": [
+      "Wipe with dry cloth",
+      "Keep in box"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-019-EMR-ONE",
+        "colour": "Emerald Green",
+        "colourFamily": "Green",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990189/Luxury_Green_Bridal_Jewelry_Set_for_Wedding___Emerald_Gold_Necklace_Design_lpn8mw.jpg",
+        "publicId": "Luxury_Green_Bridal_Jewelry_Set_for_Wedding___Emerald_Gold_Necklace_Design_lpn8mw",
+        "alt": "Emerald Green Jewellery by Kalki Fashion for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 735,
+        "height": 919,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "polki",
+      "emerald",
+      "statement",
+      "jewellery"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-020",
+    "name": "Koskii Rose Gold Bridal Bracelet Stack",
+    "slug": "koskii-rose-gold-bridal-bracelet-stack",
+    "brand": "Koskii",
+    "description": "Koskii Rose Gold Bridal Bracelet Stack is curated for Indian wedding styling with gold tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Jewellery",
+    "subcategory": "Bracelets",
+    "gender": "Women",
+    "originalPrice": 4499,
+    "discountedPrice": 2999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "glamorous",
+      "romantic",
+      "bridal"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Crystal",
+      "Stacked"
+    ],
+    "materials": [
+      "Alloy",
+      "Crystal"
+    ],
+    "colours": [
+      "Gold"
+    ],
+    "careInstructions": [
+      "Avoid water",
+      "Store flat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-020-GLD-ONE",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990305/__13_copy_3_kzfltz.jpg",
+        "publicId": "__13_copy_3_kzfltz",
+        "alt": "Gold Jewellery by Koskii for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 720,
+        "height": 1280,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "bracelet",
+      "rose gold",
+      "bridal",
+      "jewellery"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-021",
+    "name": "Mohey Gold Slim Dial Watch",
+    "slug": "mohey-gold-slim-dial-watch",
+    "brand": "Mohey",
+    "description": "Mohey Gold Slim Dial Watch is curated for Indian wedding styling with gold tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Women",
+    "originalPrice": 1799,
+    "discountedPrice": 999,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "minimal",
+      "elegant",
+      "polished"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Slim Dial",
+      "Metal Strap"
+    ],
+    "materials": [
+      "Stainless Steel",
+      "Alloy"
+    ],
+    "colours": [
+      "Gold"
+    ],
+    "careInstructions": [
+      "Wipe with dry cloth",
+      "Avoid prolonged water exposure"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-021-GLD-ONE",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990401/WhatsApp_-_91_7043457060___How_To_Order__-_Take_A_Screenshot_of_The_Product_-_Send_It_On_WhatsApp_-_91_7043457060_-_Get_It_Delivered_To_Your_Doorstep_twsnwj.jpg",
+        "publicId": "WhatsApp_-_91_7043457060___How_To_Order__-_Take_A_Screenshot_of_The_Product_-_Send_It_On_WhatsApp_-_91_7043457060_-_Get_It_Delivered_To_Your_Doorstep_twsnwj",
+        "alt": "Gold Watch by Mohey for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 982,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "gold",
+      "minimal",
+      "watches"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-022",
+    "name": "Aza Fashions Silver Pearl Strap Watch",
+    "slug": "aza-fashions-silver-pearl-strap-watch",
+    "brand": "Aza Fashions",
+    "description": "Aza Fashions Silver Pearl Strap Watch is curated for Indian wedding styling with silver tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Women",
+    "originalPrice": 2499,
+    "discountedPrice": 1499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "elegant",
+      "romantic",
+      "classic"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Pearl Dial",
+      "Bracelet Strap"
+    ],
+    "materials": [
+      "Stainless Steel",
+      "Pearl Finish"
+    ],
+    "colours": [
+      "Silver"
+    ],
+    "careInstructions": [
+      "Clean with microfiber cloth",
+      "Store separately"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-022-SLV-ONE",
+        "colour": "Silver",
+        "colourFamily": "Silver",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990444/Silver_Watch_and_Heart_Bracelet_Set_Roman_Numeral_Dial_Quartz_Jewelry_-_Etsy_xgzsvo.jpg",
+        "publicId": "Silver_Watch_and_Heart_Bracelet_Set_Roman_Numeral_Dial_Quartz_Jewelry_-_Etsy_xgzsvo",
+        "alt": "Silver Watch by Aza Fashions for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 893,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "silver",
+      "pearl",
+      "watches"
+    ],
+    "averageRating": 4.5,
+    "ratingCount": 2,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-023",
+    "name": "Indya Navy Jewel Bezel Watch",
+    "slug": "indya-navy-jewel-bezel-watch",
+    "brand": "Indya",
+    "description": "Indya Navy Jewel Bezel Watch is curated for Indian wedding styling with navy tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Women",
+    "originalPrice": 3999,
+    "discountedPrice": 2499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "statement",
+      "evening",
+      "polished"
+    ],
+    "formalityLevel": "semi-formal",
+    "patterns": [
+      "Jewel Bezel",
+      "Leather Strap"
+    ],
+    "materials": [
+      "Leather",
+      "Stainless Steel"
+    ],
+    "colours": [
+      "Navy"
+    ],
+    "careInstructions": [
+      "Avoid moisture",
+      "Wipe after use"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-023-NVY-ONE",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990553/Luxury_Rose_Gold_Women_s_Watch_with_Royal_Blue_Dial_nekegz.jpg",
+        "publicId": "Luxury_Rose_Gold_Women_s_Watch_with_Royal_Blue_Dial_nekegz",
+        "alt": "Navy Watch by Indya for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 736,
+        "height": 1104,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "navy",
+      "evening",
+      "watches"
+    ],
+    "averageRating": 4.67,
+    "ratingCount": 3,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-024",
+    "name": "House of Pataudi Rose Gold Mesh Watch",
+    "slug": "house-of-pataudi-rose-gold-mesh-watch",
+    "brand": "House of Pataudi",
+    "description": "House of Pataudi Rose Gold Mesh Watch is curated for Indian wedding styling with gold tones, occasion-ready materials, and catalogue metadata that supports budget-aware Myntra Moments recommendations.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Women",
+    "originalPrice": 5499,
+    "discountedPrice": 3499,
+    "occasions": [
+      "Wedding"
+    ],
+    "occasionSlugs": [
+      "wedding"
+    ],
+    "styles": [
+      "glamorous",
+      "modern",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Mesh Strap",
+      "Crystal Index"
+    ],
+    "materials": [
+      "Stainless Steel",
+      "Crystal"
+    ],
+    "colours": [
+      "Gold"
+    ],
+    "careInstructions": [
+      "Wipe gently",
+      "Avoid perfume contact"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-024-GLD-ONE",
+        "colour": "Gold",
+        "colourFamily": "Gold",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990356/Roupas_Femininas_Masculinas_Loja_de_Moda_Online_n9apeb.jpg",
+        "publicId": "Roupas_Femininas_Masculinas_Loja_de_Moda_Online_n9apeb",
+        "alt": "Gold Watch by House of Pataudi for Indian wedding occasions",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 720,
+        "height": 959,
+        "format": "jpg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "rose gold",
+      "modern",
+      "watches"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-025",
+    "name": "Van Heusen Black Formal Blazer",
+    "slug": "van-heusen-black-formal-blazer",
+    "brand": "Van Heusen",
+    "description": "Tailored black formal blazer with single-breasted closure and notch lapels, designed for wedding receptions and formal ceremonies.",
+    "category": "Blazers",
+    "subcategory": "Formal Blazers",
+    "gender": "Men",
+    "originalPrice": 5999,
+    "discountedPrice": 3999,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "tailored",
+      "classic"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Polyester Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Steam iron recommended"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-025-BLK-S",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-025-BLK-M",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-025-BLK-L",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-025-BLK-XL",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-025-main_ohtrpo.webp",
+        "publicId": "prod-025-main_ohtrpo",
+        "alt": "Van Heusen Black Formal Blazer",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 756,
+        "height": 1100,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-025-main_ohtrpo",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-025-main_ohtrpo",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-025-main_ohtrpo",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-025-main_ohtrpo"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-025-main_ohtrpo",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-025-main_ohtrpo",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-025-main_ohtrpo"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "blazer",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-026",
+    "name": "Van Heusen Navy Formal Blazer",
+    "slug": "van-heusen-navy-formal-blazer",
+    "brand": "Van Heusen",
+    "description": "Navy blue single-breasted formal blazer with notch lapels, suitable for wedding guest attire and evening functions.",
+    "category": "Blazers",
+    "subcategory": "Formal Blazers",
+    "gender": "Men",
+    "originalPrice": 6499,
+    "discountedPrice": 4299,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "tailored",
+      "classic"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Polyester Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Navy"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Steam iron recommended"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-026-NVY-S",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-026-NVY-M",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-026-NVY-L",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-026-NVY-XL",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-026-main_b7euae.webp",
+        "publicId": "prod-026-main_b7euae",
+        "alt": "Van Heusen Navy Formal Blazer",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 903,
+        "height": 1200,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-026-main_b7euae",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-026-main_b7euae",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-026-main_b7euae",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-026-main_b7euae"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-026-main_b7euae",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-026-main_b7euae",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-026-main_b7euae"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "blazer",
+      "navy",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-027",
+    "name": "Arrow Charcoal Grey Blazer",
+    "slug": "arrow-charcoal-grey-blazer",
+    "brand": "Arrow",
+    "description": "Charcoal grey blazer with a sharp tailored fit, ideal for reception parties and formal wedding events.",
+    "category": "Blazers",
+    "subcategory": "Formal Blazers",
+    "gender": "Men",
+    "originalPrice": 6999,
+    "discountedPrice": 4799,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "tailored",
+      "sleek"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Polyester Blend",
+      "Viscose"
+    ],
+    "colours": [
+      "Charcoal Grey"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Steam iron recommended"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-027-CHR-S",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-027-CHR-M",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-027-CHR-L",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-027-CHR-XL",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012155/prod-027-main_zxkgoe.webp",
+        "publicId": "prod-027-main_zxkgoe",
+        "alt": "Arrow Charcoal Grey Blazer",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 974,
+        "height": 1200,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-027-main_zxkgoe",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-027-main_zxkgoe",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-027-main_zxkgoe",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-027-main_zxkgoe"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-027-main_zxkgoe",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-027-main_zxkgoe",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-027-main_zxkgoe"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "blazer",
+      "charcoal",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-028",
+    "name": "Allen Solly Beige Formal Blazer",
+    "slug": "allen-solly-beige-formal-blazer",
+    "brand": "Allen Solly",
+    "description": "Beige single-breasted blazer with a modern slim fit, suitable for day weddings and elegant ceremonies.",
+    "category": "Blazers",
+    "subcategory": "Formal Blazers",
+    "gender": "Men",
+    "originalPrice": 7499,
+    "discountedPrice": 4999,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "tailored",
+      "modern"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Polyester Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Beige"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Steam iron recommended"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-028-BGE-S",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-028-BGE-M",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-028-BGE-L",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-028-BGE-XL",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012155/prod-028-main_znkpi4.jpg",
+        "publicId": "prod-028-main_znkpi4",
+        "alt": "Allen Solly Beige Formal Blazer",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 500,
+        "height": 500,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-028-main_znkpi4",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-028-main_znkpi4",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-028-main_znkpi4",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-028-main_znkpi4"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-028-main_znkpi4",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-028-main_znkpi4",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-028-main_znkpi4"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "blazer",
+      "beige",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-029",
+    "name": "Van Heusen White Formal Shirt",
+    "slug": "van-heusen-white-formal-shirt",
+    "brand": "Van Heusen",
+    "description": "Classic white formal shirt with a spread collar and crisp finish, ideal for wedding ceremonies and receptions.",
+    "category": "Formal Shirts",
+    "subcategory": "Formal Shirts",
+    "gender": "Men",
+    "originalPrice": 2499,
+    "discountedPrice": 1599,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "crisp"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton",
+      "Polyester Blend"
+    ],
+    "colours": [
+      "White"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-029-WHT-S",
+        "colour": "White",
+        "colourFamily": "White",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-029-WHT-M",
+        "colour": "White",
+        "colourFamily": "White",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-029-WHT-L",
+        "colour": "White",
+        "colourFamily": "White",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-029-WHT-XL",
+        "colour": "White",
+        "colourFamily": "White",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012156/prod-029-main_tz7wou.webp",
+        "publicId": "prod-029-main_tz7wou",
+        "alt": "Van Heusen White Formal Shirt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 802,
+        "height": 1200,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-029-main_tz7wou",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-029-main_tz7wou",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-029-main_tz7wou",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-029-main_tz7wou"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-029-main_tz7wou",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-029-main_tz7wou",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-029-main_tz7wou"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shirt",
+      "white",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-030",
+    "name": "Van Heusen Light Blue Formal Shirt",
+    "slug": "van-heusen-light-blue-formal-shirt",
+    "brand": "Van Heusen",
+    "description": "Light blue formal shirt with a classic collar and smooth finish, perfect for day weddings.",
+    "category": "Formal Shirts",
+    "subcategory": "Formal Shirts",
+    "gender": "Men",
+    "originalPrice": 2699,
+    "discountedPrice": 1799,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "crisp"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton",
+      "Polyester Blend"
+    ],
+    "colours": [
+      "Light Blue"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-030-LBL-S",
+        "colour": "Light Blue",
+        "colourFamily": "Blue",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-030-LBL-M",
+        "colour": "Light Blue",
+        "colourFamily": "Blue",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-030-LBL-L",
+        "colour": "Light Blue",
+        "colourFamily": "Blue",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-030-LBL-XL",
+        "colour": "Light Blue",
+        "colourFamily": "Blue",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012156/prod-030-main_xberzf.jpg",
+        "publicId": "prod-030-main_xberzf",
+        "alt": "Van Heusen Light Blue Formal Shirt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 356,
+        "height": 312,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-030-main_xberzf",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-030-main_xberzf",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-030-main_xberzf",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-030-main_xberzf"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-030-main_xberzf",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-030-main_xberzf",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-030-main_xberzf"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shirt",
+      "light-blue",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-031",
+    "name": "Arrow Light Grey Formal Shirt",
+    "slug": "arrow-light-grey-formal-shirt",
+    "brand": "Arrow",
+    "description": "Light grey formal shirt with a spread collar and tailored fit, ideal for evening wedding events.",
+    "category": "Formal Shirts",
+    "subcategory": "Formal Shirts",
+    "gender": "Men",
+    "originalPrice": 2899,
+    "discountedPrice": 1899,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "tailored",
+      "crisp"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton",
+      "Polyester Blend"
+    ],
+    "colours": [
+      "Light Grey"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-031-LGR-S",
+        "colour": "Light Grey",
+        "colourFamily": "Grey",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-031-LGR-M",
+        "colour": "Light Grey",
+        "colourFamily": "Grey",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-031-LGR-L",
+        "colour": "Light Grey",
+        "colourFamily": "Grey",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-031-LGR-XL",
+        "colour": "Light Grey",
+        "colourFamily": "Grey",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012156/prod-031-main_ubs2ov.jpg",
+        "publicId": "prod-031-main_ubs2ov",
+        "alt": "Arrow Light Grey Formal Shirt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 679,
+        "height": 679,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-031-main_ubs2ov",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-031-main_ubs2ov",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-031-main_ubs2ov",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-031-main_ubs2ov"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-031-main_ubs2ov",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-031-main_ubs2ov",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-031-main_ubs2ov"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shirt",
+      "light-grey",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-032",
+    "name": "Van Heusen Pale Pink Formal Shirt",
+    "slug": "van-heusen-pale-pink-formal-shirt",
+    "brand": "Van Heusen",
+    "description": "Pale pink formal shirt with a classic collar and soft finish, ideal for wedding celebrations and receptions.",
+    "category": "Formal Shirts",
+    "subcategory": "Formal Shirts",
+    "gender": "Men",
+    "originalPrice": 2699,
+    "discountedPrice": 1699,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "crisp"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton",
+      "Polyester Blend"
+    ],
+    "colours": [
+      "Pale Pink"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-032-PNK-S",
+        "colour": "Pale Pink",
+        "colourFamily": "Pink",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-032-PNK-M",
+        "colour": "Pale Pink",
+        "colourFamily": "Pink",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-032-PNK-L",
+        "colour": "Pale Pink",
+        "colourFamily": "Pink",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-032-PNK-XL",
+        "colour": "Pale Pink",
+        "colourFamily": "Pink",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012157/prod-032-main_jn41lx.webp",
+        "publicId": "prod-032-main_jn41lx",
+        "alt": "Van Heusen Pale Pink Formal Shirt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 191,
+        "height": 143,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-032-main_jn41lx",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-032-main_jn41lx",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-032-main_jn41lx",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-032-main_jn41lx"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-032-main_jn41lx",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-032-main_jn41lx",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-032-main_jn41lx"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shirt",
+      "pale-pink",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-033",
+    "name": "Van Heusen Black Formal Trousers",
+    "slug": "van-heusen-black-formal-trousers",
+    "brand": "Van Heusen",
+    "description": "Classic black formal trousers with a straight leg fit, ideal for wedding ceremonies and formal events.",
+    "category": "Formal Trousers",
+    "subcategory": "Formal Trousers",
+    "gender": "Men",
+    "originalPrice": 3499,
+    "discountedPrice": 2299,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "straight"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-033-BLK-S",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-033-BLK-M",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-033-BLK-L",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-033-BLK-XL",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012157/prod-033-main_h4cuh7.webp",
+        "publicId": "prod-033-main_h4cuh7",
+        "alt": "Van Heusen Black Formal Trousers",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 176,
+        "height": 143,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-033-main_h4cuh7",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-033-main_h4cuh7",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-033-main_h4cuh7",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-033-main_h4cuh7"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-033-main_h4cuh7",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-033-main_h4cuh7",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-033-main_h4cuh7"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "trousers",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-034",
+    "name": "Van Heusen Navy Formal Trousers",
+    "slug": "van-heusen-navy-formal-trousers",
+    "brand": "Van Heusen",
+    "description": "Navy blue formal trousers with a tailored fit, suitable for wedding receptions and formal gatherings.",
+    "category": "Formal Trousers",
+    "subcategory": "Formal Trousers",
+    "gender": "Men",
+    "originalPrice": 3799,
+    "discountedPrice": 2499,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "tailored",
+      "classic"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Navy"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-034-NVY-S",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-034-NVY-M",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-034-NVY-L",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-034-NVY-XL",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012157/prod-034-main_xp7vbe.webp",
+        "publicId": "prod-034-main_xp7vbe",
+        "alt": "Van Heusen Navy Formal Trousers",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 182,
+        "height": 254,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-034-main_xp7vbe",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-034-main_xp7vbe",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-034-main_xp7vbe",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-034-main_xp7vbe"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-034-main_xp7vbe",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-034-main_xp7vbe",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-034-main_xp7vbe"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "trousers",
+      "navy",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-035",
+    "name": "Arrow Charcoal Grey Formal Trousers",
+    "slug": "arrow-charcoal-grey-formal-trousers",
+    "brand": "Arrow",
+    "description": "Charcoal grey formal trousers with a slim fit, ideal for evening wedding events.",
+    "category": "Formal Trousers",
+    "subcategory": "Formal Trousers",
+    "gender": "Men",
+    "originalPrice": 3999,
+    "discountedPrice": 2699,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "slim",
+      "sleek"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Charcoal Grey"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-035-CHR-S",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-035-CHR-M",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-035-CHR-L",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-035-CHR-XL",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012158/prod-035-main_y1pkh7.webp",
+        "publicId": "prod-035-main_y1pkh7",
+        "alt": "Arrow Charcoal Grey Formal Trousers",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 188,
+        "height": 263,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-035-main_y1pkh7",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-035-main_y1pkh7",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-035-main_y1pkh7",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-035-main_y1pkh7"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-035-main_y1pkh7",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-035-main_y1pkh7",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-035-main_y1pkh7"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "trousers",
+      "charcoal",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-036",
+    "name": "Allen Solly Beige Formal Trousers",
+    "slug": "allen-solly-beige-formal-trousers",
+    "brand": "Allen Solly",
+    "description": "Beige formal trousers with a modern fit, perfect for day weddings and formal ceremonies.",
+    "category": "Formal Trousers",
+    "subcategory": "Formal Trousers",
+    "gender": "Men",
+    "originalPrice": 4299,
+    "discountedPrice": 2899,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "modern",
+      "classic"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Cotton Blend",
+      "Rayon"
+    ],
+    "colours": [
+      "Beige"
+    ],
+    "careInstructions": [
+      "Machine wash cold",
+      "Iron on medium heat"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-036-BGE-S",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "S",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-036-BGE-M",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "M",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-036-BGE-L",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "L",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-036-BGE-XL",
+        "colour": "Beige",
+        "colourFamily": "Neutrals",
+        "size": "XL",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012158/prod-036-main_wynaua.webp",
+        "publicId": "prod-036-main_wynaua",
+        "alt": "Allen Solly Beige Formal Trousers",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 800,
+        "height": 800,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-036-main_wynaua",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-036-main_wynaua",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-036-main_wynaua",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-036-main_wynaua"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-036-main_wynaua",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-036-main_wynaua",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-036-main_wynaua"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "trousers",
+      "beige",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-037",
+    "name": "Allen Solly Black Leather Belt",
+    "slug": "allen-solly-black-leather-belt",
+    "brand": "Allen Solly",
+    "description": "Classic black leather belt with a silver-tone buckle, ideal for formal wedding suits.",
+    "category": "Belts",
+    "subcategory": "Formal Belts",
+    "gender": "Men",
+    "originalPrice": 1299,
+    "discountedPrice": 799,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "minimal"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-037-BLK-ONE",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012158/prod-037-main_hoi6x0.webp",
+        "publicId": "prod-037-main_hoi6x0",
+        "alt": "Allen Solly Black Leather Belt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 228,
+        "height": 258,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-037-main_hoi6x0",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-037-main_hoi6x0",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-037-main_hoi6x0",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-037-main_hoi6x0"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-037-main_hoi6x0",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-037-main_hoi6x0",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-037-main_hoi6x0"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "belt",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-038",
+    "name": "Van Heusen Brown Leather Belt",
+    "slug": "van-heusen-brown-leather-belt",
+    "brand": "Van Heusen",
+    "description": "Classic brown leather belt with a gold-tone buckle, suitable for formal wedding attire.",
+    "category": "Belts",
+    "subcategory": "Formal Belts",
+    "gender": "Men",
+    "originalPrice": 1499,
+    "discountedPrice": 899,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Brown"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-038-BRN-ONE",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012159/prod-038-main_j5icoz.webp",
+        "publicId": "prod-038-main_j5icoz",
+        "alt": "Van Heusen Brown Leather Belt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 1200,
+        "height": 1200,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-038-main_j5icoz",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-038-main_j5icoz",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-038-main_j5icoz",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-038-main_j5icoz"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-038-main_j5icoz",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-038-main_j5icoz",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-038-main_j5icoz"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "belt",
+      "brown",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-039",
+    "name": "Arrow Tan Leather Belt",
+    "slug": "arrow-tan-leather-belt",
+    "brand": "Arrow",
+    "description": "Classic tan leather belt with a brass-tone buckle, ideal for formal wedding attire.",
+    "category": "Belts",
+    "subcategory": "Formal Belts",
+    "gender": "Men",
+    "originalPrice": 1699,
+    "discountedPrice": 999,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Tan"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-039-TAN-ONE",
+        "colour": "Tan",
+        "colourFamily": "Earthy",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012159/prod-039-main_xvopbf.webp",
+        "publicId": "prod-039-main_xvopbf",
+        "alt": "Arrow Tan Leather Belt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 228,
+        "height": 258,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-039-main_xvopbf",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-039-main_xvopbf",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-039-main_xvopbf",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-039-main_xvopbf"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-039-main_xvopbf",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-039-main_xvopbf",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-039-main_xvopbf"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "belt",
+      "tan",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-040",
+    "name": "Allen Solly Dark Brown Leather Belt",
+    "slug": "allen-solly-dark-brown-leather-belt",
+    "brand": "Allen Solly",
+    "description": "Dark brown leather belt with a silver-tone buckle, suitable for formal wedding occasions.",
+    "category": "Belts",
+    "subcategory": "Formal Belts",
+    "gender": "Men",
+    "originalPrice": 1899,
+    "discountedPrice": 1099,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "sophisticated"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Dark Brown"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-040-DBR-ONE",
+        "colour": "Dark Brown",
+        "colourFamily": "Earthy",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012159/prod-040-main_uohzt2.webp",
+        "publicId": "prod-040-main_uohzt2",
+        "alt": "Allen Solly Dark Brown Leather Belt",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 1080,
+        "height": 1167,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-040-main_uohzt2",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-040-main_uohzt2",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-040-main_uohzt2",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-040-main_uohzt2"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-040-main_uohzt2",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-040-main_uohzt2",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-040-main_uohzt2"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "belt",
+      "dark-brown",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-041",
+    "name": "Van Heusen Navy Silk Tie",
+    "slug": "van-heusen-navy-silk-tie",
+    "brand": "Van Heusen",
+    "description": "Classic navy silk tie with a subtle sheen, perfect for formal wedding suits.",
+    "category": "Ties",
+    "subcategory": "Formal Ties",
+    "gender": "Men",
+    "originalPrice": 899,
+    "discountedPrice": 549,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Silk"
+    ],
+    "colours": [
+      "Navy"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Roll to store"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-041-NVY-ONE",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012159/prod-041-main_duv3ip.webp",
+        "publicId": "prod-041-main_duv3ip",
+        "alt": "Van Heusen Navy Silk Tie",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 60,
+        "height": 90,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-041-main_duv3ip",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-041-main_duv3ip",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-041-main_duv3ip",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-041-main_duv3ip"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-041-main_duv3ip",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-041-main_duv3ip",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-041-main_duv3ip"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "tie",
+      "navy",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-042",
+    "name": "Arrow Burgundy Silk Tie",
+    "slug": "arrow-burgundy-silk-tie",
+    "brand": "Arrow",
+    "description": "Classic burgundy silk tie with a subtle sheen, ideal for formal wedding attire.",
+    "category": "Ties",
+    "subcategory": "Formal Ties",
+    "gender": "Men",
+    "originalPrice": 999,
+    "discountedPrice": 599,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Silk"
+    ],
+    "colours": [
+      "Burgundy"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Roll to store"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-042-BRG-ONE",
+        "colour": "Burgundy",
+        "colourFamily": "Red",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012160/prod-042-main_cozqmw.webp",
+        "publicId": "prod-042-main_cozqmw",
+        "alt": "Arrow Burgundy Silk Tie",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 1080,
+        "height": 1200,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-042-main_cozqmw",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-042-main_cozqmw",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-042-main_cozqmw",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-042-main_cozqmw"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-042-main_cozqmw",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-042-main_cozqmw",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-042-main_cozqmw"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "tie",
+      "burgundy",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-043",
+    "name": "Allen Solly Charcoal Grey Silk Tie",
+    "slug": "allen-solly-charcoal-grey-silk-tie",
+    "brand": "Allen Solly",
+    "description": "Classic charcoal grey silk tie with a subtle sheen, suitable for formal wedding occasions.",
+    "category": "Ties",
+    "subcategory": "Formal Ties",
+    "gender": "Men",
+    "originalPrice": 1099,
+    "discountedPrice": 649,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Silk"
+    ],
+    "colours": [
+      "Charcoal Grey"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Roll to store"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-043-CHR-ONE",
+        "colour": "Charcoal Grey",
+        "colourFamily": "Grey",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012160/prod-043-main_ewimgx.jpg",
+        "publicId": "prod-043-main_ewimgx",
+        "alt": "Allen Solly Charcoal Grey Silk Tie",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 1024,
+        "height": 1024,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-043-main_ewimgx",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-043-main_ewimgx",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-043-main_ewimgx",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-043-main_ewimgx"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-043-main_ewimgx",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-043-main_ewimgx",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-043-main_ewimgx"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "tie",
+      "charcoal",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-044",
+    "name": "Van Heusen Black Silk Tie",
+    "slug": "van-heusen-black-silk-tie",
+    "brand": "Van Heusen",
+    "description": "Classic black silk tie with a subtle sheen, perfect for formal wedding suits.",
+    "category": "Ties",
+    "subcategory": "Formal Ties",
+    "gender": "Men",
+    "originalPrice": 899,
+    "discountedPrice": 549,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Silk"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Dry clean only",
+      "Roll to store"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-044-BLK-ONE",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012160/prod-044-main_skiand.webp",
+        "publicId": "prod-044-main_skiand",
+        "alt": "Van Heusen Black Silk Tie",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-044-main_skiand",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-044-main_skiand",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-044-main_skiand",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-044-main_skiand"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-044-main_skiand",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-044-main_skiand",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-044-main_skiand"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "tie",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-045",
+    "name": "Van Heusen Black Laptop Bag",
+    "slug": "van-heusen-black-laptop-bag",
+    "brand": "Van Heusen",
+    "description": "Sleek black laptop bag with a padded compartment and multiple pockets, ideal for formal events.",
+    "category": "Laptop Bags",
+    "subcategory": "Laptop Bags",
+    "gender": "Men",
+    "originalPrice": 2499,
+    "discountedPrice": 1599,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "sleek",
+      "professional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather",
+      "Polyester"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-045-BLK-ONE",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012161/prod-045-main_ii7lfz.webp",
+        "publicId": "prod-045-main_ii7lfz",
+        "alt": "Van Heusen Black Laptop Bag",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-045-main_ii7lfz",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-045-main_ii7lfz",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-045-main_ii7lfz",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-045-main_ii7lfz"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-045-main_ii7lfz",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-045-main_ii7lfz",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-045-main_ii7lfz"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "laptop-bag",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-046",
+    "name": "Arrow Brown Laptop Bag",
+    "slug": "arrow-brown-laptop-bag",
+    "brand": "Arrow",
+    "description": "Classic brown leather laptop bag with a padded compartment, perfect for formal occasions.",
+    "category": "Laptop Bags",
+    "subcategory": "Laptop Bags",
+    "gender": "Men",
+    "originalPrice": 2799,
+    "discountedPrice": 1799,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "professional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather",
+      "Polyester"
+    ],
+    "colours": [
+      "Brown"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-046-BRN-ONE",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012161/prod-046-main_sb8ly1.webp",
+        "publicId": "prod-046-main_sb8ly1",
+        "alt": "Arrow Brown Laptop Bag",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-046-main_sb8ly1",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-046-main_sb8ly1",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-046-main_sb8ly1",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-046-main_sb8ly1"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-046-main_sb8ly1",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-046-main_sb8ly1",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-046-main_sb8ly1"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "laptop-bag",
+      "brown",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-047",
+    "name": "Van Heusen Navy Laptop Bag",
+    "slug": "van-heusen-navy-laptop-bag",
+    "brand": "Van Heusen",
+    "description": "Sleek navy blue laptop bag with a padded compartment, suitable for formal wedding events.",
+    "category": "Laptop Bags",
+    "subcategory": "Laptop Bags",
+    "gender": "Men",
+    "originalPrice": 2999,
+    "discountedPrice": 1999,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "sleek",
+      "professional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather",
+      "Polyester"
+    ],
+    "colours": [
+      "Navy"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-047-NVY-ONE",
+        "colour": "Navy",
+        "colourFamily": "Blue",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012161/prod-047-main_rfg4rx.webp",
+        "publicId": "prod-047-main_rfg4rx",
+        "alt": "Van Heusen Navy Laptop Bag",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-047-main_rfg4rx",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-047-main_rfg4rx",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-047-main_rfg4rx",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-047-main_rfg4rx"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-047-main_rfg4rx",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-047-main_rfg4rx",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-047-main_rfg4rx"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "laptop-bag",
+      "navy",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-048",
+    "name": "Allen Solly Grey Laptop Bag",
+    "slug": "allen-solly-grey-laptop-bag",
+    "brand": "Allen Solly",
+    "description": "Classic grey laptop bag with a padded compartment, suitable for formal wedding occasions.",
+    "category": "Laptop Bags",
+    "subcategory": "Laptop Bags",
+    "gender": "Men",
+    "originalPrice": 2599,
+    "discountedPrice": 1699,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "professional"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather",
+      "Polyester"
+    ],
+    "colours": [
+      "Grey"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-048-GRY-ONE",
+        "colour": "Grey",
+        "colourFamily": "Grey",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012161/prod-048-main_oeqral.webp",
+        "publicId": "prod-048-main_oeqral",
+        "alt": "Allen Solly Grey Laptop Bag",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-048-main_oeqral",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-048-main_oeqral",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-048-main_oeqral",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-048-main_oeqral"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-048-main_oeqral",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-048-main_oeqral",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-048-main_oeqral"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "laptop-bag",
+      "grey",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-049",
+    "name": "Arrow Black Men's Watch",
+    "slug": "arrow-black-men-watch",
+    "brand": "Arrow",
+    "description": "Classic black men's watch with a leather strap and analog dial, ideal for formal wedding attire.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Men",
+    "originalPrice": 1999,
+    "discountedPrice": 1299,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "minimal"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather",
+      "Stainless Steel"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-049-BLK-ONE",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012162/prod-049-main_fcp4bu.webp",
+        "publicId": "prod-049-main_fcp4bu",
+        "alt": "Arrow Black Men's Watch",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-049-main_fcp4bu",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-049-main_fcp4bu",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-049-main_fcp4bu",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-049-main_fcp4bu"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-049-main_fcp4bu",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-049-main_fcp4bu",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-049-main_fcp4bu"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-050",
+    "name": "Van Heusen Silver Men's Watch",
+    "slug": "van-heusen-silver-men-watch",
+    "brand": "Van Heusen",
+    "description": "Classic silver men's watch with a metal strap and analog dial, suitable for formal wedding occasions.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Men",
+    "originalPrice": 2499,
+    "discountedPrice": 1599,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Stainless Steel"
+    ],
+    "colours": [
+      "Silver"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-050-SLV-ONE",
+        "colour": "Silver",
+        "colourFamily": "Silver",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012162/prod-050-main_ite8e0.webp",
+        "publicId": "prod-050-main_ite8e0",
+        "alt": "Van Heusen Silver Men's Watch",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 126,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-050-main_ite8e0",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-050-main_ite8e0",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-050-main_ite8e0",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-050-main_ite8e0"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-050-main_ite8e0",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-050-main_ite8e0",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-050-main_ite8e0"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "silver",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-051",
+    "name": "Allen Solly Brown Men's Watch",
+    "slug": "allen-solly-brown-men-watch",
+    "brand": "Allen Solly",
+    "description": "Classic brown men's watch with a leather strap and analog dial, ideal for formal wedding attire.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Men",
+    "originalPrice": 2299,
+    "discountedPrice": 1499,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather",
+      "Stainless Steel"
+    ],
+    "colours": [
+      "Brown"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-051-BRN-ONE",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012162/prod-051-main_i27pgq.webp",
+        "publicId": "prod-051-main_i27pgq",
+        "alt": "Allen Solly Brown Men's Watch",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 225,
+        "height": 225,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-051-main_i27pgq",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-051-main_i27pgq",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-051-main_i27pgq",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-051-main_i27pgq"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-051-main_i27pgq",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-051-main_i27pgq",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-051-main_i27pgq"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "brown",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-052",
+    "name": "Van Heusen Rose Gold Men's Watch",
+    "slug": "van-heusen-rose-gold-men-watch",
+    "brand": "Van Heusen",
+    "description": "Classic rose gold men's watch with a metal strap and analog dial, suitable for formal wedding occasions.",
+    "category": "Watches",
+    "subcategory": "Analog Watches",
+    "gender": "Men",
+    "originalPrice": 2999,
+    "discountedPrice": 1999,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "elegant"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Stainless Steel"
+    ],
+    "colours": [
+      "Rose Gold"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Avoid water"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-052-RGL-ONE",
+        "colour": "Rose Gold",
+        "colourFamily": "Gold",
+        "size": "ONE_SIZE",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012163/prod-052-main_mdgswg.webp",
+        "publicId": "prod-052-main_mdgswg",
+        "alt": "Van Heusen Rose Gold Men's Watch",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-052-main_mdgswg",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-052-main_mdgswg",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-052-main_mdgswg",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-052-main_mdgswg"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-052-main_mdgswg",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-052-main_mdgswg",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-052-main_mdgswg"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "watch",
+      "rose-gold",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-053",
+    "name": "Van Heusen Black Formal Shoes",
+    "slug": "van-heusen-black-formal-shoes",
+    "brand": "Van Heusen",
+    "description": "Classic black leather formal shoes with a polished finish, ideal for wedding ceremonies and receptions.",
+    "category": "Formal Shoes",
+    "subcategory": "Formal Shoes",
+    "gender": "Men",
+    "originalPrice": 3999,
+    "discountedPrice": 2499,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "polished"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Black"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Store in dust bag"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-053-BLK-6",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "6",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-053-BLK-7",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "7",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-053-BLK-8",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "8",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-053-BLK-9",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "9",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-053-BLK-10",
+        "colour": "Black",
+        "colourFamily": "Black",
+        "size": "10",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012163/prod-053-main_ggx7yk.webp",
+        "publicId": "prod-053-main_ggx7yk",
+        "alt": "Van Heusen Black Formal Shoes",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-053-main_ggx7yk",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-053-main_ggx7yk",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-053-main_ggx7yk",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-053-main_ggx7yk"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-053-main_ggx7yk",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-053-main_ggx7yk",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-053-main_ggx7yk"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shoes",
+      "black",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-054",
+    "name": "Van Heusen Brown Formal Shoes",
+    "slug": "van-heusen-brown-formal-shoes",
+    "brand": "Van Heusen",
+    "description": "Classic brown leather formal shoes with a polished finish, suitable for wedding occasions.",
+    "category": "Formal Shoes",
+    "subcategory": "Formal Shoes",
+    "gender": "Men",
+    "originalPrice": 4299,
+    "discountedPrice": 2699,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "polished"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Brown"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Store in dust bag"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-054-BRN-6",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "6",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-054-BRN-7",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "7",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-054-BRN-8",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "8",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-054-BRN-9",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "9",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-054-BRN-10",
+        "colour": "Brown",
+        "colourFamily": "Earthy",
+        "size": "10",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012163/prod-054-main_l0ihpq.webp",
+        "publicId": "prod-054-main_l0ihpq",
+        "alt": "Van Heusen Brown Formal Shoes",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-054-main_l0ihpq",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-054-main_l0ihpq",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-054-main_l0ihpq",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-054-main_l0ihpq"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-054-main_l0ihpq",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-054-main_l0ihpq",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-054-main_l0ihpq"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shoes",
+      "brown",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-055",
+    "name": "Arrow Tan Formal Shoes",
+    "slug": "arrow-tan-formal-shoes",
+    "brand": "Arrow",
+    "description": "Classic tan leather formal shoes with a polished finish, suitable for wedding occasions.",
+    "category": "Formal Shoes",
+    "subcategory": "Formal Shoes",
+    "gender": "Men",
+    "originalPrice": 4499,
+    "discountedPrice": 2899,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "polished"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Tan"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Store in dust bag"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-055-TAN-6",
+        "colour": "Tan",
+        "colourFamily": "Earthy",
+        "size": "6",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-055-TAN-7",
+        "colour": "Tan",
+        "colourFamily": "Earthy",
+        "size": "7",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-055-TAN-8",
+        "colour": "Tan",
+        "colourFamily": "Earthy",
+        "size": "8",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-055-TAN-9",
+        "colour": "Tan",
+        "colourFamily": "Earthy",
+        "size": "9",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-055-TAN-10",
+        "colour": "Tan",
+        "colourFamily": "Earthy",
+        "size": "10",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012163/prod-055-main_ugpgls.webp",
+        "publicId": "prod-055-main_ugpgls",
+        "alt": "Arrow Tan Formal Shoes",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 181,
+        "height": 181,
+        "format": "webp",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-055-main_ugpgls",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-055-main_ugpgls",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-055-main_ugpgls",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-055-main_ugpgls"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-055-main_ugpgls",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-055-main_ugpgls",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-055-main_ugpgls"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shoes",
+      "tan",
+      "formal",
+      "men"
+    ],
+    "averageRating": 5.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  },
+  {
+    "id": "prod-056",
+    "name": "Allen Solly Burgundy Formal Shoes",
+    "slug": "allen-solly-burgundy-formal-shoes",
+    "brand": "Allen Solly",
+    "description": "Classic burgundy leather formal shoes with a polished finish, perfect for wedding ceremonies.",
+    "category": "Formal Shoes",
+    "subcategory": "Formal Shoes",
+    "gender": "Men",
+    "originalPrice": 4799,
+    "discountedPrice": 3099,
+    "occasions": [
+      "Interview"
+    ],
+    "occasionSlugs": [
+      "interview"
+    ],
+    "styles": [
+      "formal",
+      "classic",
+      "polished"
+    ],
+    "formalityLevel": "high",
+    "patterns": [
+      "Solid"
+    ],
+    "materials": [
+      "Leather"
+    ],
+    "colours": [
+      "Burgundy"
+    ],
+    "careInstructions": [
+      "Wipe with soft cloth",
+      "Store in dust bag"
+    ],
+    "variants": [
+      {
+        "sku": "PROD-056-BRG-6",
+        "colour": "Burgundy",
+        "colourFamily": "Red",
+        "size": "6",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-056-BRG-7",
+        "colour": "Burgundy",
+        "colourFamily": "Red",
+        "size": "7",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-056-BRG-8",
+        "colour": "Burgundy",
+        "colourFamily": "Red",
+        "size": "8",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-056-BRG-9",
+        "colour": "Burgundy",
+        "colourFamily": "Red",
+        "size": "9",
+        "additionalPrice": 0,
+        "isActive": true
+      },
+      {
+        "sku": "PROD-056-BRG-10",
+        "colour": "Burgundy",
+        "colourFamily": "Red",
+        "size": "10",
+        "additionalPrice": 0,
+        "isActive": true
+      }
+    ],
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012164/prod-056-main_vnrac6.jpg",
+        "publicId": "prod-056-main_vnrac6",
+        "alt": "Allen Solly Burgundy Formal Shoes",
+        "isPrimary": true,
+        "imageStatus": "ready",
+        "width": 387,
+        "height": 516,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-056-main_vnrac6",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-056-main_vnrac6",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-056-main_vnrac6",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-056-main_vnrac6"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-056-main_vnrac6",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-056-main_vnrac6",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-056-main_vnrac6"
+      }
+    ],
+    "tags": [
+      "wedding",
+      "shoes",
+      "burgundy",
+      "formal",
+      "men"
+    ],
+    "averageRating": 4.0,
+    "ratingCount": 1,
+    "isActive": true,
+    "createdAt": "2026-07-25T00:00:00Z",
+    "updatedAt": "2026-07-25T00:00:00Z"
+  }
+]

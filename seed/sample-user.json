@@ -1,0 +1,20 @@
+{
+  "name": "Aarohi Sharma",
+  "email": "aarohi@example.com",
+  "phone": "+91-9876543210",
+  "preferredSizes": ["S", "M"],
+  "preferredColours": ["Black", "Blush Pink", "Ivory"],
+  "addresses": [
+    {
+      "label": "Home",
+      "recipientName": "Aarohi Sharma",
+      "phone": "+91-9876543210",
+      "addressLine1": "221 Residency Road",
+      "addressLine2": "Near Richmond Circle",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "postalCode": "560025",
+      "country": "India"
+    }
+  ]
+}
