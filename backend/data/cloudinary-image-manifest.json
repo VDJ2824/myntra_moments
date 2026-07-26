@@ -435,13 +435,19 @@
     "productId": "occasion-wedding",
     "productName": "Wedding hero image",
     "category": "Occasions",
-    "expectedFilename": "hero.jpg",
-    "publicId": "Ivory_Ruby_Royal_Bridal_Lehenga_\ufe0f___Fairytale_Wedding_Elegance_nctvyl",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/f_auto,q_auto/Ivory_Ruby_Royal_Bridal_Lehenga_%EF%B8%8F___Fairytale_Wedding_Elegance_nctvyl",
+    "expectedFilename": "occasion-wedding-cover.jpg",
+    "publicId": "__13_unv9px",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785001796/__13_unv9px.jpg",
     "status": "ready",
-    "width": 735,
-    "height": 1105,
-    "format": "jpg"
+    "width": 736,
+    "height": 1308,
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/__13_unv9px",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/__13_unv9px",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_760,q_auto,w_1400/__13_unv9px",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/__13_unv9px"
+    }
   },
   {
     "productId": "prod-025",
@@ -1017,6 +1023,24 @@
       "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-056-main_vnrac6",
       "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-056-main_vnrac6",
       "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-056-main_vnrac6"
+    }
+  },
+  {
+    "productId": "occasion-interview",
+    "productName": "Interview hero image",
+    "category": "Occasions",
+    "expectedFilename": "occasion-interview-cover.jpg",
+    "publicId": "prod-025-main_ohtrpo",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-025-main_ohtrpo.webp",
+    "status": "ready",
+    "width": 756,
+    "height": 1100,
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/prod-025-main_ohtrpo",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/prod-025-main_ohtrpo",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_760,q_auto,w_1400/prod-025-main_ohtrpo",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/prod-025-main_ohtrpo"
     }
   }
 ]

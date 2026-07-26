@@ -8,11 +8,23 @@
     "gradientEnd": "#5C7AEA",
     "accentColour": "#C4D7FF",
     "heroImage": {
-      "url": "",
-      "publicId": "myntra-moments/occasions/interview/hero",
-      "alt": "Interview-ready formal outfit collection",
+      "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-025-main_ohtrpo.webp",
+      "publicId": "prod-025-main_ohtrpo",
+      "alt": "Professional interview blazer cover image",
       "isPrimary": true,
-      "imageStatus": "pending"
+      "width": 756,
+      "height": 1100,
+      "format": "webp",
+      "imageStatus": "ready",
+      "optimizedUrls": {
+        "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/prod-025-main_ohtrpo",
+        "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/prod-025-main_ohtrpo",
+        "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_760,q_auto,w_1400/prod-025-main_ohtrpo",
+        "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/prod-025-main_ohtrpo"
+      },
+      "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/prod-025-main_ohtrpo",
+      "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/prod-025-main_ohtrpo",
+      "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/prod-025-main_ohtrpo"
     },
     "supportedCategories": [
       "Blazers",
@@ -98,13 +110,23 @@
     "gradientEnd": "#D89A2B",
     "accentColour": "#FFE2C7",
     "heroImage": {
-      "url": "https://res.cloudinary.com/dzw31opmh/image/upload/f_auto,q_auto/Ivory_Ruby_Royal_Bridal_Lehenga_%EF%B8%8F___Fairytale_Wedding_Elegance_nctvyl",
-      "publicId": "Ivory_Ruby_Royal_Bridal_Lehenga_\ufe0f___Fairytale_Wedding_Elegance_nctvyl",
-      "alt": "Indian wedding fashion collection",
+      "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785001796/__13_unv9px.jpg",
+      "publicId": "__13_unv9px",
+      "alt": "Indian wedding fashion cover image",
+      "isPrimary": true,
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
       "imageStatus": "ready",
-      "width": 735,
-      "height": 1105,
-      "format": "jpg"
+      "optimizedUrls": {
+        "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/__13_unv9px",
+        "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/__13_unv9px",
+        "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_760,q_auto,w_1400/__13_unv9px",
+        "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/__13_unv9px"
+      },
+      "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/__13_unv9px",
+      "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/__13_unv9px",
+      "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/__13_unv9px"
     },
     "supportedCategories": [
       "Lehengas",
