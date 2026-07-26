@@ -4,296 +4,440 @@
     "productName": "Kalki Fashion Blush Pink Mirrorwork Lehenga",
     "category": "Lehengas",
     "expectedFilename": "prod-001-main.jpg",
-    "publicId": "Pin_by_sardarni__dsgose",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784986700/Pin_by_sardarni__dsgose.jpg",
+    "publicId": "prod-001-main_fohdhr",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012149/prod-001-main_fohdhr.jpg",
     "status": "ready",
     "width": 675,
     "height": 1200,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-001-main_fohdhr",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-001-main_fohdhr",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-001-main_fohdhr",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-001-main_fohdhr"
+    }
   },
   {
     "productId": "prod-002",
     "productName": "Koskii Maroon Zari Panel Lehenga",
     "category": "Lehengas",
     "expectedFilename": "prod-002-main.jpg",
-    "publicId": "__13_mqqeuf",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784987908/__13_mqqeuf.jpg",
+    "publicId": "prod-002-main_sx8ybb",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012149/prod-002-main_sx8ybb.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-002-main_sx8ybb",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-002-main_sx8ybb",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-002-main_sx8ybb",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-002-main_sx8ybb"
+    }
   },
   {
     "productId": "prod-003",
     "productName": "Mohey Emerald Sequin Lehenga",
     "category": "Lehengas",
     "expectedFilename": "prod-003-main.jpg",
-    "publicId": "Emerald_Elegance__A_Regal_Dark_Green_Lehenga_Look_zodlgo",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784987982/Emerald_Elegance__A_Regal_Dark_Green_Lehenga_Look_zodlgo.jpg",
+    "publicId": "prod-003-main_mcnkw9",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-003-main_mcnkw9.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-003-main_mcnkw9",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-003-main_mcnkw9",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-003-main_mcnkw9",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-003-main_mcnkw9"
+    }
   },
   {
     "productId": "prod-004",
     "productName": "Aza Fashions Lavender Organza Lehenga",
     "category": "Lehengas",
     "expectedFilename": "prod-004-main.jpg",
-    "publicId": "I_love_levender_outfits_dtjdp9",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988072/I_love_levender_outfits_dtjdp9.jpg",
+    "publicId": "prod-004-main_qalrfc",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-004-main_qalrfc.jpg",
     "status": "ready",
     "width": 735,
     "height": 1105,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-004-main_qalrfc",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-004-main_qalrfc",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-004-main_qalrfc",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-004-main_qalrfc"
+    }
   },
   {
     "productId": "prod-005",
     "productName": "Biba Ivory Gold Banarasi Saree",
     "category": "Sarees",
     "expectedFilename": "prod-005-main.jpg",
-    "publicId": "Cream_Organza_Saree_Sequinned_Embellished_Border_Wedding_Festive_Ethnic_Wear_wcgumv",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988419/Cream_Organza_Saree_Sequinned_Embellished_Border_Wedding_Festive_Ethnic_Wear_wcgumv.jpg",
+    "publicId": "prod-005-main_p5oa9k",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-005-main_p5oa9k.jpg",
     "status": "ready",
     "width": 736,
     "height": 980,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-005-main_p5oa9k",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-005-main_p5oa9k",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-005-main_p5oa9k",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-005-main_p5oa9k"
+    }
   },
   {
     "productId": "prod-006",
     "productName": "Soch Red Woven Festive Saree",
     "category": "Sarees",
     "expectedFilename": "prod-006-main.jpg",
-    "publicId": "__13_copy_2_vry9cv",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988474/__13_copy_2_vry9cv.jpg",
+    "publicId": "prod-006-main_c7xxht",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-006-main_c7xxht.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-006-main_c7xxht",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-006-main_c7xxht",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-006-main_c7xxht",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-006-main_c7xxht"
+    }
   },
   {
     "productId": "prod-007",
     "productName": "Nalli Teal Chiffon Embellished Saree",
     "category": "Sarees",
     "expectedFilename": "prod-007-main.jpg",
-    "publicId": "Buy_Teal_Blue_Crape_Silk_Embroidered_Saree_Online_-_NRF52405_-_YourDesignerWear_dgxwwe",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988534/Buy_Teal_Blue_Crape_Silk_Embroidered_Saree_Online_-_NRF52405_-_YourDesignerWear_dgxwwe.jpg",
+    "publicId": "prod-007-main_fkixql",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-007-main_fkixql.jpg",
     "status": "ready",
     "width": 600,
     "height": 900,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-007-main_fkixql",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-007-main_fkixql",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-007-main_fkixql",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-007-main_fkixql"
+    }
   },
   {
     "productId": "prod-008",
     "productName": "Suta Navy Velvet Border Saree",
     "category": "Sarees",
     "expectedFilename": "prod-008-main.jpg",
-    "publicId": "Saree_ideas_jin6uc",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784986700/Saree_ideas_jin6uc.jpg",
+    "publicId": "prod-008-main_e4xgwv",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-008-main_e4xgwv.jpg",
     "status": "ready",
     "width": 736,
     "height": 1308,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-008-main_e4xgwv",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-008-main_e4xgwv",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-008-main_e4xgwv",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-008-main_e4xgwv"
+    }
   },
   {
     "productId": "prod-009",
     "productName": "Libas Gold Printed Kurta Set",
     "category": "Kurta Sets",
     "expectedFilename": "prod-009-main.jpg",
-    "publicId": "Golden_Noor_Embroidered_Sharara_Set_Champagne_Elegance_Sharara_Ensemble_ahmpdo",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988583/Golden_Noor_Embroidered_Sharara_Set_Champagne_Elegance_Sharara_Ensemble_ahmpdo.jpg",
+    "publicId": "prod-009-main_wfs3ns",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-009-main_wfs3ns.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-009-main_wfs3ns",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-009-main_wfs3ns",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-009-main_wfs3ns",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-009-main_wfs3ns"
+    }
   },
   {
     "productId": "prod-010",
     "productName": "Aurelia Beige Embroidered Kurta Set",
     "category": "Kurta Sets",
     "expectedFilename": "prod-010-main.jpg",
-    "publicId": "pakistani_fenci_dress_pv7qom",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988647/pakistani_fenci_dress_pv7qom.jpg",
+    "publicId": "prod-010-main_wgvt6a",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-010-main_wgvt6a.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-010-main_wgvt6a",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-010-main_wgvt6a",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-010-main_wgvt6a",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-010-main_wgvt6a"
+    }
   },
   {
     "productId": "prod-011",
     "productName": "Indya Wine Silk Blend Kurta Set",
     "category": "Kurta Sets",
     "expectedFilename": "prod-011-main.jpg",
-    "publicId": "Elegant_Wine_Purple_Suit_Set_lvuwcj",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988701/Elegant_Wine_Purple_Suit_Set_lvuwcj.jpg",
+    "publicId": "prod-011-main_mwsdlz",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-011-main_mwsdlz.jpg",
     "status": "ready",
     "width": 735,
     "height": 1105,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-011-main_mwsdlz",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-011-main_mwsdlz",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-011-main_mwsdlz",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-011-main_mwsdlz"
+    }
   },
   {
     "productId": "prod-012",
     "productName": "House of Pataudi Emerald Angrakha Kurta Set",
     "category": "Kurta Sets",
     "expectedFilename": "prod-012-main.jpg",
-    "publicId": "Emerald_Green_Gold_Embroidered_Dhoti_Suit___Luxury_Ethnic_Wear_elid5h",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988745/Emerald_Green_Gold_Embroidered_Dhoti_Suit___Luxury_Ethnic_Wear_elid5h.jpg",
+    "publicId": "prod-012-main_cduaia",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-012-main_cduaia.jpg",
     "status": "ready",
     "width": 736,
     "height": 1308,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-012-main_cduaia",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-012-main_cduaia",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-012-main_cduaia",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-012-main_cduaia"
+    }
   },
   {
     "productId": "prod-013",
     "productName": "Kalki Fashion Gold Potli Handbag",
     "category": "Handbags",
     "expectedFilename": "prod-013-main.jpg",
-    "publicId": "Bridal_crystal_Clutch_Luxury_Gold_Evening_Bag_Rhinestone_Wedding_Purse_ulcapd",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988888/Bridal_crystal_Clutch_Luxury_Gold_Evening_Bag_Rhinestone_Wedding_Purse_ulcapd.jpg",
+    "publicId": "prod-013-main_tursv6",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-013-main_tursv6.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-013-main_tursv6",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-013-main_tursv6",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-013-main_tursv6",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-013-main_tursv6"
+    }
   },
   {
     "productId": "prod-014",
     "productName": "Koskii Silver Beaded Clutch",
     "category": "Handbags",
     "expectedFilename": "prod-014-main.jpg",
-    "publicId": "Silver_Embellished_Evening_Bag___Color__Silver___Size__Os_s3xm88",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784989874/Silver_Embellished_Evening_Bag___Color__Silver___Size__Os_s3xm88.jpg",
+    "publicId": "prod-014-main_ke8ygx",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-014-main_ke8ygx.jpg",
     "status": "ready",
     "width": 736,
     "height": 981,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-014-main_ke8ygx",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-014-main_ke8ygx",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-014-main_ke8ygx",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-014-main_ke8ygx"
+    }
   },
   {
     "productId": "prod-015",
     "productName": "Mohey Maroon Velvet Box Bag",
     "category": "Handbags",
     "expectedFilename": "prod-015-main.jpg",
-    "publicId": "Maroon_Velvet_Bridal_Clutch_Purse_with_Crystal_Floral_Embellishment_Rose_Clasp_rxuxkg",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784989949/Maroon_Velvet_Bridal_Clutch_Purse_with_Crystal_Floral_Embellishment_Rose_Clasp_rxuxkg.jpg",
+    "publicId": "prod-015-main_buo24j",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-015-main_buo24j.jpg",
     "status": "ready",
     "width": 735,
     "height": 588,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-015-main_buo24j",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-015-main_buo24j",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-015-main_buo24j",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-015-main_buo24j"
+    }
   },
   {
     "productId": "prod-016",
     "productName": "Aza Fashions Ivory Pearl Handle Bag",
     "category": "Handbags",
     "expectedFilename": "prod-016-main.jpg",
-    "publicId": "Ivory_Floral_Embellished_Bridal_Clutch_Purse_with_Pearl_Crystal_Detailing_xn3sah",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990020/Ivory_Floral_Embellished_Bridal_Clutch_Purse_with_Pearl_Crystal_Detailing_xn3sah.jpg",
+    "publicId": "prod-016-main_kofs6e",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-016-main_kofs6e.jpg",
     "status": "ready",
     "width": 735,
     "height": 588,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-016-main_kofs6e",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-016-main_kofs6e",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-016-main_kofs6e",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-016-main_kofs6e"
+    }
   },
   {
     "productId": "prod-017",
     "productName": "Biba Silver Kundan Choker",
     "category": "Jewellery",
     "expectedFilename": "prod-017-main.jpg",
-    "publicId": "Diamond_jewelry_fymhyc",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990091/Diamond_jewelry_fymhyc.jpg",
+    "publicId": "prod-017-main_vrboxw",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-017-main_vrboxw.jpg",
     "status": "ready",
     "width": 735,
     "height": 920,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-017-main_vrboxw",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-017-main_vrboxw",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-017-main_vrboxw",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-017-main_vrboxw"
+    }
   },
   {
     "productId": "prod-018",
     "productName": "Soch Gold Jhumka Set",
     "category": "Jewellery",
     "expectedFilename": "prod-018-main.jpg",
-    "publicId": "Mehnaaz_Pearl_Drop_Necklace_Set_-_Champagne_hxa7ad",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990141/Mehnaaz_Pearl_Drop_Necklace_Set_-_Champagne_hxa7ad.jpg",
+    "publicId": "prod-018-main_it24qy",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012153/prod-018-main_it24qy.jpg",
     "status": "ready",
     "width": 736,
     "height": 981,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-018-main_it24qy",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-018-main_it24qy",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-018-main_it24qy",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-018-main_it24qy"
+    }
   },
   {
     "productId": "prod-019",
     "productName": "Kalki Fashion Emerald Polki Necklace Set",
     "category": "Jewellery",
     "expectedFilename": "prod-019-main.jpg",
-    "publicId": "Luxury_Green_Bridal_Jewelry_Set_for_Wedding___Emerald_Gold_Necklace_Design_lpn8mw",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990189/Luxury_Green_Bridal_Jewelry_Set_for_Wedding___Emerald_Gold_Necklace_Design_lpn8mw.jpg",
+    "publicId": "prod-019-main_glwvv0",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012152/prod-019-main_glwvv0.jpg",
     "status": "ready",
     "width": 735,
     "height": 919,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-019-main_glwvv0",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-019-main_glwvv0",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-019-main_glwvv0",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-019-main_glwvv0"
+    }
   },
   {
     "productId": "prod-020",
     "productName": "Koskii Rose Gold Bridal Bracelet Stack",
     "category": "Jewellery",
     "expectedFilename": "prod-020-main.jpg",
-    "publicId": "__13_copy_3_kzfltz",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990305/__13_copy_3_kzfltz.jpg",
+    "publicId": "prod-020-main_xoxtaj",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012152/prod-020-main_xoxtaj.jpg",
     "status": "ready",
     "width": 720,
     "height": 1280,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-020-main_xoxtaj",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-020-main_xoxtaj",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-020-main_xoxtaj",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-020-main_xoxtaj"
+    }
   },
   {
     "productId": "prod-021",
     "productName": "Mohey Gold Slim Dial Watch",
     "category": "Watches",
     "expectedFilename": "prod-021-main.jpg",
-    "publicId": "WhatsApp_-_91_7043457060___How_To_Order__-_Take_A_Screenshot_of_The_Product_-_Send_It_On_WhatsApp_-_91_7043457060_-_Get_It_Delivered_To_Your_Doorstep_twsnwj",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990401/WhatsApp_-_91_7043457060___How_To_Order__-_Take_A_Screenshot_of_The_Product_-_Send_It_On_WhatsApp_-_91_7043457060_-_Get_It_Delivered_To_Your_Doorstep_twsnwj.jpg",
+    "publicId": "prod-021-main_r5fs4e",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012152/prod-021-main_r5fs4e.jpg",
     "status": "ready",
-    "width": 736,
-    "height": 982,
-    "format": "jpg"
+    "width": 720,
+    "height": 959,
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-021-main_r5fs4e",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-021-main_r5fs4e",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-021-main_r5fs4e",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-021-main_r5fs4e"
+    }
   },
   {
     "productId": "prod-022",
     "productName": "Aza Fashions Silver Pearl Strap Watch",
     "category": "Watches",
     "expectedFilename": "prod-022-main.jpg",
-    "publicId": "Silver_Watch_and_Heart_Bracelet_Set_Roman_Numeral_Dial_Quartz_Jewelry_-_Etsy_xgzsvo",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990444/Silver_Watch_and_Heart_Bracelet_Set_Roman_Numeral_Dial_Quartz_Jewelry_-_Etsy_xgzsvo.jpg",
+    "publicId": "prod-022-main_bix2jz",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012153/prod-022-main_bix2jz.jpg",
     "status": "ready",
     "width": 736,
     "height": 893,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-022-main_bix2jz",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-022-main_bix2jz",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-022-main_bix2jz",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-022-main_bix2jz"
+    }
   },
   {
     "productId": "prod-023",
     "productName": "Indya Navy Jewel Bezel Watch",
     "category": "Watches",
     "expectedFilename": "prod-023-main.jpg",
-    "publicId": "Luxury_Rose_Gold_Women_s_Watch_with_Royal_Blue_Dial_nekegz",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990553/Luxury_Rose_Gold_Women_s_Watch_with_Royal_Blue_Dial_nekegz.jpg",
+    "publicId": "prod-023-main_wvh4gb",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012153/prod-023-main_wvh4gb.jpg",
     "status": "ready",
     "width": 736,
     "height": 1104,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-023-main_wvh4gb",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-023-main_wvh4gb",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-023-main_wvh4gb",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-023-main_wvh4gb"
+    }
   },
   {
     "productId": "prod-024",
     "productName": "House of Pataudi Rose Gold Mesh Watch",
     "category": "Watches",
     "expectedFilename": "prod-024-main.jpg",
-    "publicId": "Roupas_Femininas_Masculinas_Loja_de_Moda_Online_n9apeb",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990356/Roupas_Femininas_Masculinas_Loja_de_Moda_Online_n9apeb.jpg",
+    "publicId": "prod-024-main_ea0apl",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-024-main_ea0apl.jpg",
     "status": "ready",
-    "width": 720,
-    "height": 959,
-    "format": "jpg"
+    "width": 736,
+    "height": 982,
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-024-main_ea0apl",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-024-main_ea0apl",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-024-main_ea0apl",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-024-main_ea0apl"
+    }
   },
   {
     "productId": "occasion-wedding",
     "productName": "Wedding hero image",
     "category": "Occasions",
     "expectedFilename": "hero.jpg",
-    "publicId": "Ivory_Ruby_Royal_Bridal_Lehenga_️___Fairytale_Wedding_Elegance_nctvyl",
-    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785001229/Ivory_Ruby_Royal_Bridal_Lehenga_%EF%B8%8F___Fairytale_Wedding_Elegance_nctvyl.jpg",
+    "publicId": "Ivory_Ruby_Royal_Bridal_Lehenga_\ufe0f___Fairytale_Wedding_Elegance_nctvyl",
+    "cloudinaryUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/f_auto,q_auto/Ivory_Ruby_Royal_Bridal_Lehenga_%EF%B8%8F___Fairytale_Wedding_Elegance_nctvyl",
     "status": "ready",
     "width": 735,
     "height": 1105,
@@ -309,7 +453,13 @@
     "status": "ready",
     "width": 756,
     "height": 1100,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-025-main_ohtrpo",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-025-main_ohtrpo",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-025-main_ohtrpo",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-025-main_ohtrpo"
+    }
   },
   {
     "productId": "prod-026",
@@ -321,7 +471,13 @@
     "status": "ready",
     "width": 903,
     "height": 1200,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-026-main_b7euae",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-026-main_b7euae",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-026-main_b7euae",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-026-main_b7euae"
+    }
   },
   {
     "productId": "prod-027",
@@ -333,7 +489,13 @@
     "status": "ready",
     "width": 974,
     "height": 1200,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-027-main_zxkgoe",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-027-main_zxkgoe",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-027-main_zxkgoe",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-027-main_zxkgoe"
+    }
   },
   {
     "productId": "prod-028",
@@ -345,7 +507,13 @@
     "status": "ready",
     "width": 500,
     "height": 500,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-028-main_znkpi4",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-028-main_znkpi4",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-028-main_znkpi4",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-028-main_znkpi4"
+    }
   },
   {
     "productId": "prod-029",
@@ -357,7 +525,13 @@
     "status": "ready",
     "width": 802,
     "height": 1200,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-029-main_tz7wou",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-029-main_tz7wou",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-029-main_tz7wou",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-029-main_tz7wou"
+    }
   },
   {
     "productId": "prod-030",
@@ -369,7 +543,13 @@
     "status": "ready",
     "width": 356,
     "height": 312,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-030-main_xberzf",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-030-main_xberzf",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-030-main_xberzf",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-030-main_xberzf"
+    }
   },
   {
     "productId": "prod-031",
@@ -381,7 +561,13 @@
     "status": "ready",
     "width": 679,
     "height": 679,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-031-main_ubs2ov",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-031-main_ubs2ov",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-031-main_ubs2ov",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-031-main_ubs2ov"
+    }
   },
   {
     "productId": "prod-032",
@@ -393,7 +579,13 @@
     "status": "ready",
     "width": 191,
     "height": 143,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-032-main_jn41lx",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-032-main_jn41lx",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-032-main_jn41lx",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-032-main_jn41lx"
+    }
   },
   {
     "productId": "prod-033",
@@ -405,7 +597,13 @@
     "status": "ready",
     "width": 176,
     "height": 143,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-033-main_h4cuh7",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-033-main_h4cuh7",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-033-main_h4cuh7",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-033-main_h4cuh7"
+    }
   },
   {
     "productId": "prod-034",
@@ -417,7 +615,13 @@
     "status": "ready",
     "width": 182,
     "height": 254,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-034-main_xp7vbe",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-034-main_xp7vbe",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-034-main_xp7vbe",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-034-main_xp7vbe"
+    }
   },
   {
     "productId": "prod-035",
@@ -429,7 +633,13 @@
     "status": "ready",
     "width": 188,
     "height": 263,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-035-main_y1pkh7",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-035-main_y1pkh7",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-035-main_y1pkh7",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-035-main_y1pkh7"
+    }
   },
   {
     "productId": "prod-036",
@@ -441,7 +651,13 @@
     "status": "ready",
     "width": 800,
     "height": 800,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-036-main_wynaua",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-036-main_wynaua",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-036-main_wynaua",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-036-main_wynaua"
+    }
   },
   {
     "productId": "prod-037",
@@ -453,7 +669,13 @@
     "status": "ready",
     "width": 228,
     "height": 258,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-037-main_hoi6x0",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-037-main_hoi6x0",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-037-main_hoi6x0",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-037-main_hoi6x0"
+    }
   },
   {
     "productId": "prod-038",
@@ -465,7 +687,13 @@
     "status": "ready",
     "width": 1200,
     "height": 1200,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-038-main_j5icoz",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-038-main_j5icoz",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-038-main_j5icoz",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-038-main_j5icoz"
+    }
   },
   {
     "productId": "prod-039",
@@ -477,7 +705,13 @@
     "status": "ready",
     "width": 228,
     "height": 258,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-039-main_xvopbf",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-039-main_xvopbf",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-039-main_xvopbf",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-039-main_xvopbf"
+    }
   },
   {
     "productId": "prod-040",
@@ -489,7 +723,13 @@
     "status": "ready",
     "width": 1080,
     "height": 1167,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-040-main_uohzt2",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-040-main_uohzt2",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-040-main_uohzt2",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-040-main_uohzt2"
+    }
   },
   {
     "productId": "prod-041",
@@ -501,7 +741,13 @@
     "status": "ready",
     "width": 60,
     "height": 90,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-041-main_duv3ip",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-041-main_duv3ip",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-041-main_duv3ip",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-041-main_duv3ip"
+    }
   },
   {
     "productId": "prod-042",
@@ -513,7 +759,13 @@
     "status": "ready",
     "width": 1080,
     "height": 1200,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-042-main_cozqmw",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-042-main_cozqmw",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-042-main_cozqmw",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-042-main_cozqmw"
+    }
   },
   {
     "productId": "prod-043",
@@ -525,7 +777,13 @@
     "status": "ready",
     "width": 1024,
     "height": 1024,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-043-main_ewimgx",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-043-main_ewimgx",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-043-main_ewimgx",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-043-main_ewimgx"
+    }
   },
   {
     "productId": "prod-044",
@@ -537,7 +795,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-044-main_skiand",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-044-main_skiand",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-044-main_skiand",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-044-main_skiand"
+    }
   },
   {
     "productId": "prod-045",
@@ -549,7 +813,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-045-main_ii7lfz",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-045-main_ii7lfz",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-045-main_ii7lfz",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-045-main_ii7lfz"
+    }
   },
   {
     "productId": "prod-046",
@@ -561,7 +831,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-046-main_sb8ly1",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-046-main_sb8ly1",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-046-main_sb8ly1",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-046-main_sb8ly1"
+    }
   },
   {
     "productId": "prod-047",
@@ -573,7 +849,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-047-main_rfg4rx",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-047-main_rfg4rx",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-047-main_rfg4rx",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-047-main_rfg4rx"
+    }
   },
   {
     "productId": "prod-048",
@@ -585,7 +867,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-048-main_oeqral",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-048-main_oeqral",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-048-main_oeqral",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-048-main_oeqral"
+    }
   },
   {
     "productId": "prod-049",
@@ -597,7 +885,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-049-main_fcp4bu",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-049-main_fcp4bu",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-049-main_fcp4bu",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-049-main_fcp4bu"
+    }
   },
   {
     "productId": "prod-050",
@@ -609,7 +903,13 @@
     "status": "ready",
     "width": 126,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-050-main_ite8e0",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-050-main_ite8e0",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-050-main_ite8e0",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-050-main_ite8e0"
+    }
   },
   {
     "productId": "prod-051",
@@ -621,7 +921,13 @@
     "status": "ready",
     "width": 225,
     "height": 225,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-051-main_i27pgq",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-051-main_i27pgq",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-051-main_i27pgq",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-051-main_i27pgq"
+    }
   },
   {
     "productId": "prod-052",
@@ -633,7 +939,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-052-main_mdgswg",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-052-main_mdgswg",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-052-main_mdgswg",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-052-main_mdgswg"
+    }
   },
   {
     "productId": "prod-053",
@@ -645,7 +957,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-053-main_ggx7yk",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-053-main_ggx7yk",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-053-main_ggx7yk",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-053-main_ggx7yk"
+    }
   },
   {
     "productId": "prod-054",
@@ -657,7 +975,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-054-main_l0ihpq",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-054-main_l0ihpq",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-054-main_l0ihpq",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-054-main_l0ihpq"
+    }
   },
   {
     "productId": "prod-055",
@@ -669,7 +993,13 @@
     "status": "ready",
     "width": 181,
     "height": 181,
-    "format": "webp"
+    "format": "webp",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-055-main_ugpgls",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-055-main_ugpgls",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-055-main_ugpgls",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-055-main_ugpgls"
+    }
   },
   {
     "productId": "prod-056",
@@ -681,6 +1011,12 @@
     "status": "ready",
     "width": 387,
     "height": 516,
-    "format": "jpg"
+    "format": "jpg",
+    "optimizedUrls": {
+      "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-056-main_vnrac6",
+      "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-056-main_vnrac6",
+      "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-056-main_vnrac6",
+      "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-056-main_vnrac6"
+    }
   }
 ]

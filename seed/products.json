@@ -73,14 +73,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784986700/Pin_by_sardarni__dsgose.jpg",
-        "publicId": "Pin_by_sardarni__dsgose",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012149/prod-001-main_fohdhr.jpg",
+        "publicId": "prod-001-main_fohdhr",
         "alt": "Blush Pink Lehenga by Kalki Fashion for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 675,
         "height": 1200,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-001-main_fohdhr",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-001-main_fohdhr",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-001-main_fohdhr",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-001-main_fohdhr"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-001-main_fohdhr",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-001-main_fohdhr",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-001-main_fohdhr"
       }
     ],
     "tags": [
@@ -170,14 +179,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784987908/__13_mqqeuf.jpg",
-        "publicId": "__13_mqqeuf",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012149/prod-002-main_sx8ybb.jpg",
+        "publicId": "prod-002-main_sx8ybb",
         "alt": "Maroon Lehenga by Koskii for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-002-main_sx8ybb",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-002-main_sx8ybb",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-002-main_sx8ybb",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-002-main_sx8ybb"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-002-main_sx8ybb",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-002-main_sx8ybb",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-002-main_sx8ybb"
       }
     ],
     "tags": [
@@ -267,14 +285,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784987982/Emerald_Elegance__A_Regal_Dark_Green_Lehenga_Look_zodlgo.jpg",
-        "publicId": "Emerald_Elegance__A_Regal_Dark_Green_Lehenga_Look_zodlgo",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-003-main_mcnkw9.jpg",
+        "publicId": "prod-003-main_mcnkw9",
         "alt": "Emerald Green Lehenga by Mohey for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-003-main_mcnkw9",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-003-main_mcnkw9",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-003-main_mcnkw9",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-003-main_mcnkw9"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-003-main_mcnkw9",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-003-main_mcnkw9",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-003-main_mcnkw9"
       }
     ],
     "tags": [
@@ -364,14 +391,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988072/I_love_levender_outfits_dtjdp9.jpg",
-        "publicId": "I_love_levender_outfits_dtjdp9",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-004-main_qalrfc.jpg",
+        "publicId": "prod-004-main_qalrfc",
         "alt": "Lavender Lehenga by Aza Fashions for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 735,
         "height": 1105,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-004-main_qalrfc",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-004-main_qalrfc",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-004-main_qalrfc",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-004-main_qalrfc"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-004-main_qalrfc",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-004-main_qalrfc",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-004-main_qalrfc"
       }
     ],
     "tags": [
@@ -437,14 +473,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988419/Cream_Organza_Saree_Sequinned_Embellished_Border_Wedding_Festive_Ethnic_Wear_wcgumv.jpg",
-        "publicId": "Cream_Organza_Saree_Sequinned_Embellished_Border_Wedding_Festive_Ethnic_Wear_wcgumv",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-005-main_p5oa9k.jpg",
+        "publicId": "prod-005-main_p5oa9k",
         "alt": "Ivory Saree by Biba for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 980,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-005-main_p5oa9k",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-005-main_p5oa9k",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-005-main_p5oa9k",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-005-main_p5oa9k"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-005-main_p5oa9k",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-005-main_p5oa9k",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-005-main_p5oa9k"
       }
     ],
     "tags": [
@@ -510,14 +555,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988474/__13_copy_2_vry9cv.jpg",
-        "publicId": "__13_copy_2_vry9cv",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-006-main_c7xxht.jpg",
+        "publicId": "prod-006-main_c7xxht",
         "alt": "Red Saree by Soch for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-006-main_c7xxht",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-006-main_c7xxht",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-006-main_c7xxht",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-006-main_c7xxht"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-006-main_c7xxht",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-006-main_c7xxht",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-006-main_c7xxht"
       }
     ],
     "tags": [
@@ -583,14 +637,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988534/Buy_Teal_Blue_Crape_Silk_Embroidered_Saree_Online_-_NRF52405_-_YourDesignerWear_dgxwwe.jpg",
-        "publicId": "Buy_Teal_Blue_Crape_Silk_Embroidered_Saree_Online_-_NRF52405_-_YourDesignerWear_dgxwwe",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-007-main_fkixql.jpg",
+        "publicId": "prod-007-main_fkixql",
         "alt": "Teal Saree by Nalli for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 600,
         "height": 900,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-007-main_fkixql",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-007-main_fkixql",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-007-main_fkixql",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-007-main_fkixql"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-007-main_fkixql",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-007-main_fkixql",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-007-main_fkixql"
       }
     ],
     "tags": [
@@ -656,14 +719,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784986700/Saree_ideas_jin6uc.jpg",
-        "publicId": "Saree_ideas_jin6uc",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012150/prod-008-main_e4xgwv.jpg",
+        "publicId": "prod-008-main_e4xgwv",
         "alt": "Navy Saree by Suta for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1308,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-008-main_e4xgwv",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-008-main_e4xgwv",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-008-main_e4xgwv",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-008-main_e4xgwv"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-008-main_e4xgwv",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-008-main_e4xgwv",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-008-main_e4xgwv"
       }
     ],
     "tags": [
@@ -753,14 +825,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988583/Golden_Noor_Embroidered_Sharara_Set_Champagne_Elegance_Sharara_Ensemble_ahmpdo.jpg",
-        "publicId": "Golden_Noor_Embroidered_Sharara_Set_Champagne_Elegance_Sharara_Ensemble_ahmpdo",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-009-main_wfs3ns.jpg",
+        "publicId": "prod-009-main_wfs3ns",
         "alt": "Gold Kurta Set by Libas for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-009-main_wfs3ns",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-009-main_wfs3ns",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-009-main_wfs3ns",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-009-main_wfs3ns"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-009-main_wfs3ns",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-009-main_wfs3ns",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-009-main_wfs3ns"
       }
     ],
     "tags": [
@@ -850,14 +931,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988647/pakistani_fenci_dress_pv7qom.jpg",
-        "publicId": "pakistani_fenci_dress_pv7qom",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-010-main_wgvt6a.jpg",
+        "publicId": "prod-010-main_wgvt6a",
         "alt": "Beige Kurta Set by Aurelia for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-010-main_wgvt6a",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-010-main_wgvt6a",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-010-main_wgvt6a",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-010-main_wgvt6a"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-010-main_wgvt6a",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-010-main_wgvt6a",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-010-main_wgvt6a"
       }
     ],
     "tags": [
@@ -947,14 +1037,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988701/Elegant_Wine_Purple_Suit_Set_lvuwcj.jpg",
-        "publicId": "Elegant_Wine_Purple_Suit_Set_lvuwcj",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-011-main_mwsdlz.jpg",
+        "publicId": "prod-011-main_mwsdlz",
         "alt": "Wine Kurta Set by Indya for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 735,
         "height": 1105,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-011-main_mwsdlz",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-011-main_mwsdlz",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-011-main_mwsdlz",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-011-main_mwsdlz"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-011-main_mwsdlz",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-011-main_mwsdlz",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-011-main_mwsdlz"
       }
     ],
     "tags": [
@@ -1044,14 +1143,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988745/Emerald_Green_Gold_Embroidered_Dhoti_Suit___Luxury_Ethnic_Wear_elid5h.jpg",
-        "publicId": "Emerald_Green_Gold_Embroidered_Dhoti_Suit___Luxury_Ethnic_Wear_elid5h",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-012-main_cduaia.jpg",
+        "publicId": "prod-012-main_cduaia",
         "alt": "Emerald Green Kurta Set by House of Pataudi for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1308,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-012-main_cduaia",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-012-main_cduaia",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-012-main_cduaia",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-012-main_cduaia"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-012-main_cduaia",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-012-main_cduaia",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-012-main_cduaia"
       }
     ],
     "tags": [
@@ -1117,14 +1225,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784988888/Bridal_crystal_Clutch_Luxury_Gold_Evening_Bag_Rhinestone_Wedding_Purse_ulcapd.jpg",
-        "publicId": "Bridal_crystal_Clutch_Luxury_Gold_Evening_Bag_Rhinestone_Wedding_Purse_ulcapd",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-013-main_tursv6.jpg",
+        "publicId": "prod-013-main_tursv6",
         "alt": "Gold Handbag by Kalki Fashion for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-013-main_tursv6",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-013-main_tursv6",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-013-main_tursv6",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-013-main_tursv6"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-013-main_tursv6",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-013-main_tursv6",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-013-main_tursv6"
       }
     ],
     "tags": [
@@ -1190,14 +1307,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784989874/Silver_Embellished_Evening_Bag___Color__Silver___Size__Os_s3xm88.jpg",
-        "publicId": "Silver_Embellished_Evening_Bag___Color__Silver___Size__Os_s3xm88",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-014-main_ke8ygx.jpg",
+        "publicId": "prod-014-main_ke8ygx",
         "alt": "Silver Handbag by Koskii for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 981,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-014-main_ke8ygx",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-014-main_ke8ygx",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-014-main_ke8ygx",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-014-main_ke8ygx"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-014-main_ke8ygx",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-014-main_ke8ygx",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-014-main_ke8ygx"
       }
     ],
     "tags": [
@@ -1263,14 +1389,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784989949/Maroon_Velvet_Bridal_Clutch_Purse_with_Crystal_Floral_Embellishment_Rose_Clasp_rxuxkg.jpg",
-        "publicId": "Maroon_Velvet_Bridal_Clutch_Purse_with_Crystal_Floral_Embellishment_Rose_Clasp_rxuxkg",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-015-main_buo24j.jpg",
+        "publicId": "prod-015-main_buo24j",
         "alt": "Maroon Handbag by Mohey for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 735,
         "height": 588,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-015-main_buo24j",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-015-main_buo24j",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-015-main_buo24j",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-015-main_buo24j"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-015-main_buo24j",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-015-main_buo24j",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-015-main_buo24j"
       }
     ],
     "tags": [
@@ -1336,14 +1471,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990020/Ivory_Floral_Embellished_Bridal_Clutch_Purse_with_Pearl_Crystal_Detailing_xn3sah.jpg",
-        "publicId": "Ivory_Floral_Embellished_Bridal_Clutch_Purse_with_Pearl_Crystal_Detailing_xn3sah",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-016-main_kofs6e.jpg",
+        "publicId": "prod-016-main_kofs6e",
         "alt": "Ivory Handbag by Aza Fashions for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 735,
         "height": 588,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-016-main_kofs6e",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-016-main_kofs6e",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-016-main_kofs6e",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-016-main_kofs6e"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-016-main_kofs6e",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-016-main_kofs6e",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-016-main_kofs6e"
       }
     ],
     "tags": [
@@ -1409,14 +1553,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990091/Diamond_jewelry_fymhyc.jpg",
-        "publicId": "Diamond_jewelry_fymhyc",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012151/prod-017-main_vrboxw.jpg",
+        "publicId": "prod-017-main_vrboxw",
         "alt": "Silver Jewellery by Biba for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 735,
         "height": 920,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-017-main_vrboxw",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-017-main_vrboxw",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-017-main_vrboxw",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-017-main_vrboxw"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-017-main_vrboxw",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-017-main_vrboxw",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-017-main_vrboxw"
       }
     ],
     "tags": [
@@ -1482,14 +1635,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990141/Mehnaaz_Pearl_Drop_Necklace_Set_-_Champagne_hxa7ad.jpg",
-        "publicId": "Mehnaaz_Pearl_Drop_Necklace_Set_-_Champagne_hxa7ad",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012153/prod-018-main_it24qy.jpg",
+        "publicId": "prod-018-main_it24qy",
         "alt": "Gold Jewellery by Soch for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 981,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-018-main_it24qy",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-018-main_it24qy",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-018-main_it24qy",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-018-main_it24qy"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-018-main_it24qy",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-018-main_it24qy",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-018-main_it24qy"
       }
     ],
     "tags": [
@@ -1555,14 +1717,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990189/Luxury_Green_Bridal_Jewelry_Set_for_Wedding___Emerald_Gold_Necklace_Design_lpn8mw.jpg",
-        "publicId": "Luxury_Green_Bridal_Jewelry_Set_for_Wedding___Emerald_Gold_Necklace_Design_lpn8mw",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012152/prod-019-main_glwvv0.jpg",
+        "publicId": "prod-019-main_glwvv0",
         "alt": "Emerald Green Jewellery by Kalki Fashion for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 735,
         "height": 919,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-019-main_glwvv0",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-019-main_glwvv0",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-019-main_glwvv0",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-019-main_glwvv0"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-019-main_glwvv0",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-019-main_glwvv0",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-019-main_glwvv0"
       }
     ],
     "tags": [
@@ -1628,14 +1799,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990305/__13_copy_3_kzfltz.jpg",
-        "publicId": "__13_copy_3_kzfltz",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012152/prod-020-main_xoxtaj.jpg",
+        "publicId": "prod-020-main_xoxtaj",
         "alt": "Gold Jewellery by Koskii for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 720,
         "height": 1280,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-020-main_xoxtaj",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-020-main_xoxtaj",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-020-main_xoxtaj",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-020-main_xoxtaj"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-020-main_xoxtaj",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-020-main_xoxtaj",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-020-main_xoxtaj"
       }
     ],
     "tags": [
@@ -1701,14 +1881,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990401/WhatsApp_-_91_7043457060___How_To_Order__-_Take_A_Screenshot_of_The_Product_-_Send_It_On_WhatsApp_-_91_7043457060_-_Get_It_Delivered_To_Your_Doorstep_twsnwj.jpg",
-        "publicId": "WhatsApp_-_91_7043457060___How_To_Order__-_Take_A_Screenshot_of_The_Product_-_Send_It_On_WhatsApp_-_91_7043457060_-_Get_It_Delivered_To_Your_Doorstep_twsnwj",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012152/prod-021-main_r5fs4e.jpg",
+        "publicId": "prod-021-main_r5fs4e",
         "alt": "Gold Watch by Mohey for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
-        "width": 736,
-        "height": 982,
-        "format": "jpg"
+        "width": 720,
+        "height": 959,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-021-main_r5fs4e",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-021-main_r5fs4e",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-021-main_r5fs4e",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-021-main_r5fs4e"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-021-main_r5fs4e",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-021-main_r5fs4e",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-021-main_r5fs4e"
       }
     ],
     "tags": [
@@ -1774,14 +1963,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990444/Silver_Watch_and_Heart_Bracelet_Set_Roman_Numeral_Dial_Quartz_Jewelry_-_Etsy_xgzsvo.jpg",
-        "publicId": "Silver_Watch_and_Heart_Bracelet_Set_Roman_Numeral_Dial_Quartz_Jewelry_-_Etsy_xgzsvo",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012153/prod-022-main_bix2jz.jpg",
+        "publicId": "prod-022-main_bix2jz",
         "alt": "Silver Watch by Aza Fashions for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 893,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-022-main_bix2jz",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-022-main_bix2jz",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-022-main_bix2jz",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-022-main_bix2jz"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-022-main_bix2jz",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-022-main_bix2jz",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-022-main_bix2jz"
       }
     ],
     "tags": [
@@ -1847,14 +2045,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990553/Luxury_Rose_Gold_Women_s_Watch_with_Royal_Blue_Dial_nekegz.jpg",
-        "publicId": "Luxury_Rose_Gold_Women_s_Watch_with_Royal_Blue_Dial_nekegz",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012153/prod-023-main_wvh4gb.jpg",
+        "publicId": "prod-023-main_wvh4gb",
         "alt": "Navy Watch by Indya for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
         "width": 736,
         "height": 1104,
-        "format": "jpg"
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-023-main_wvh4gb",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-023-main_wvh4gb",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-023-main_wvh4gb",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-023-main_wvh4gb"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-023-main_wvh4gb",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-023-main_wvh4gb",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-023-main_wvh4gb"
       }
     ],
     "tags": [
@@ -1920,14 +2127,23 @@
     ],
     "images": [
       {
-        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1784990356/Roupas_Femininas_Masculinas_Loja_de_Moda_Online_n9apeb.jpg",
-        "publicId": "Roupas_Femininas_Masculinas_Loja_de_Moda_Online_n9apeb",
+        "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-024-main_ea0apl.jpg",
+        "publicId": "prod-024-main_ea0apl",
         "alt": "Gold Watch by House of Pataudi for Indian wedding occasions",
         "isPrimary": true,
         "imageStatus": "ready",
-        "width": 720,
-        "height": 959,
-        "format": "jpg"
+        "width": 736,
+        "height": 982,
+        "format": "jpg",
+        "optimizedUrls": {
+          "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-024-main_ea0apl",
+          "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-024-main_ea0apl",
+          "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_900,q_auto,w_1400/prod-024-main_ea0apl",
+          "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-024-main_ea0apl"
+        },
+        "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_320,q_auto,w_240/prod-024-main_ea0apl",
+        "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_960,q_auto,w_720/prod-024-main_ea0apl",
+        "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1400,q_auto,w_1000/prod-024-main_ea0apl"
       }
     ],
     "tags": [

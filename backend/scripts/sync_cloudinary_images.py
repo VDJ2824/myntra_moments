@@ -11,6 +11,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import cloudinary
+import cloudinary.api
+import cloudinary.search
 import cloudinary.uploader
 from cloudinary.utils import cloudinary_url
 from dotenv import load_dotenv
@@ -85,6 +87,64 @@ def delivery_url(public_id: str) -> str:
     return url
 
 
+def optimized_urls(public_id: str) -> dict:
+    thumbnail, _ = cloudinary_url(
+        public_id, secure=True, fetch_format="auto", quality="auto", width=240, height=320, crop="fill"
+    )
+    card, _ = cloudinary_url(
+        public_id, secure=True, fetch_format="auto", quality="auto", width=720, height=960, crop="fill"
+    )
+    hero, _ = cloudinary_url(
+        public_id, secure=True, fetch_format="auto", quality="auto", width=1400, height=900, crop="fill"
+    )
+    detail, _ = cloudinary_url(
+        public_id, secure=True, fetch_format="auto", quality="auto", width=1000, height=1400, crop="limit"
+    )
+    return {"thumbnail": thumbnail, "card": card, "hero": hero, "detail": detail}
+
+
+def product_image_prefix(entry: dict) -> str | None:
+    product_id = entry.get("productId", "")
+    if not product_id.startswith("prod-"):
+        return None
+    expected = Path(entry.get("expectedFilename", "")).stem
+    if expected.startswith(f"{product_id}-main"):
+        return f"{product_id}-main"
+    return f"{product_id}-main"
+
+
+def find_existing_product_asset(entry: dict) -> dict | None:
+    prefix = product_image_prefix(entry)
+    if not prefix:
+        return None
+    result = (
+        cloudinary.Search()
+        .expression(f'asset_folder="myntra-moments/products" AND filename:{prefix}*')
+        .sort_by("created_at", "desc")
+        .max_results(10)
+        .execute()
+    )
+    resources = result.get("resources", [])
+    if not resources:
+        return None
+    exact_prefix_matches = [
+        resource
+        for resource in resources
+        if (resource.get("filename") or resource.get("public_id") or "").startswith(prefix)
+    ]
+    return exact_prefix_matches[0] if exact_prefix_matches else resources[0]
+
+
+def apply_asset_to_manifest_entry(entry: dict, resource: dict) -> None:
+    entry["publicId"] = resource["public_id"]
+    entry["cloudinaryUrl"] = resource["secure_url"]
+    entry["status"] = "ready"
+    entry["width"] = resource.get("width")
+    entry["height"] = resource.get("height")
+    entry["format"] = resource.get("format")
+    entry["optimizedUrls"] = optimized_urls(resource["public_id"])
+
+
 def report_unmatched_files(manifest: list[dict]) -> list[str]:
     expected = {entry["expectedFilename"] for entry in manifest}
     files = {
@@ -108,6 +168,14 @@ def update_seed_payloads(manifest: list[dict]) -> tuple[list[dict], list[dict]]:
         image["url"] = entry["cloudinaryUrl"]
         image["publicId"] = entry["publicId"]
         image["imageStatus"] = "ready"
+        image["width"] = entry.get("width") or image.get("width")
+        image["height"] = entry.get("height") or image.get("height")
+        image["format"] = entry.get("format") or image.get("format")
+        if entry.get("optimizedUrls"):
+            image["optimizedUrls"] = entry["optimizedUrls"]
+            image["thumbnailUrl"] = entry["optimizedUrls"]["thumbnail"]
+            image["cardUrl"] = entry["optimizedUrls"]["card"]
+            image["detailUrl"] = entry["optimizedUrls"]["detail"]
 
     hero = manifest_by_product.get("occasion-wedding")
     if hero and hero.get("cloudinaryUrl"):
@@ -155,7 +223,7 @@ async def sync_mongodb(products: list[dict], occasions: list[dict]) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Sync Wedding seed images to Cloudinary.")
+    parser = argparse.ArgumentParser(description="Sync seed images to Cloudinary.")
     parser.add_argument("--dry-run", action="store_true", help="Report intended uploads only.")
     parser.add_argument(
         "--link-existing",
@@ -180,6 +248,11 @@ def main() -> None:
         file_path = IMAGE_DIR / entry["expectedFilename"]
         if not file_path.exists():
             if args.link_existing:
+                resource = find_existing_product_asset(entry)
+                if resource:
+                    apply_asset_to_manifest_entry(entry, resource)
+                    skipped += 1
+                    continue
                 entry["cloudinaryUrl"] = delivery_url(entry["publicId"])
                 entry["status"] = "ready"
                 skipped += 1
