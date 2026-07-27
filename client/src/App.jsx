@@ -5,6 +5,7 @@ import RegisterPage from './pages/RegisterPage';
 import LoginPage from './pages/LoginPage';
 import DashboardPage from './pages/DashboardPage';
 import MomentsPage from './pages/MomentsPage';
+import ProductsPage from './pages/ProductsPage';
 import MomentBuilderPage from './pages/MomentBuilderPage';
 import SavedMomentsPage from './pages/SavedMomentsPage';
 import WishlistPage from './pages/WishlistPage';
@@ -27,6 +28,7 @@ export default function App() {
       >
         <Route index element={<DashboardPage />} />
         <Route path="moments" element={<MomentsPage />} />
+        <Route path="products" element={<ProductsPage />} />
         <Route path="moments/builder" element={<MomentBuilderPage />} />
         <Route path="saved-moments" element={<SavedMomentsPage />} />
         <Route path="wishlist" element={<WishlistPage />} />

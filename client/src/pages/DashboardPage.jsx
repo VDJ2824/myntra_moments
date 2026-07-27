@@ -155,24 +155,9 @@ function FirstMomentHero() {
             <Link className="primary-button" to="/moments/builder">
               Start a Moment
             </Link>
-          </div>
-
-          <div className="first-moment-metrics">
-            <article className="mini-card first-moment-metric first-moment-metric-wide">
-              <p>Builder access</p>
-              <strong>Live</strong>
-              <span>Connected to your active session and profile details.</span>
-            </article>
-            <article className="mini-card first-moment-metric">
-              <p>Looks planned</p>
-              <strong>0</strong>
-              <span>Perfect time to start the first one.</span>
-            </article>
-            <article className="mini-card first-moment-metric">
-              <p>Saved moments</p>
-              <strong>0</strong>
-              <span>Your future accepted looks will appear here.</span>
-            </article>
+            <Link className="ghost-button" to="/products">
+              Browse products
+            </Link>
           </div>
         </div>
 
@@ -202,6 +187,24 @@ function FirstMomentHero() {
             ))}
           </div>
         </div>
+      </section>
+
+      <section className="first-moment-metrics">
+        <article className="mini-card first-moment-metric first-moment-metric-wide">
+          <p>Builder access</p>
+          <strong>Live</strong>
+          <span>Connected to your active session and profile details.</span>
+        </article>
+        <article className="mini-card first-moment-metric">
+          <p>Looks planned</p>
+          <strong>0</strong>
+          <span>Perfect time to start the first one.</span>
+        </article>
+        <article className="mini-card first-moment-metric">
+          <p>Saved moments</p>
+          <strong>0</strong>
+          <span>Your future accepted looks will appear here.</span>
+        </article>
       </section>
 
       <section className="card-grid first-moment-feature-grid">
