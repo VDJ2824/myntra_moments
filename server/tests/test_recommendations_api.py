@@ -14,6 +14,7 @@ class StubUserRepository:
     async def find_by_id(self, user_id: str):
         return {
             "_id": user_id,
+            "gender": "Woman",
             "addresses": [
                 {
                     "id": "addr-001",

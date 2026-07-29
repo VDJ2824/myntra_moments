@@ -1,5 +1,6 @@
 from pydantic import BaseModel, EmailStr, Field, model_validator
 
+from app.schemas.enums import UserGender
 from app.schemas.user import AddressPublic, UserPublic
 
 
@@ -19,6 +20,7 @@ class ProfileUpdateRequest(BaseModel):
     name: str = Field(min_length=2, max_length=120)
     email: EmailStr
     phone: str = Field(min_length=7, max_length=20)
+    gender: UserGender = ""
 
 
 class AddressEnvelope(BaseModel):

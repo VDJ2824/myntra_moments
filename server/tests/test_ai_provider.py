@@ -37,7 +37,7 @@ async def test_gemini_extract_preferences_uses_structured_output_payload():
                                         "accessories": ["Sunglasses"],
                                         "size": "M",
                                         "styleKeywords": ["comfortable"],
-                                        "requiredDate": "2026-07-25",
+                                        "requiredDate": "2026-07-30",
                                         "colourFamilies": ["Warm"],
                                         "confidence": {"occasion": 0.92},
                                         "ambiguities": [],

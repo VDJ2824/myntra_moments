@@ -7,15 +7,16 @@ import StatusView from '../components/StatusView';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../components/ToastProvider';
 import {
-  ACCESSORY_OPTIONS,
   BUDGET_OPTIONS,
   COLOUR_SWATCHES,
   NO_ACCESSORY_OPTION,
   NO_PREFERENCE_COLOUR,
   SIZE_OPTIONS,
   TODAY_ISO,
+  accessoryOptionsFromOccasion,
   buildGeneratePayload,
   clearDraftFromStorage,
+  displayAccessory,
   getDefaultWizardState,
   loadDraftFromStorage,
   mergeUnique,
@@ -28,7 +29,8 @@ import {
   togglePreferredColour,
   validateStep
 } from '../moment-builder/utils';
-import { withDisplayOnlyOccasions } from '../moment-builder/displayOccasions';
+import { getOccasionCover } from '../moment-builder/occasionCover';
+import { dedupeOccasions } from '../moment-builder/displayOccasions';
 
 const STEP_TITLES = [
   'Choose your moment',
@@ -68,14 +70,14 @@ const FALLBACK_OCCASIONS = [
   },
   {
     id: 'occasion-fest',
-    name: 'Fest',
+    name: 'College Fest',
     slug: 'fest',
-    description: 'Bright festive looks with movement, colour, and polished accents.',
-    gradientStart: '#FF7A18',
-    gradientEnd: '#AF002D',
-    accentColour: '#FFE0C2',
+    description: 'Campus-ready looks with confident colour, movement, and playful polish.',
+    gradientStart: '#FF6B6B',
+    gradientEnd: '#A044FF',
+    accentColour: '#FFE3F1',
     heroImage: '/images/register/festive-pulse.png',
-    suggestedAccessoryTypes: ['Jewellery', 'Scarf'],
+    suggestedAccessoryTypes: ['Purses', 'Chains', 'Earrings', 'Sandals', 'Casual Shoes', 'Sunglasses'],
     styleKeywords: ['Traditional', 'Trendy', 'Glamorous']
   },
   {
@@ -99,7 +101,7 @@ const FALLBACK_OCCASIONS = [
     gradientEnd: '#FF6F61',
     accentColour: '#FFF0D9',
     heroImage: '/images/register/weekend-escape.png',
-    suggestedAccessoryTypes: ['Sunglasses', 'Footwear'],
+    suggestedAccessoryTypes: ['Sandals', 'Casual Shoes', 'Sunglasses', 'Trolley Bags'],
     styleKeywords: ['Comfortable', 'Relaxed', 'Trendy']
   },
   {
@@ -111,7 +113,7 @@ const FALLBACK_OCCASIONS = [
     gradientEnd: '#240B36',
     accentColour: '#F7D5E1',
     heroImage: '/images/register/sunset-soiree.png',
-    suggestedAccessoryTypes: ['Handbag', 'Jewellery'],
+    suggestedAccessoryTypes: ['Heels', 'Purses', 'Necklaces', 'Earrings', 'Casual Shoes', 'Watches', 'Chains'],
     styleKeywords: ['Elegant', 'Glamorous', 'Minimal']
   },
   {
@@ -123,7 +125,7 @@ const FALLBACK_OCCASIONS = [
     gradientEnd: '#FF5E62',
     accentColour: '#FFE4D8',
     heroImage: '/images/register/weekend-escape.png',
-    suggestedAccessoryTypes: ['Footwear', 'Handbag'],
+    suggestedAccessoryTypes: ['Sneakers', 'Handbags', 'Watches', 'Backpacks'],
     styleKeywords: ['Comfortable', 'Relaxed', 'Trendy']
   }
 ];
@@ -167,16 +169,6 @@ function StepProgress({ step }) {
       })}
     </ol>
   );
-}
-
-function imageSource(image) {
-  if (!image) {
-    return '';
-  }
-  if (typeof image === 'string') {
-    return image;
-  }
-  return image.heroUrl ?? image.detailUrl ?? image.cardUrl ?? image.url ?? image.optimizedUrls?.hero ?? image.optimizedUrls?.card ?? '';
 }
 
 function formatCurrency(value) {
@@ -247,34 +239,39 @@ function formatAddressLabel(address) {
   return [address.label, address.city, address.state].filter(Boolean).join(' · ');
 }
 
-function OccasionCard({ occasion, active, onSelect }) {
+function OccasionCard({ occasion, active, onSelect, profileGender }) {
   return (
     <button
       type="button"
-      className={`builder-option-card builder-occasion-card${active ? ' active' : ''}${occasion.displayOnly ? ' disabled' : ''}`}
-      onClick={occasion.displayOnly ? undefined : onSelect}
+      className={`builder-option-card builder-occasion-card moment-card${active ? ' active' : ''}`}
+      onClick={onSelect}
       aria-pressed={active}
-      aria-disabled={occasion.displayOnly ? 'true' : undefined}
-      aria-label={occasion.displayOnly ? `${occasion.name} coming soon` : `Choose ${occasion.name}`}
+      aria-label={`Choose ${occasion.name}`}
       style={{
         '--option-start': occasion.gradientStart,
         '--option-end': occasion.gradientEnd,
         '--option-accent': occasion.accentColour
       }}
     >
-      <div className="builder-occasion-image-wrap">
+      <div className="builder-occasion-image-wrap moment-card__image-wrap">
         <ImageWithFallback
-          src={imageSource(occasion.heroImage)}
+          src={getOccasionCover(occasion, profileGender, 'card')}
           alt={occasion.name}
-          className="builder-occasion-image"
+          className="builder-occasion-image moment-card__image"
           placeholderLabel={occasion.name[0]}
         />
         <span className="builder-occasion-check" aria-hidden="true">{active ? '✓' : ''}</span>
       </div>
-      <div className="builder-card-copy">
+      <div className="builder-card-copy moment-card__content">
         <div className="builder-card-heading">
           <strong>{occasion.name}</strong>
-          <span>{occasion.description}</span>
+          <span
+            className="moment-card__description"
+            title={occasion.description}
+            aria-label={occasion.description}
+          >
+            {occasion.description}
+          </span>
         </div>
       </div>
     </button>
@@ -308,6 +305,9 @@ function RecommendationResult({
   const combinations = recommendation.combinations ?? [];
   const addressLabel = formatAddressLabel(deliveryAddress);
   const stageEntries = Object.entries(recommendation.stageCounts ?? {});
+  const profileSuggestion = recommendation.noResultSuggestions?.find(
+    (suggestion) => suggestion.action === 'CHANGE_PROFILE'
+  );
 
   if (!combinations.length) {
     return (
@@ -351,6 +351,11 @@ function RecommendationResult({
             </div>
           ) : null}
           <div className="inline-actions wrap-actions">
+            {profileSuggestion ? (
+              <Link className="primary-button compact-button button-link" to="/profile">
+                Go to Profile
+              </Link>
+            ) : null}
             <button type="button" className="ghost-button compact-button" onClick={onClearResults}>
               Adjust preferences
             </button>
@@ -546,7 +551,9 @@ export default function MomentBuilderPage() {
           return;
         }
 
-        const nextOccasions = response.data.occasions?.length ? response.data.occasions : FALLBACK_OCCASIONS;
+        const nextOccasions = dedupeOccasions(
+          response.data.occasions?.length ? response.data.occasions : FALLBACK_OCCASIONS
+        );
         setOccasions(nextOccasions);
         const storedDraft = loadDraftFromStorage();
         const defaults = getDefaultWizardState(user);
@@ -561,7 +568,7 @@ export default function MomentBuilderPage() {
         if (!ignore) {
           const defaults = getDefaultWizardState(user);
           const storedDraft = loadDraftFromStorage();
-          setOccasions(FALLBACK_OCCASIONS);
+          setOccasions(dedupeOccasions(FALLBACK_OCCASIONS));
           setWizard(
             storedDraft
               ? { ...defaults, ...normalizeWizardDraft(storedDraft, FALLBACK_OCCASIONS) }
@@ -619,9 +626,19 @@ export default function MomentBuilderPage() {
   useEffect(() => {
     const recreatedMoment = location.state?.recreatedMoment;
     const wishlistPrefill = location.state?.wishlistPrefill;
+    const selectedOccasionFromState = location.state?.selectedOccasion;
 
     if (recreatedMoment) {
       setRecommendation(recreatedMoment);
+    }
+
+    if (selectedOccasionFromState) {
+      setWizard((current) => ({
+        ...current,
+        occasionId: selectedOccasionFromState.id ?? current.occasionId,
+        occasionSlug: selectedOccasionFromState.slug ?? current.occasionSlug,
+        occasionName: selectedOccasionFromState.name ?? current.occasionName
+      }));
     }
 
     if (wishlistPrefill) {
@@ -647,6 +664,10 @@ export default function MomentBuilderPage() {
   const selectedAddress =
     addresses.find((address) => address.id === wizard.deliveryAddressId) ?? null;
   const theme = themeFromOccasion(selectedOccasion);
+  const accessoryOptions = useMemo(
+    () => accessoryOptionsFromOccasion(selectedOccasion),
+    [selectedOccasion]
+  );
 
   function updateWizard(fields) {
     if (recommendation) {
@@ -658,10 +679,19 @@ export default function MomentBuilderPage() {
   }
 
   function selectOccasion(occasion) {
+    const allowedAccessories = new Set(
+      accessoryOptionsFromOccasion(occasion).map((item) => item.value)
+    );
+    const nextAccessories = wizard.accessories.filter((item) => allowedAccessories.has(item));
     updateWizard({
       occasionId: occasion.id,
       occasionSlug: occasion.slug,
-      occasionName: occasion.name
+      occasionName: occasion.name,
+      accessories: nextAccessories.length
+        ? nextAccessories
+        : wizard.accessories.includes(NO_ACCESSORY_OPTION)
+          ? [NO_ACCESSORY_OPTION]
+          : []
     });
   }
 
@@ -846,6 +876,15 @@ export default function MomentBuilderPage() {
           <StepProgress step={step} />
         </div>
 
+        <div className="builder-step-actions" aria-label="Moment builder navigation">
+          <button type="button" className="ghost-button" onClick={goBack} disabled={step === 1 || isGenerating}>
+            Back
+          </button>
+          <button type="button" className="primary-button" onClick={goNext} disabled={step === 5 || isGenerating}>
+            Next
+          </button>
+        </div>
+
         <div className="builder-step-panel" key={step}>
           {step === 1 ? (
             <div className="stack">
@@ -878,11 +917,12 @@ export default function MomentBuilderPage() {
               {errors.requiredDate ? <p className="form-error">{errors.requiredDate}</p> : null}
 
               <div className="builder-occasion-grid">
-                {withDisplayOnlyOccasions(occasions).map((occasion) => (
+                {dedupeOccasions(occasions).map((occasion) => (
                   <OccasionCard
                     key={occasion.id}
                     occasion={occasion}
                     active={wizard.occasionId === occasion.id}
+                    profileGender={user?.gender}
                     onSelect={() => selectOccasion(occasion)}
                   />
                 ))}
@@ -1010,14 +1050,14 @@ export default function MomentBuilderPage() {
               </div>
 
               <div className="builder-accessory-grid">
-                {ACCESSORY_OPTIONS.map((accessory) => {
-                  const active = wizard.accessories.includes(accessory);
+                {accessoryOptions.map((accessory) => {
+                  const active = wizard.accessories.includes(accessory.value);
                   return (
                     <button
-                      key={accessory}
+                      key={accessory.value}
                       type="button"
                       className={`builder-option-card builder-accessory-card${active ? ' active' : ''}`}
-                      onClick={() => changeAccessory(accessory)}
+                      onClick={() => changeAccessory(accessory.value)}
                       aria-pressed={active}
                     >
                       <span className="builder-accessory-icon" aria-hidden="true">
@@ -1030,7 +1070,7 @@ export default function MomentBuilderPage() {
                         {accessory === 'Scarf' ? '🧣' : ''}
                         {accessory === NO_ACCESSORY_OPTION ? '—' : ''}
                       </span>
-                      <strong>{accessory}</strong>
+                      <strong>{accessory.label}</strong>
                     </button>
                   );
                 })}
@@ -1123,7 +1163,7 @@ export default function MomentBuilderPage() {
                     value={
                       wizard.accessories.includes(NO_ACCESSORY_OPTION)
                         ? 'None'
-                        : wizard.accessories.join(', ') || 'No accessories selected'
+                        : wizard.accessories.map((item) => displayAccessory(item)).join(', ') || 'No accessories selected'
                     }
                     onEdit={() => jumpToStep(4)}
                   />
@@ -1147,16 +1187,6 @@ export default function MomentBuilderPage() {
           ) : null}
         </div>
 
-        <div className="builder-footer-actions">
-          <button type="button" className="ghost-button" onClick={goBack} disabled={step === 1 || isGenerating}>
-            Back
-          </button>
-          {step < 5 ? (
-            <button type="button" className="primary-button" onClick={goNext}>
-              Next
-            </button>
-          ) : null}
-        </div>
       </section>
 
       {recommendation ? (

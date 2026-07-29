@@ -2,8 +2,10 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { apiClient } from '../api/client';
 import ImageWithFallback from '../components/ImageWithFallback';
+import { useAuth } from '../context/AuthContext';
+import { getOccasionCover } from '../moment-builder/occasionCover';
 import StatusView from '../components/StatusView';
-import { withDisplayOnlyOccasions } from '../moment-builder/displayOccasions';
+import { dedupeOccasions } from '../moment-builder/displayOccasions';
 
 const firstMomentSlides = [
   {
@@ -25,16 +27,6 @@ const firstMomentSlides = [
     alt: 'Model in a contemporary festive outfit with warm orange and rose tones.'
   }
 ];
-
-function imageSource(image) {
-  if (!image) {
-    return '';
-  }
-  if (typeof image === 'string') {
-    return image;
-  }
-  return image.heroUrl ?? image.detailUrl ?? image.cardUrl ?? image.url ?? image.optimizedUrls?.hero ?? image.optimizedUrls?.card ?? '';
-}
 
 function Carousel({ slides }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -234,22 +226,29 @@ function FirstMomentHero() {
   );
 }
 
-function OccasionCard({ occasion }) {
+function OccasionCard({ occasion, profileGender }) {
   return (
-    <article className="feature-card occasion-card">
+    <article className="feature-card occasion-card moment-card">
       <div className="occasion-swatch" style={{ '--start': occasion.gradientStart, '--end': occasion.gradientEnd }} />
-      <ImageWithFallback
-        src={imageSource(occasion.heroImage)}
-        alt={occasion.name}
-        className="occasion-image"
-        placeholderLabel={occasion.name[0]}
-      />
-      <div className="card-copy">
+      <div className="moment-card__image-wrap">
+        <ImageWithFallback
+          src={getOccasionCover(occasion, profileGender, 'card')}
+          alt={occasion.name}
+          className="occasion-image moment-card__image"
+          placeholderLabel={occasion.name[0]}
+        />
+      </div>
+      <div className="card-copy moment-card__content">
         <div className="occasion-card-heading">
           <h3>{occasion.name}</h3>
-          {occasion.displayOnly ? <span className="status-chip">Preview only</span> : null}
         </div>
-        <p>{occasion.description}</p>
+        <p
+          className="moment-card__description"
+          title={occasion.description}
+          aria-label={occasion.description}
+        >
+          {occasion.description}
+        </p>
       </div>
     </article>
   );
@@ -289,6 +288,7 @@ function SkeletonGrid({ count = 3, className = '' }) {
 }
 
 export default function DashboardPage() {
+  const { user } = useAuth();
   const [homepage, setHomepage] = useState(null);
   const [status, setStatus] = useState({ isLoading: true, error: '' });
 
@@ -318,7 +318,7 @@ export default function DashboardPage() {
 
   const savedMoment = homepage?.featuredSavedMoment;
   const hasCarousel = Boolean(homepage?.carousel?.length);
-  const displayOccasions = withDisplayOnlyOccasions(homepage?.occasions ?? []);
+  const displayOccasions = dedupeOccasions(homepage?.occasions ?? []);
   const hasOccasions = Boolean(displayOccasions.length);
   const isFirstMomentExperience = !savedMoment;
   const sections = useMemo(
@@ -384,7 +384,7 @@ export default function DashboardPage() {
         {displayOccasions.length ? (
           <div className="card-grid occasion-grid">
             {displayOccasions.map((occasion) => (
-              <OccasionCard key={occasion.id} occasion={occasion} />
+              <OccasionCard key={occasion.id} occasion={occasion} profileGender={user?.gender} />
             ))}
           </div>
         ) : isFirstMomentExperience ? null : (

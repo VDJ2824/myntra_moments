@@ -2,19 +2,13 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { apiClient } from '../api/client';
 import ImageWithFallback from '../components/ImageWithFallback';
+import { useAuth } from '../context/AuthContext';
+import { getOccasionCover } from '../moment-builder/occasionCover';
 import StatusView from '../components/StatusView';
-
-function imageSource(image) {
-  if (!image) {
-    return '';
-  }
-  if (typeof image === 'string') {
-    return image;
-  }
-  return image.heroUrl ?? image.detailUrl ?? image.cardUrl ?? image.url ?? image.optimizedUrls?.hero ?? image.optimizedUrls?.card ?? '';
-}
+import { dedupeOccasions } from '../moment-builder/displayOccasions';
 
 export default function MomentsPage() {
+  const { user } = useAuth();
   const [occasions, setOccasions] = useState([]);
   const [status, setStatus] = useState({ isLoading: true, error: '' });
 
@@ -25,7 +19,7 @@ export default function MomentsPage() {
       try {
         const response = await apiClient.getOccasions();
         if (!ignore) {
-          setOccasions(response.data.occasions);
+          setOccasions(dedupeOccasions(response.data.occasions));
           setStatus({ isLoading: false, error: '' });
         }
       } catch (requestError) {
@@ -66,20 +60,30 @@ export default function MomentsPage() {
       ) : (
         <div className="card-grid occasion-grid">
           {occasions.map((occasion) => (
-            <article key={occasion.id} className="feature-card occasion-card">
+            <article key={occasion.id} className="feature-card occasion-card moment-card">
               <div className="occasion-swatch" style={{ '--start': occasion.gradientStart, '--end': occasion.gradientEnd }} />
-              <ImageWithFallback
-                src={imageSource(occasion.heroImage)}
-                alt={occasion.name}
-                className="occasion-image"
-                placeholderLabel={occasion.name[0]}
-              />
-              <div className="card-copy">
+              <div className="moment-card__image-wrap">
+                <ImageWithFallback
+                  src={getOccasionCover(occasion, user?.gender, 'card')}
+                  alt={occasion.name}
+                  className="occasion-image moment-card__image"
+                  placeholderLabel={occasion.name[0]}
+                />
+              </div>
+              <div className="card-copy moment-card__content">
                 <h3>{occasion.name}</h3>
-                <p>{occasion.description}</p>
-                <Link className="ghost-button compact-button" to="/moments/builder">
-                  Build for {occasion.name}
-                </Link>
+                <p
+                  className="moment-card__description"
+                  title={occasion.description}
+                  aria-label={occasion.description}
+                >
+                  {occasion.description}
+                </p>
+                <div className="moment-card__action">
+                  <Link className="ghost-button compact-button" to="/moments/builder" state={{ selectedOccasion: occasion }}>
+                    Build for {occasion.name}
+                  </Link>
+                </div>
               </div>
             </article>
           ))}

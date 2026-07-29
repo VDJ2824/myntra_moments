@@ -39,7 +39,7 @@ async def test_successful_ai_extraction_returns_supported_values():
                 "accessories": ["Sunglasses", "Footwear"],
                 "size": "M",
                 "styleKeywords": ["comfortable", "pastel"],
-                "requiredDate": "2026-07-25",
+                "requiredDate": "2026-07-30",
                 "colourFamilies": ["Pastels"],
                 "confidence": {
                     "occasion": 0.94,
@@ -67,7 +67,7 @@ async def test_successful_ai_extraction_returns_supported_values():
     assert extraction["occasion"]["value"] == "Vacation"
     assert extraction["budget"]["value"] == 5000
     assert extraction["preferredColours"]["value"] == ["Coral", "Pastel Pink"]
-    assert extraction["requiredDate"]["value"] == "2026-07-25"
+    assert extraction["requiredDate"]["value"] == "2026-07-30"
 
 
 @pytest.mark.asyncio
@@ -94,7 +94,7 @@ async def test_unsupported_ai_values_are_ignored_safely():
                 "accessories": ["Jetpack", "Footwear"],
                 "size": "Mega",
                 "styleKeywords": [],
-                "requiredDate": "2026-07-25",
+                "requiredDate": "2026-07-30",
                 "colourFamilies": ["Pastels", "Galactic"],
                 "confidence": {
                     "occasion": 0.93,
@@ -136,7 +136,7 @@ async def test_low_confidence_extraction_is_left_unapplied():
                 "accessories": [],
                 "size": "L",
                 "styleKeywords": [],
-                "requiredDate": "2026-07-26",
+                "requiredDate": "2026-07-31",
                 "colourFamilies": [],
                 "confidence": {
                     "occasion": 0.42,
@@ -158,7 +158,7 @@ async def test_low_confidence_extraction_is_left_unapplied():
     assert extraction["occasion"]["suggestion"] == "Wedding"
     assert extraction["budget"]["value"] is None
     assert extraction["requiredDate"]["value"] is None
-    assert extraction["requiredDate"]["suggestion"] == "2026-07-26"
+    assert extraction["requiredDate"]["suggestion"] == "2026-07-31"
 
 
 @pytest.mark.asyncio

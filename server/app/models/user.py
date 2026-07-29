@@ -33,6 +33,7 @@ class UserModel(dict):
             "name": data["name"],
             "email": data["email"].lower(),
             "phone": data["phone"],
+            "gender": data.get("gender", ""),
             "role": data.get("role", "USER"),
             "passwordHash": password_hash,
             "savedMoments": data.get("savedMoments", []),

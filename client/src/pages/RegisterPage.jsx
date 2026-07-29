@@ -4,10 +4,13 @@ import ImageWithFallback from '../components/ImageWithFallback';
 import { useToast } from '../components/ToastProvider';
 import { useAuth } from '../context/AuthContext';
 
+const GENDER_OPTIONS = ['', 'Woman', 'Man', 'Non-binary', 'Prefer not to say'];
+
 const initialForm = {
   name: '',
   email: '',
   phone: '',
+  gender: '',
   password: '',
   recipientName: '',
   addressPhone: '',
@@ -89,6 +92,7 @@ export default function RegisterPage() {
         name: form.name,
         email: form.email,
         phone: form.phone,
+        gender: form.gender,
         password: form.password,
         addresses: [
           {
@@ -235,6 +239,16 @@ export default function RegisterPage() {
                   <input name={name} type={type} minLength={name === 'password' ? 8 : undefined} value={form[name]} onChange={updateField} required={!['addressLine2'].includes(name)} />
                 </label>
               ))}
+              <label>
+                <span>Gender</span>
+                <select name="gender" value={form.gender} onChange={updateField}>
+                  {GENDER_OPTIONS.map((option) => (
+                    <option key={option || 'empty'} value={option}>
+                      {option || 'Select gender'}
+                    </option>
+                  ))}
+                </select>
+              </label>
             </div>
             {error ? <p className="form-error">{error}</p> : null}
             <button type="submit" className="primary-button" disabled={isSubmitting}>

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "occasion-interview",
+    "name": "Interview",
+    "slug": "interview",
+    "description": "Sharp, composed formal looks with clean lines, polished finishing pieces, and reliable tailoring for a confident professional impression.",
+    "gradientStart": "#1B365D",
+    "gradientEnd": "#5C7AEA",
+    "accentColour": "#C4D7FF",
+    "heroImage": {
+      "url": "https://res.cloudinary.com/dzw31opmh/image/upload/v1785012154/prod-025-main_ohtrpo.webp",
+      "publicId": "prod-025-main_ohtrpo",
+      "alt": "Professional interview blazer cover image",
+      "isPrimary": true,
+      "width": 756,
+      "height": 1100,
+      "format": "webp",
+      "imageStatus": "ready",
+      "optimizedUrls": {
+        "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/prod-025-main_ohtrpo",
+        "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/prod-025-main_ohtrpo",
+        "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_760,q_auto,w_1400/prod-025-main_ohtrpo",
+        "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/prod-025-main_ohtrpo"
+      },
+      "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/prod-025-main_ohtrpo",
+      "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/prod-025-main_ohtrpo",
+      "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/prod-025-main_ohtrpo"
+    },
+    "supportedCategories": [
+      "Blazers",
+      "Formal Shirts",
+      "Formal Trousers",
+      "Pencil Skirts",
+      "Formal Dresses",
+      "Belts",
+      "Ties",
+      "Laptop Bags",
+      "Watches",
+      "Formal Shoes",
+      "Formal Flats",
+      "Block Heels"
+    ],
+    "suggestedAccessoryTypes": [
+      "Watches",
+      "Belts",
+      "Ties",
+      "Laptop Bags",
+      "Formal Shoes",
+      "Formal Flats",
+      "Block Heels"
+    ],
+    "styleKeywords": [
+      "Formal",
+      "Minimalist",
+      "Elegant",
+      "Professional"
+    ],
+    "outfitTemplates": [
+      {
+        "name": "Sharp Interview Edit",
+        "requiredGroups": [
+          [
+            "Formal Shirts",
+            "Formal Dresses"
+          ],
+          [
+            "Formal Trousers",
+            "Pencil Skirts"
+          ]
+        ],
+        "optionalGroups": [
+          [
+            "Blazers"
+          ],
+          [
+            "Watches"
+          ],
+          [
+            "Belts"
+          ],
+          [
+            "Ties"
+          ],
+          [
+            "Laptop Bags"
+          ],
+          [
+            "Formal Shoes",
+            "Formal Flats",
+            "Block Heels"
+          ]
+        ],
+        "defaultAccessorySuggestions": [
+          "Watches",
+          "Belts"
+        ],
+        "neutralColours": [
+          "Black",
+          "White",
+          "Navy",
+          "Grey",
+          "Brown"
+        ],
+        "styleKeywords": [
+          "Formal",
+          "Minimal",
+          "Elegant"
+        ]
+      }
+    ],
+    "formalityLevel": "high",
+    "isActive": true
+  },
+  {
+    "id": "occasion-wedding",
+    "name": "Wedding",
+    "slug": "wedding",
+    "description": "Rose, gold and jewel-toned Indian wedding outfits with optional handbags, jewellery and watches.",
+    "gradientStart": "#E93D72",
+    "gradientEnd": "#D89A2B",
+    "accentColour": "#FFE2C7",
+    "heroImage": {
+      "url": "https://res.cloudinary.com/dzw31opmh/image/upload/f_auto,q_auto/__13_unv9px",
+      "publicId": "__13_unv9px",
+      "alt": "Indian wedding fashion cover image",
+      "isPrimary": true,
+      "width": 736,
+      "height": 1308,
+      "format": "jpg",
+      "imageStatus": "ready",
+      "optimizedUrls": {
+        "thumbnail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/__13_unv9px",
+        "card": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/__13_unv9px",
+        "hero": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_760,q_auto,w_1400/__13_unv9px",
+        "detail": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/__13_unv9px"
+      },
+      "thumbnailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_220,q_auto,w_320/__13_unv9px",
+      "cardUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_fill,f_auto,h_520,q_auto,w_900/__13_unv9px",
+      "detailUrl": "https://res.cloudinary.com/dzw31opmh/image/upload/c_limit,f_auto,h_1200,q_auto,w_1400/__13_unv9px"
+    },
+    "supportedCategories": [
+      "Lehengas",
+      "Sarees",
+      "Kurta Sets",
+      "Handbags",
+      "Jewellery",
+      "Watches"
+    ],
+    "suggestedAccessoryTypes": [
+      "Handbags",
+      "Jewellery",
+      "Watches"
+    ],
+    "styleKeywords": [
+      "Elegant",
+      "Traditional",
+      "Glamorous",
+      "Festive"
+    ],
+    "outfitTemplates": [
+      {
+        "name": "Wedding Core Edit",
+        "requiredGroups": [
+          [
+            "Lehengas",
+            "Sarees",
+            "Kurta Sets"
+          ]
+        ],
+        "optionalGroups": [
+          [
+            "Handbags"
+          ],
+          [
+            "Jewellery"
+          ],
+          [
+            "Watches"
+          ]
+        ],
+        "defaultAccessorySuggestions": [
+          "Handbags",
+          "Jewellery",
+          "Watches"
+        ],
+        "neutralColours": [
+          "Gold",
+          "Silver",
+          "Beige",
+          "Ivory"
+        ],
+        "styleKeywords": [
+          "Elegant",
+          "Traditional",
+          "Glamorous",
+          "Festive"
+        ]
+      }
+    ],
+    "formalityLevel": "high",
+    "isActive": true
+  }
+]

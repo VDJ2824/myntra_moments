@@ -7,6 +7,7 @@ async def test_register_restore_profile_and_logout_flow(client):
         "name": "Test User",
         "email": "test@example.com",
         "phone": "+91-9999999999",
+        "gender": "Woman",
         "password": "Password123!",
         "addresses": [
             {
@@ -30,6 +31,7 @@ async def test_register_restore_profile_and_logout_flow(client):
     me_response = await client.get("/api/auth/me")
     assert me_response.status_code == 200
     assert me_response.json()["data"]["user"]["email"] == "test@example.com"
+    assert me_response.json()["data"]["user"]["gender"] == "Woman"
 
     profile_response = await client.get("/api/profile/me")
     assert profile_response.status_code == 200

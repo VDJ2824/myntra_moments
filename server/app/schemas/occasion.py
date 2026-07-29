@@ -3,6 +3,11 @@ from pydantic import BaseModel, Field
 from app.schemas.image import CloudinaryImageMetadata
 
 
+class OccasionHeroImages(BaseModel):
+    Women: CloudinaryImageMetadata | None = None
+    Men: CloudinaryImageMetadata | None = None
+
+
 class OutfitTemplate(BaseModel):
     name: str = Field(min_length=2, max_length=120)
     requiredGroups: list[list[str]] = Field(default_factory=list)
@@ -20,6 +25,7 @@ class OccasionBase(BaseModel):
     gradientEnd: str = Field(min_length=4, max_length=20)
     accentColour: str = Field(min_length=4, max_length=20)
     heroImage: str | CloudinaryImageMetadata
+    heroImages: OccasionHeroImages | None = None
     supportedCategories: list[str] = Field(default_factory=list)
     suggestedAccessoryTypes: list[str] = Field(default_factory=list)
     styleKeywords: list[str] = Field(default_factory=list)

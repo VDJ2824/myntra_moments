@@ -4,6 +4,8 @@ import StatusView from '../components/StatusView';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../components/ToastProvider';
 
+const GENDER_OPTIONS = ['', 'Woman', 'Man', 'Non-binary', 'Prefer not to say'];
+
 const emptyAddress = {
   label: '',
   recipientName: '',
@@ -66,7 +68,8 @@ export default function ProfilePage() {
   const [form, setForm] = useState({
     name: '',
     email: '',
-    phone: ''
+    phone: '',
+    gender: ''
   });
 
   useEffect(() => {
@@ -83,7 +86,8 @@ export default function ProfilePage() {
         setForm({
           name: user.name,
           email: user.email,
-          phone: user.phone
+          phone: user.phone,
+          gender: user.gender || ''
         });
         setStatus({ isLoading: false, error: '' });
       } catch (requestError) {
@@ -107,7 +111,8 @@ export default function ProfilePage() {
     setForm({
       name: user.name,
       email: user.email,
-      phone: user.phone
+      phone: user.phone,
+      gender: user.gender || ''
     });
     refreshSession().catch(() => undefined);
   }
@@ -119,7 +124,8 @@ export default function ProfilePage() {
       const response = await apiClient.updateProfile({
         name: form.name,
         email: form.email,
-        phone: form.phone
+        phone: form.phone,
+        gender: form.gender
       });
       syncProfile(response.data.user);
       showToast('Profile saved successfully.', 'success');
@@ -222,6 +228,16 @@ export default function ProfilePage() {
               <label>
                 <span>Contact number</span>
                 <input value={form.phone} onChange={(event) => setForm((current) => ({ ...current, phone: event.target.value }))} required />
+              </label>
+              <label>
+                <span>Gender</span>
+                <select value={form.gender} onChange={(event) => setForm((current) => ({ ...current, gender: event.target.value }))}>
+                  {GENDER_OPTIONS.map((option) => (
+                    <option key={option || 'empty'} value={option}>
+                      {option || 'Select gender'}
+                    </option>
+                  ))}
+                </select>
               </label>
             </div>
             <div className="inline-actions">

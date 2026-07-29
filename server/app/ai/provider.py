@@ -4,8 +4,7 @@ import asyncio
 import json
 import logging
 import re
-from datetime import date, datetime, timedelta
-from zoneinfo import ZoneInfo
+from datetime import date, timedelta
 
 import httpx
 
@@ -25,10 +24,10 @@ from app.ai.schemas import (
     RawExtractionPayload,
 )
 from app.core.config import Settings, get_settings
+from app.core.dates import current_ist_date
 
 logger = logging.getLogger("myntra_moments.ai")
 
-TODAY_REFERENCE = date(2026, 7, 24)
 STYLE_KEYWORDS = [
     "comfortable",
     "pastel",
@@ -226,10 +225,7 @@ class HeuristicAIProvider(AIProviderBase):
 
     @staticmethod
     def _extract_date(text: str, timezone: str) -> date | None:
-        tz = ZoneInfo(timezone) if timezone else ZoneInfo("Asia/Kolkata")
-        today = datetime.now(tz).date()
-        if today != TODAY_REFERENCE:
-            today = TODAY_REFERENCE
+        today = current_ist_date()
         if "tomorrow" in text:
             return today + timedelta(days=1)
         if "next weekend" in text:
@@ -249,10 +245,10 @@ class HeuristicAIProvider(AIProviderBase):
                 current = today.weekday()
                 delta = (weekday_index - current) % 7 or 7
                 return today + timedelta(days=delta)
-        iso_match = re.search(r"\b(2026-\d{2}-\d{2})\b", text)
+        iso_match = re.search(r"\b(\d{4}-\d{2}-\d{2})\b", text)
         if iso_match:
             return date.fromisoformat(iso_match.group(1))
-        slash_match = re.search(r"\b(\d{1,2})/(\d{1,2})/(2026)\b", text)
+        slash_match = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", text)
         if slash_match:
             day, month, year = slash_match.groups()
             return date(int(year), int(month), int(day))
@@ -430,7 +426,7 @@ class GeminiAIProvider(AIProviderBase):
         return (
             "You extract structured fashion-preference data for Myntra Moments.\n"
             "Return only values supported by the schema and leave unknown values empty.\n"
-            f"Today's date is {TODAY_REFERENCE.isoformat()}.\n"
+            f"Today's date is {current_ist_date().isoformat()} in Asia/Kolkata.\n"
             f"Interpret relative dates using timezone '{timezone}'.\n"
             f"Supported occasions: {', '.join(SUPPORTED_OCCASIONS)}.\n"
             f"Supported accessories: {', '.join(SUPPORTED_ACCESSORIES)}.\n"

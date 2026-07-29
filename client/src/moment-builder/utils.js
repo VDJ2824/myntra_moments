@@ -1,5 +1,7 @@
 export const BUILDER_DRAFT_KEY = 'myntra-moment-builder-draft';
-export const TODAY_ISO = '2026-07-24';
+export const TODAY_ISO = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Kolkata'
+}).format(new Date());
 export const MIN_BUDGET = 500;
 export const MAX_BUDGET = 250000;
 export const NO_PREFERENCE_COLOUR = 'No preference';
@@ -25,18 +27,53 @@ export const BUDGET_OPTIONS = [
   { id: 'custom', label: 'Custom budget', requiresInput: true }
 ];
 
-export const ACCESSORY_OPTIONS = [
-  'Footwear',
-  'Handbag',
-  'Jewellery',
-  'Watch',
-  'Belt',
-  'Tie',
-  'Laptop Bag',
-  'Sunglasses',
-  'Scarf',
-  NO_ACCESSORY_OPTION
-];
+export const ACCESSORY_LABEL_BY_CANONICAL = {
+  footwear: 'Footwear',
+  handbag: 'Handbags',
+  jewellery: 'Jewellery',
+  watch: 'Watches',
+  belt: 'Belts',
+  tie: 'Ties',
+  'laptop-bag': 'Laptop Bags',
+  sunglasses: 'Sunglasses',
+  scarf: 'Scarves',
+  backpack: 'Backpacks',
+  'trolley-bag': 'Trolley Bags'
+};
+
+export const ACCESSORY_CANONICAL_BY_LABEL = {
+  Footwear: 'footwear',
+  Sandals: 'footwear',
+  'Casual Shoes': 'footwear',
+  Sneakers: 'footwear',
+  Heels: 'footwear',
+  Handbag: 'handbag',
+  Handbags: 'handbag',
+  Purse: 'handbag',
+  Purses: 'handbag',
+  Jewellery: 'jewellery',
+  Chain: 'jewellery',
+  Chains: 'jewellery',
+  Necklace: 'jewellery',
+  Necklaces: 'jewellery',
+  Earring: 'jewellery',
+  Earrings: 'jewellery',
+  Watch: 'watch',
+  Watches: 'watch',
+  Belt: 'belt',
+  Belts: 'belt',
+  Tie: 'tie',
+  Ties: 'tie',
+  'Laptop Bag': 'laptop-bag',
+  'Laptop Bags': 'laptop-bag',
+  Sunglasses: 'sunglasses',
+  Scarf: 'scarf',
+  Scarves: 'scarf',
+  Backpack: 'backpack',
+  Backpacks: 'backpack',
+  'Trolley Bag': 'trolley-bag',
+  'Trolley Bags': 'trolley-bag'
+};
 
 export const SIZE_OPTIONS = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
 
@@ -152,6 +189,32 @@ export function mergeUnique(values = []) {
   return [...new Set(values.filter(Boolean))];
 }
 
+export function canonicalAccessory(accessoryName = '') {
+  return ACCESSORY_CANONICAL_BY_LABEL[accessoryName] ?? accessoryName;
+}
+
+export function displayAccessory(accessoryName = '') {
+  const canonical = canonicalAccessory(accessoryName);
+  return ACCESSORY_LABEL_BY_CANONICAL[canonical] ?? accessoryName;
+}
+
+export function accessoryOptionsFromOccasion(occasion) {
+  const canonicalOptions = mergeUnique(
+    (occasion?.suggestedAccessoryTypes ?? []).map((item) => canonicalAccessory(item))
+  );
+
+  return [
+    ...canonicalOptions.map((value) => ({
+      value,
+      label: displayAccessory(value)
+    })),
+    {
+      value: NO_ACCESSORY_OPTION,
+      label: NO_ACCESSORY_OPTION
+    }
+  ];
+}
+
 export function themeFromOccasion(occasion) {
   if (!occasion) {
     return DEFAULT_THEME;
@@ -196,11 +259,12 @@ export function toggleAccessory(currentValues, accessoryName) {
     return [NO_ACCESSORY_OPTION];
   }
 
+  const canonicalName = canonicalAccessory(accessoryName);
   const nextValues = currentValues.includes(NO_ACCESSORY_OPTION)
     ? currentValues.filter((item) => item !== NO_ACCESSORY_OPTION)
     : [...currentValues];
 
-  return toggleListValue(nextValues, accessoryName);
+  return toggleListValue(nextValues, canonicalName);
 }
 
 export function validateStep(step, wizard, addresses = []) {
@@ -301,7 +365,11 @@ export function buildGeneratePayload(wizard, addresses = [], user = null) {
     maximumBudget: Number(wizard.maximumBudget),
     preferredColours,
     avoidedColours: wizard.avoidedColours,
-    accessoryCategories: wizard.accessories.filter((item) => item !== NO_ACCESSORY_OPTION),
+    accessoryCategories: mergeUnique(
+      wizard.accessories
+        .filter((item) => item !== NO_ACCESSORY_OPTION)
+        .map((item) => canonicalAccessory(item))
+    ),
     size: wizard.size,
     styleKeywords: mergeUnique(wizard.styleKeywords),
     colourFamilies,

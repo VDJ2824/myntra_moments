@@ -17,6 +17,7 @@ from app.ai.schemas import (
     AIMomentBriefRequest,
 )
 from app.core.colour_harmony import colour_family, harmonises_with_preference, is_neutral_colour
+from app.core.dates import current_ist_date
 from app.schemas.catalogue_values import (
     CATEGORY_SLUGS,
     canonical_category,
@@ -43,7 +44,6 @@ SEED_DIR = ROOT_DIR / "seed"
 PAISE_MULTIPLIER = Decimal("100")
 ZERO_DECIMAL = Decimal("0")
 MAX_COMBINATIONS = 6
-TODAY_REFERENCE = date(2026, 7, 24)
 RANKING_WEIGHTS = RecommendationWeights(
     occasionMatch=25,
     colourMatch=20,
@@ -71,18 +71,39 @@ RESULT_LABELS = [
     "Alternative Style",
 ]
 ACCESSORY_KEYWORD_MAP = {
-    "footwear": {"footwear", "shoes", "sandals", "heels", "sneakers"},
-    "handbag": {"handbag", "handbags", "bags", "purse"},
-    "jewellery": {"jewellery", "jewelry", "necklace", "earrings", "bracelet"},
+    "footwear": {
+        "footwear",
+        "shoes",
+        "sandals",
+        "heels",
+        "sneakers",
+        "mojari",
+        "mojaris",
+        "loafer",
+        "loafers",
+    },
+    "handbag": {"handbag", "handbags", "bags", "purse", "purses"},
+    "backpack": {"backpack", "backpacks"},
+    "jewellery": {
+        "jewellery",
+        "jewelry",
+        "necklace",
+        "necklaces",
+        "earrings",
+        "bracelet",
+        "brooch",
+        "brooches",
+    },
     "watch": {"watch", "watches"},
     "belt": {"belt", "belts"},
     "tie": {"tie", "ties"},
     "laptop-bag": {"laptop-bag", "laptop bag", "laptop bags", "briefcase", "work bag"},
     "sunglasses": {"sunglasses", "glasses"},
     "scarf": {"scarf", "scarves"},
+    "trolley-bag": {"trolley-bag", "trolley bag", "trolley bags"},
 }
-TOP_CATEGORIES = {"shirt", "formal-shirt", "t-shirt", "kurta"}
-BOTTOM_CATEGORIES = {"trousers", "jeans", "skirt"}
+TOP_CATEGORIES = {"shirt", "formal-shirt", "t-shirt", "kurta", "top"}
+BOTTOM_CATEGORIES = {"trousers", "jeans", "skirt", "shorts"}
 SINGLE_PIECE_CATEGORIES = {
     "dress",
     "formal-dress",
@@ -90,6 +111,8 @@ SINGLE_PIECE_CATEGORIES = {
     "saree",
     "lehenga",
     "kurta-set",
+    "sherwani",
+    "indo-western-set",
     "ethnic-dress",
 }
 LAYER_CATEGORIES = {"jacket"}
@@ -97,7 +120,7 @@ OCCASION_FORMALITY = {
     "Vacation": "low",
     "Casual": "low",
     "Date Night": "semi-formal",
-    "Fest": "high",
+    "College Fest": "medium",
     "Wedding": "high",
     "Interview": "formal",
 }
@@ -143,11 +166,11 @@ DEFAULT_OCCASION_THEMES = {
     },
     "fest": {
         "id": "occasion-fest",
-        "name": "Fest",
+        "name": "College Fest",
         "slug": "fest",
-        "gradientStart": "#FF512F",
-        "gradientEnd": "#DD2476",
-        "accentColour": "#FFE3EC",
+        "gradientStart": "#FF6B6B",
+        "gradientEnd": "#A044FF",
+        "accentColour": "#FFE3F1",
     },
     "date-night": {
         "id": "occasion-date-night",
@@ -218,7 +241,7 @@ class RecommendationService:
                 status_code=status.HTTP_404_NOT_FOUND,
                 detail="Add a delivery address before generating a moment.",
             )
-        if payload.requiredDate < TODAY_REFERENCE:
+        if payload.requiredDate < current_ist_date():
             raise HTTPException(
                 status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
                 detail="Required date cannot be in the past.",
@@ -234,17 +257,51 @@ class RecommendationService:
         if using_seed_catalogue:
             total_product_count = len(catalogue_products)
 
-        matching_products = [
+        profile_gender = self._catalogue_gender_for_user(user.get("gender"))
+        if not profile_gender:
+            suggestion = RecommendationSuggestion(
+                type="profile",
+                action="CHANGE_PROFILE",
+                label="Complete Profile",
+                message="Complete your profile gender to receive personalised recommendations.",
+                evidence=(
+                    "Your profile gender is required to keep Men and Women catalogue "
+                    "recommendations separate."
+                ),
+            )
+            return self._no_result_response(
+                payload,
+                occasion,
+                occasion_name,
+                "MISSING_PROFILE_GENDER",
+                {
+                    "totalProducts": active_product_count,
+                    "activeProducts": active_product_count,
+                    "occasionProducts": 0,
+                    "genderMatchedProducts": 0,
+                    "sizeMatchedVariants": 0,
+                    "stockMatchedVariants": 0,
+                    "budgetValidCombinations": 0,
+                },
+                [suggestion],
+            )
+        occasion_products = [
             item
             for item in catalogue_products
             if self._is_valid_product(item)
             and self._product_matches_occasion(item, occasion_slug)
             and item.get("isActive", True)
         ]
+        matching_products = [
+            item
+            for item in occasion_products
+            if self._product_matches_profile_gender(item, profile_gender)
+        ]
         stage_counts = {
             "totalProducts": total_product_count,
             "activeProducts": active_product_count,
-            "occasionProducts": len(matching_products),
+            "occasionProducts": len(occasion_products),
+            "genderMatchedProducts": len(matching_products),
             "sizeMatchedVariants": self._count_size_matched_variants(
                 matching_products,
                 payload.size,
@@ -259,22 +316,33 @@ class RecommendationService:
             destination_address.get("city", ""),
         )
         if not matching_products:
+            reason_code = (
+                "NO_GENDER_PRODUCTS"
+                if occasion_products and profile_gender
+                else "NO_OCCASION_PRODUCTS"
+            )
+            suggestion = RecommendationSuggestion(
+                type="profile" if reason_code == "NO_GENDER_PRODUCTS" else "occasion",
+                action="CHANGE_PROFILE" if reason_code == "NO_GENDER_PRODUCTS" else "CHANGE_MOMENT",
+                label="Update Profile" if reason_code == "NO_GENDER_PRODUCTS" else "Change Moment",
+                message=(
+                    f"No {profile_gender.lower()} products are currently stocked for "
+                    f"{display_occasion(occasion_slug)}."
+                    if reason_code == "NO_GENDER_PRODUCTS"
+                    else (
+                        f"{display_occasion(occasion_slug)} outfits are being added to "
+                        "the catalogue. "
+                        "Try Wedding or Interview for complete recommendations right now."
+                    )
+                ),
+            )
             return self._no_result_response(
                 payload,
                 occasion,
                 occasion_name,
-                "NO_OCCASION_PRODUCTS",
+                reason_code,
                 stage_counts,
-                [
-                    RecommendationSuggestion(
-                        type="occasion",
-                        action="CHANGE_MOMENT",
-                        label="Change Moment",
-                        message=(
-                            f"No active products are tagged for {display_occasion(occasion_slug)}."
-                        ),
-                    )
-                ],
+                [suggestion],
             )
 
         sku_list = [
@@ -1119,7 +1187,15 @@ class RecommendationService:
     def _no_result_message(reason_code: str, occasion_name: str) -> str:
         messages = {
             "NO_OCCASION_PRODUCTS": (
-                f"No active catalogue products are currently tagged for {occasion_name}."
+                f"{occasion_name} outfits are being added to the catalogue. "
+                "Try Wedding or Interview for complete recommendations right now."
+            ),
+            "NO_GENDER_PRODUCTS": (
+                f"The catalogue has products for {occasion_name}, but none match the gender "
+                "selected in your profile."
+            ),
+            "MISSING_PROFILE_GENDER": (
+                "Complete your profile gender to receive personalised recommendations."
             ),
             "NO_SIZE_MATCH": (
                 "The catalogue has active products for this moment, but none with your "
@@ -1263,6 +1339,7 @@ class RecommendationService:
             brand=item.product["brand"],
             category=item.product["category"],
             subcategory=item.product["subcategory"],
+            gender=item.product.get("gender", ""),
             selectedSku=item.variant["sku"],
             size=item.variant["size"],
             colour=item.variant["colour"],
@@ -1590,6 +1667,22 @@ class RecommendationService:
         if stage_counts["stockMatchedVariants"] == 0:
             return "NO_INVENTORY"
         return "NO_DELIVERY_ROUTE"
+
+
+    @staticmethod
+    def _catalogue_gender_for_user(gender: str | None) -> str | None:
+        normalized = (gender or "").strip().lower()
+        if normalized in {"woman", "women"}:
+            return "Women"
+        if normalized in {"man", "men"}:
+            return "Men"
+        return None
+
+    @classmethod
+    def _product_matches_profile_gender(cls, product: dict, profile_gender: str | None) -> bool:
+        if not profile_gender:
+            return True
+        return (product.get("gender") or "").strip().lower() == profile_gender.lower()
 
     def _product_matches_occasion(self, product: dict, occasion_slug: str) -> bool:
         normalized_slug = canonical_occasion(occasion_slug)

@@ -28,6 +28,25 @@ async def test_profile_returns_only_current_user(client, profile_service):
 
 
 @pytest.mark.asyncio
+async def test_profile_gender_updates_and_returns_saved_value(client, profile_service):
+    app.dependency_overrides[get_current_user] = lambda: {"id": "user-001", "role": "USER"}
+
+    response = await client.patch(
+        "/api/profile/me",
+        json={
+            "name": "Catalog Tester",
+            "email": "catalog@example.com",
+            "phone": "+91-9999999999",
+            "gender": "Woman",
+        },
+    )
+
+    assert response.status_code == 200
+    assert response.json()["data"]["user"]["gender"] == "Woman"
+    assert profile_service.user_repository.users_by_id["user-001"]["gender"] == "Woman"
+
+
+@pytest.mark.asyncio
 async def test_add_and_set_default_address(client, profile_service):
     app.dependency_overrides[get_current_user] = lambda: {"id": "user-001", "role": "USER"}
 

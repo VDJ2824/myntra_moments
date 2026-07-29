@@ -20,8 +20,9 @@ async def test_delivery_rule_lookup(catalog_services):
 
 def test_seed_data_relationships():
     validated = validate_seed_payloads(load_seed_payloads())
-    assert len(validated["products"]) == 56
-    assert len(validated["reviews"]) == 80
+    assert len(validated["products"]) == 368
+    assert len(validated["reviews"]) == 424
+    assert len(validated["occasions"]) == 6
     assert len(validated["delivery_rules"]) == 36
 
 

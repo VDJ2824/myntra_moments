@@ -6,11 +6,11 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 from pathlib import Path
 
+from app.core.dates import current_ist_date
 from app.schemas.recommendation import DeliveryStatus
 
 ROOT_DIR = Path(__file__).resolve().parents[3]
 SEED_DIR = ROOT_DIR / "seed"
-TODAY_REFERENCE = date(2026, 7, 24)
 SERVICE_REGION_BY_CITY = {
     "Meerut": "Delhi",
     "Ghaziabad": "Delhi",
@@ -87,7 +87,7 @@ class DeliveryService:
                 dispatch_days = dispatch_hours / 24
                 estimated_days = int(rule.get("estimatedDays", 0))
                 total_days = dispatch_days + estimated_days
-                arrival = TODAY_REFERENCE + timedelta(days=int(total_days))
+                arrival = current_ist_date() + timedelta(days=int(total_days))
                 option = DeliveryOption(
                     source_city=source_city,
                     dispatch_hours=dispatch_hours,

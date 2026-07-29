@@ -12,14 +12,13 @@ from app.ai.schemas import (
     SUPPORTED_COLOURS,
     SUPPORTED_SIZES,
 )
+from app.core.dates import current_ist_date
 from app.schemas.catalogue_values import (
     canonical_accessory,
     canonical_colour_family,
     canonical_occasion,
 )
 from app.schemas.product import ProductImage
-
-TODAY_REFERENCE = date(2026, 7, 24)
 
 
 class DeliveryStatus(str, Enum):
@@ -89,7 +88,7 @@ class RecommendationGenerateRequest(BaseModel):
 
     @model_validator(mode="after")
     def validate_date(self):
-        if self.requiredDate < TODAY_REFERENCE:
+        if self.requiredDate < current_ist_date():
             raise ValueError("Required date cannot be in the past.")
         if not any([self.occasionId, self.occasionSlug, self.occasion]):
             raise ValueError("Select a valid occasion.")
@@ -109,6 +108,7 @@ class RecommendationSelectedItem(BaseModel):
     brand: str
     category: str
     subcategory: str
+    gender: str = ""
     selectedSku: str
     size: str
     colour: str

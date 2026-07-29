@@ -1,11 +1,12 @@
 from __future__ import annotations
 
 from copy import deepcopy
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 
 import pytest
 
 from app.ai.schemas import AICandidateScoreEnvelope, CandidateScoreResult
+from app.core.dates import current_ist_date
 from app.schemas.recommendation import DeliveryStatus, RecommendationGenerateRequest
 from app.services.delivery_service import DeliveryService
 from app.services.inventory_service import InventoryService
@@ -20,7 +21,7 @@ from tests.catalog_fakes import (
 
 
 class StubUserRepository:
-    def __init__(self, city: str = "Bengaluru"):
+    def __init__(self, city: str = "Bengaluru", gender: str = "Woman"):
         state = "Uttar Pradesh" if city == "Meerut" else "Karnataka"
         postal_code = "250001" if city == "Meerut" else "560001"
         address = {
@@ -37,6 +38,7 @@ class StubUserRepository:
         }
         self.user = {
             "_id": "user-001",
+            "gender": gender,
             "addresses": [address],
             "defaultAddressId": "addr-001",
             "createdAt": datetime.now(UTC),
@@ -73,7 +75,13 @@ class UnsafeTipAIService:
         )
 
 
-def build_service(seed_payloads, *, user_city: str = "Bengaluru", ai_service=None):
+def build_service(
+    seed_payloads,
+    *,
+    user_city: str = "Bengaluru",
+    user_gender: str = "Woman",
+    ai_service=None,
+):
     product_repo = InMemoryProductRepository(deepcopy(seed_payloads["products.json"]))
     inventory_repo = InMemoryInventoryRepository(deepcopy(seed_payloads["inventory.json"]))
     occasion_repo = InMemoryOccasionRepository(deepcopy(seed_payloads["occasions.json"]))
@@ -86,7 +94,7 @@ def build_service(seed_payloads, *, user_city: str = "Bengaluru", ai_service=Non
     return RecommendationService(
         product_repo,
         occasion_repo,
-        StubUserRepository(user_city),
+        StubUserRepository(user_city, user_gender),
         product_service,
         inventory_service,
         delivery_service,
@@ -131,6 +139,86 @@ async def test_recommendation_returns_budget_safe_combinations(seed_payloads):
 
 
 @pytest.mark.asyncio
+async def test_recommendation_filters_wedding_products_by_woman_profile_gender(seed_payloads):
+    service = build_service(seed_payloads, user_city="Meerut", user_gender="Woman")
+
+    result = await service.generate(
+        "user-001",
+        build_payload(
+            maximumBudget=15000,
+            preferredColours=["Navy"],
+            accessoryCategories=["Jewellery", "Watch"],
+        ),
+    )
+
+    combinations = result["recommendation"]["combinations"]
+    assert combinations
+    for combo in combinations:
+        assert {item["gender"] for item in combo["selectedProducts"]} == {"Women"}
+
+
+@pytest.mark.asyncio
+async def test_recommendation_filters_interview_products_by_man_profile_gender(seed_payloads):
+    service = build_service(seed_payloads, user_city="Delhi", user_gender="Man")
+
+    result = await service.generate(
+        "user-001",
+        build_payload(
+            occasionId="occasion-interview",
+            occasionSlug="interview",
+            occasion="Interview",
+            maximumBudget=20000,
+            preferredColours=["Navy"],
+            accessoryCategories=["Belt", "Watch"],
+            colourFamilies=[],
+            styleKeywords=["formal"],
+            title="Interview Builder Test",
+        ),
+    )
+
+    combinations = result["recommendation"]["combinations"]
+    assert combinations
+    for combo in combinations:
+        assert {item["gender"] for item in combo["selectedProducts"]} == {"Men"}
+
+
+@pytest.mark.asyncio
+async def test_recommendation_returns_no_results_when_profile_gender_has_no_catalogue_match(
+    seed_payloads,
+):
+    filtered_payloads = deepcopy(seed_payloads)
+    filtered_payloads["products.json"] = [
+        product
+        for product in filtered_payloads["products.json"]
+        if not (product["occasionSlugs"] == ["wedding"] and product["gender"] == "Men")
+    ]
+    service = build_service(filtered_payloads, user_city="Meerut", user_gender="Man")
+
+    result = await service.generate("user-001", build_payload(maximumBudget=15000))
+
+    recommendation = result["recommendation"]
+    assert recommendation["status"] == "no_results"
+    assert recommendation["reasonCode"] == "NO_GENDER_PRODUCTS"
+    assert recommendation["combinations"] == []
+
+
+@pytest.mark.asyncio
+async def test_recommendation_requires_profile_gender_for_personalised_results(seed_payloads):
+    service = build_service(seed_payloads, user_city="Delhi", user_gender="")
+
+    result = await service.generate("user-001", build_payload(maximumBudget=15000))
+
+    recommendation = result["recommendation"]
+    assert recommendation["status"] == "no_results"
+    assert recommendation["reasonCode"] == "MISSING_PROFILE_GENDER"
+    assert (
+        recommendation["summary"]
+        == "Complete your profile gender to receive personalised recommendations."
+    )
+    assert recommendation["combinations"] == []
+
+
+@pytest.mark.asyncio
 async def test_recommendation_treats_pink_as_blush_pink_family(seed_payloads):
     service = build_service(seed_payloads, user_city="Meerut")
 
@@ -159,7 +247,7 @@ async def test_recommendation_prioritizes_selected_colour_for_main_outfit_and_ac
     result = await service.generate(
         "user-001",
         build_payload(
-            maximumBudget=10000,
+            maximumBudget=15000,
             preferredColours=["Navy"],
             colourFamilies=[],
             accessoryCategories=["Watch"],
@@ -168,7 +256,12 @@ async def test_recommendation_prioritizes_selected_colour_for_main_outfit_and_ac
     )
 
     selected_products = result["recommendation"]["combinations"][0]["selectedProducts"]
-    clothing_items = [item for item in selected_products if item["category"] in {"Sarees"}]
+    clothing_items = [
+        item
+        for item in selected_products
+        if item["category"]
+        in {"Sarees", "Lehengas", "Kurta Sets", "Sherwanis", "Indo-Western Sets"}
+    ]
     watch_items = [item for item in selected_products if item["category"] == "Watches"]
     assert clothing_items
     assert clothing_items[0]["colour"] == "Navy"
@@ -192,7 +285,10 @@ async def test_recommendation_marks_delivery_risk_on_exact_required_date(seed_pa
 
     result = await service.generate(
         "user-001",
-        build_payload(requiredDate="2026-07-25", preferredColours=["Gold"]),
+        build_payload(
+            requiredDate=(current_ist_date() + timedelta(days=2)).isoformat(),
+            preferredColours=["Gold"],
+        ),
     )
 
     best_combo = result["recommendation"]["combinations"][0]
@@ -295,7 +391,7 @@ async def test_recommendation_generates_wedding_moment_for_meerut_service_region
             occasionId="occasion-wedding",
             occasionSlug="Wedding",
             occasion="Wedding",
-            requiredDate="2026-07-27",
+            requiredDate="2026-07-30",
             maximumBudget=9000,
             preferredColours=["Gold"],
             accessoryCategories=["Jewellery", "Handbag"],
@@ -310,7 +406,18 @@ async def test_recommendation_generates_wedding_moment_for_meerut_service_region
     assert recommendation["combinations"]
     best_combo = recommendation["combinations"][0]
     assert float(best_combo["finalTotal"]) <= 9000
-    apparel_categories = {"Sarees", "saree", "Lehengas", "lehenga", "Kurta Sets", "kurta-set"}
+    apparel_categories = {
+        "Sarees",
+        "saree",
+        "Lehengas",
+        "lehenga",
+        "Kurta Sets",
+        "kurta-set",
+        "Sherwanis",
+        "sherwani",
+        "Indo-Western Sets",
+        "indo-western-set",
+    }
     assert {
         product["size"]
         for product in best_combo["selectedProducts"]
@@ -338,7 +445,7 @@ async def test_recommendation_uses_seed_catalogue_when_development_db_is_empty(s
             occasionId="occasion-wedding",
             occasionSlug="wedding",
             occasion="Wedding",
-            requiredDate="2026-07-27",
+            requiredDate="2026-07-30",
             maximumBudget=9000,
             preferredColours=["Gold"],
             accessoryCategories=["Jewellery", "Handbag"],
@@ -347,8 +454,8 @@ async def test_recommendation_uses_seed_catalogue_when_development_db_is_empty(s
     )
 
     recommendation = result["recommendation"]
-    assert recommendation["stageCounts"]["totalProducts"] == 56
-    assert recommendation["stageCounts"]["occasionProducts"] == 24
+    assert recommendation["stageCounts"]["totalProducts"] == 368
+    assert recommendation["stageCounts"]["occasionProducts"] == 56
     assert recommendation["combinations"]
 
 

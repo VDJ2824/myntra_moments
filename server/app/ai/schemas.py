@@ -10,6 +10,7 @@ SUPPORTED_OCCASIONS = [
     "Vacation",
     "Wedding",
     "Fest",
+    "College Fest",
     "Date Night",
     "Casual",
 ]
@@ -23,6 +24,8 @@ SUPPORTED_ACCESSORIES = [
     "Laptop Bag",
     "Sunglasses",
     "Scarf",
+    "Backpack",
+    "Trolley Bag",
 ]
 SUPPORTED_COLOUR_FAMILIES = [
     "Neutrals",

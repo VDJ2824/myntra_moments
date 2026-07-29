@@ -10,7 +10,7 @@ class ImageOptimizedUrls(BaseModel):
 
 class CloudinaryImageMetadata(BaseModel):
     url: str = ""
-    publicId: str
+    publicId: str = ""
     alt: str = Field(default="")
     isPrimary: bool = False
     width: int | None = Field(default=None, ge=1)

@@ -2,7 +2,7 @@ from datetime import datetime
 
 from pydantic import BaseModel, ConfigDict, EmailStr, Field
 
-from app.schemas.enums import UserRole
+from app.schemas.enums import UserGender, UserRole
 
 
 class AddressBase(BaseModel):
@@ -32,6 +32,7 @@ class UserPublic(BaseModel):
     name: str
     email: EmailStr
     phone: str
+    gender: UserGender = ""
     role: UserRole = "USER"
     addresses: list[AddressPublic]
     defaultAddressId: str | None = None

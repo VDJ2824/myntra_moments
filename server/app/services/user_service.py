@@ -17,6 +17,7 @@ class UserService:
             "name": user_document["name"],
             "email": user_document["email"],
             "phone": user_document["phone"],
+            "gender": user_document.get("gender", ""),
             "role": user_document.get("role", "USER"),
             "savedMoments": user_document.get("savedMoments", []),
             "addresses": user_document.get("addresses", []),

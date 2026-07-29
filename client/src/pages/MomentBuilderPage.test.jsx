@@ -5,6 +5,19 @@ import MomentBuilderPage from './MomentBuilderPage';
 
 const mockOccasions = [
   {
+    id: 'occasion-fest',
+    name: 'College Fest',
+    slug: 'fest',
+    description: 'Campus-ready looks with confident colour.',
+    gradientStart: '#FF6B6B',
+    gradientEnd: '#A044FF',
+    accentColour: '#FFE3F1',
+    heroImage: '',
+    suggestedAccessoryTypes: ['Purses', 'Chains', 'Sandals'],
+    styleKeywords: [],
+    isActive: true
+  },
+  {
     id: 'occasion-vacation',
     name: 'Vacation',
     slug: 'vacation',
@@ -13,7 +26,21 @@ const mockOccasions = [
     gradientEnd: '#FF6F61',
     accentColour: '#FFF0D9',
     heroImage: 'https://example.com/vacation.jpg',
-    suggestedAccessoryTypes: ['Sunglasses'],
+    heroImages: {
+      Women: {
+        url: 'https://example.com/vacation-women.jpg',
+        optimizedUrls: {
+          card: 'https://example.com/vacation-women-card.jpg'
+        }
+      },
+      Men: {
+        url: 'https://example.com/vacation-men.jpg',
+        optimizedUrls: {
+          card: 'https://example.com/vacation-men-card.jpg'
+        }
+      }
+    },
+    suggestedAccessoryTypes: ['Sandals', 'Sunglasses', 'Trolley Bags'],
     styleKeywords: [],
     isActive: true
   },
@@ -26,8 +53,47 @@ const mockOccasions = [
     gradientEnd: '#E94057',
     accentColour: '#FFD1DC',
     heroImage: 'https://example.com/wedding.jpg',
-    suggestedAccessoryTypes: ['Jewellery'],
+    suggestedAccessoryTypes: ['Jewellery', 'Handbags'],
     styleKeywords: ['elegant', 'glamorous'],
+    isActive: true
+  },
+  {
+    id: 'occasion-interview',
+    name: 'Interview',
+    slug: 'interview',
+    description: 'Sharp occasion tailoring.',
+    gradientStart: '#1B365D',
+    gradientEnd: '#5C7AEA',
+    accentColour: '#C4D7FF',
+    heroImage: '',
+    suggestedAccessoryTypes: ['Watches', 'Belts'],
+    styleKeywords: ['formal'],
+    isActive: true
+  },
+  {
+    id: 'occasion-date-night',
+    name: 'Date Night',
+    slug: 'date-night',
+    description: 'Evening polish with confident layers.',
+    gradientStart: '#5A1127',
+    gradientEnd: '#1F102F',
+    accentColour: '#F4D6E2',
+    heroImage: '',
+    suggestedAccessoryTypes: ['Heels', 'Purses', 'Necklaces'],
+    styleKeywords: ['elegant'],
+    isActive: true
+  },
+  {
+    id: 'occasion-casual',
+    name: 'Casual',
+    slug: 'casual',
+    description: 'Easy comfort for everyday plans.',
+    gradientStart: '#6FA8FF',
+    gradientEnd: '#FFC6A8',
+    accentColour: '#FFEBDD',
+    heroImage: '',
+    suggestedAccessoryTypes: ['Sneakers', 'Backpacks', 'Watches'],
+    styleKeywords: ['comfortable'],
     isActive: true
   }
 ];
@@ -35,6 +101,7 @@ const mockOccasions = [
 const authState = {
   user: {
     name: 'Moment Tester',
+    gender: 'Female',
     preferredSizes: ['M', 'L'],
     defaultAddressId: 'addr-001',
     addresses: [
@@ -104,7 +171,7 @@ const generatedCombination = {
       averageRating: 4.6,
       ratingCount: 84,
       sourceCity: 'Bengaluru',
-      estimatedDeliveryDate: '2026-07-25'
+      estimatedDeliveryDate: '2026-07-30'
     },
     {
       productId: 'prod-002',
@@ -122,7 +189,7 @@ const generatedCombination = {
       averageRating: 4.4,
       ratingCount: 41,
       sourceCity: 'Bengaluru',
-      estimatedDeliveryDate: '2026-07-26'
+      estimatedDeliveryDate: '2026-07-31'
     }
   ],
   originalTotal: 5198,
@@ -144,7 +211,7 @@ const generatedCombination = {
   matchReasons: ['Strong occasion fit.', 'Pink aligns with your palette.', 'Watch request is covered.'],
   matchExplanation: 'This outfit matches your colour and delivery preferences.',
   stylingTip: 'Keep the accessories warm and minimal.',
-  overallEstimatedArrival: '2026-07-26',
+  overallEstimatedArrival: '2026-07-31',
   deliveryStatus: 'ARRIVES_ON_TIME',
   warnings: [],
   missingAccessoryCategories: [],
@@ -183,7 +250,7 @@ async function completeStepOne() {
   await screen.findByRole('button', { name: /choose vacation/i });
   fireEvent.click(screen.getByRole('button', { name: /choose vacation/i }));
   fireEvent.change(screen.getByLabelText(/required delivery date/i), {
-    target: { value: '2026-07-26' }
+    target: { value: '2026-07-31' }
   });
   fireEvent.click(screen.getByRole('button', { name: /^next$/i }));
   await screen.findByRole('button', { name: /₹3,500–₹5,000/i });
@@ -214,6 +281,7 @@ beforeEach(() => {
   sessionStorage.clear();
   authState.user.addresses = structuredClone(defaultAddresses);
   authState.user.defaultAddressId = 'addr-001';
+  authState.user.gender = 'Female';
   showToast.mockReset();
   getOccasions.mockReset();
   generateMoment.mockReset();
@@ -248,7 +316,7 @@ beforeEach(() => {
         },
         noResultSuggestions: [],
         warnings: [],
-        generatedAt: '2026-07-24T10:00:00Z'
+        generatedAt: '2026-07-28T10:00:00Z'
       }
     }
   });
@@ -286,7 +354,7 @@ describe('MomentBuilderPage', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /choose vacation/i }));
     fireEvent.change(screen.getByLabelText(/required delivery date/i), {
-      target: { value: '2026-07-26' }
+      target: { value: '2026-07-31' }
     });
     fireEvent.click(screen.getByRole('button', { name: /^next$/i }));
 
@@ -299,6 +367,16 @@ describe('MomentBuilderPage', () => {
     fireEvent.click(screen.getByRole('button', { name: /^next$/i }));
 
     expect(screen.getByText(/budget must be a whole number between/i)).toBeInTheDocument();
+  });
+
+  it('uses the current profile gender cover for moment builder cards', async () => {
+    authState.user.gender = 'Male';
+    renderPage();
+
+    const vacationButton = await screen.findByRole('button', { name: /choose vacation/i });
+    const vacationImage = vacationButton.querySelector('img');
+
+    expect(vacationImage).toHaveAttribute('src', 'https://example.com/vacation-men-card.jpg');
   });
 
   it('handles no-preference and preferred-versus-avoided colour rules', async () => {
@@ -321,9 +399,9 @@ describe('MomentBuilderPage', () => {
     await completeStepThree();
 
     fireEvent.click(screen.getByRole('button', { name: /footwear/i }));
-    fireEvent.click(screen.getByRole('button', { name: /watch/i }));
+    fireEvent.click(screen.getByRole('button', { name: /sunglasses/i }));
     expect(screen.getByRole('button', { name: /footwear/i })).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByRole('button', { name: /watch/i })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: /sunglasses/i })).toHaveAttribute('aria-pressed', 'true');
 
     fireEvent.click(screen.getByRole('button', { name: /^none$/i }));
     expect(screen.getByRole('button', { name: /^none$/i })).toHaveAttribute('aria-pressed', 'true');
@@ -350,7 +428,7 @@ describe('MomentBuilderPage', () => {
         occasionId: 'occasion-vacation',
         occasionSlug: 'vacation',
         occasionName: 'Vacation',
-        requiredDate: '2026-07-26',
+        requiredDate: '2026-07-31',
         styleKeywords: ['Comfortable'],
         budgetOptionId: '3500-5000',
         maximumBudget: '5000',
@@ -398,7 +476,7 @@ describe('MomentBuilderPage', () => {
                     },
                     noResultSuggestions: [],
                     warnings: [],
-                    generatedAt: '2026-07-24T10:00:00Z'
+                    generatedAt: '2026-07-28T10:00:00Z'
                   }
                 }
               }),
@@ -417,12 +495,12 @@ describe('MomentBuilderPage', () => {
       occasionId: 'occasion-vacation',
       occasionSlug: 'vacation',
       occasion: 'Vacation',
-      requiredDate: '2026-07-26',
+      requiredDate: '2026-07-31',
       title: null,
       maximumBudget: 5000,
       preferredColours: ['Pink'],
       avoidedColours: [],
-      accessoryCategories: ['Footwear'],
+      accessoryCategories: ['footwear'],
       size: 'M',
       styleKeywords: [],
       colourFamilies: [],
@@ -457,7 +535,7 @@ describe('MomentBuilderPage', () => {
           rankingWeights: {},
           noResultSuggestions: [],
           warnings: [],
-          generatedAt: '2026-07-24T10:00:00Z'
+          generatedAt: '2026-07-28T10:00:00Z'
         }
       }
     });

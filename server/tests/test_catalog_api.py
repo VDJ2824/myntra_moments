@@ -14,7 +14,7 @@ async def test_product_pagination(seed_payloads, catalog_dependency_overrides):
     assert response.status_code == 200
     payload = response.json()["data"]
     assert len(payload["products"]) == 5
-    assert payload["meta"]["total"] == 56
+    assert payload["meta"]["total"] == 368
     assert payload["meta"]["pageSize"] == 5
     assert payload["meta"]["hasNextPage"] is True
 
@@ -191,8 +191,8 @@ async def test_occasions_endpoint(catalog_dependency_overrides):
 
     assert response.status_code == 200
     occasions = response.json()["data"]["occasions"]
-    assert len(occasions) == 2
+    assert len(occasions) == 6
     slugs = {occasion["slug"] for occasion in occasions}
-    assert slugs == {"wedding", "interview"}
+    assert slugs == {"wedding", "interview", "fest", "vacation", "date-night", "casual"}
     names = {occasion["name"] for occasion in occasions}
-    assert names == {"Wedding", "Interview"}
+    assert names == {"Wedding", "Interview", "College Fest", "Vacation", "Date Night", "Casual"}
