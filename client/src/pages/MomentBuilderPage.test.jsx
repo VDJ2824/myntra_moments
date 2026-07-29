@@ -294,18 +294,23 @@ beforeEach(() => {
   removeWishlistItem.mockResolvedValue({ data: {} });
   generateMoment.mockResolvedValue({
     data: {
-      recommendation: {
-        title: 'Vacation Moment',
-        summary: 'A lightweight look built for travel.',
-        theme: {
-          gradientStart: '#FFB347',
-          gradientEnd: '#FF6F61',
-          accentColour: '#FFF0D9'
-        },
-        deliveryAddressId: 'addr-001',
-        combinations: [],
-        usedFallbackScoring: true,
-        rankingWeights: {
+        recommendation: {
+          title: 'Vacation Moment',
+          summary: 'A lightweight look built for travel.',
+          theme: {
+            gradientStart: '#FFB347',
+            gradientEnd: '#FF6F61',
+            accentColour: '#FFF0D9'
+          },
+          deliveryAddressId: 'addr-001',
+          combinations: [],
+          requestedCount: 4,
+          returnedCount: 0,
+          validCombinationCount: 0,
+          candidateCount: 0,
+          limitedReason: null,
+          usedFallbackScoring: true,
+          rankingWeights: {
           occasionMatch: 24,
           colourMatch: 18,
           rating: 14,
@@ -504,7 +509,9 @@ describe('MomentBuilderPage', () => {
       size: 'M',
       styleKeywords: [],
       colourFamilies: [],
-      deliveryAddressId: 'addr-001'
+      deliveryAddressId: 'addr-001',
+      requestedCount: 4,
+      remix: null
     });
   });
 
@@ -531,6 +538,15 @@ describe('MomentBuilderPage', () => {
           },
           deliveryAddressId: 'addr-001',
           combinations: [generatedCombination],
+          requestedCount: 4,
+          returnedCount: 1,
+          validCombinationCount: 1,
+          candidateCount: 1,
+          limitedReason: {
+            code: 'LIMITED_VALID_COMBINATIONS',
+            message: 'Only 1 unique valid outfit satisfied the current filters.',
+            rejectionCounts: {}
+          },
           usedFallbackScoring: true,
           rankingWeights: {},
           noResultSuggestions: [],
@@ -559,5 +575,77 @@ describe('MomentBuilderPage', () => {
 
     fireEvent.click(screen.getAllByRole('button', { name: /wishlist piece/i })[0]);
     await waitFor(() => expect(addWishlistItem).toHaveBeenCalledWith('prod-001'));
+  });
+
+  it('replaces stale recommendation state when generating again', async () => {
+    const secondCombination = {
+      ...generatedCombination,
+      combinationId: 'combo-002',
+      selectedProducts: [
+        {
+          ...generatedCombination.selectedProducts[0],
+          productId: 'prod-101',
+          productName: 'Navy Resort Co-ord',
+          slug: 'navy-resort-co-ord',
+          selectedSku: 'PROD-101-NVY-M',
+          colour: 'Navy'
+        }
+      ]
+    };
+
+    generateMoment
+      .mockResolvedValueOnce({
+        data: {
+          recommendation: {
+            title: 'Vacation Moment',
+            summary: 'First result set.',
+            theme: {
+              gradientStart: '#FFB347',
+              gradientEnd: '#FF6F61',
+              accentColour: '#FFF0D9'
+            },
+            deliveryAddressId: 'addr-001',
+            combinations: [generatedCombination],
+            usedFallbackScoring: true,
+            rankingWeights: {},
+            noResultSuggestions: [],
+            warnings: [],
+            generatedAt: '2026-07-28T10:00:00Z'
+          }
+        }
+      })
+      .mockResolvedValueOnce({
+        data: {
+          recommendation: {
+            title: 'Vacation Refresh',
+            summary: 'Second result set.',
+            theme: {
+              gradientStart: '#FFB347',
+              gradientEnd: '#FF6F61',
+              accentColour: '#FFF0D9'
+            },
+            deliveryAddressId: 'addr-001',
+            combinations: [secondCombination],
+            usedFallbackScoring: true,
+            rankingWeights: {},
+            noResultSuggestions: [],
+            warnings: [],
+            generatedAt: '2026-07-28T10:05:00Z'
+          }
+        }
+      });
+
+    renderPage();
+    await completeStepFour();
+
+    fireEvent.click(screen.getByRole('button', { name: /generate my moment/i }));
+    expect(await screen.findByText(/first result set\./i)).toBeInTheDocument();
+    expect(screen.getByText(/blush midi dress/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: /generate my moment/i }));
+    expect(await screen.findByText(/second result set\./i)).toBeInTheDocument();
+    expect(screen.getByText(/navy resort co-ord/i)).toBeInTheDocument();
+    expect(screen.queryByText(/first result set\./i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/blush midi dress/i)).not.toBeInTheDocument();
   });
 });

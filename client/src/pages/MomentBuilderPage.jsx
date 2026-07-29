@@ -239,6 +239,26 @@ function formatAddressLabel(address) {
   return [address.label, address.city, address.state].filter(Boolean).join(' · ');
 }
 
+function buildRemixState(remixPrefill) {
+  if (!remixPrefill?.moment || !remixPrefill?.remixItems?.length) {
+    return null;
+  }
+
+  return {
+    sourceMomentId: remixPrefill.moment.id,
+    sourceCombinationId: remixPrefill.moment.selectedCombination.combinationId,
+    itemEdits: remixPrefill.remixItems.map((item) => ({
+      sourceProductId: item.sourceProductId,
+      role: item.role,
+      category: item.category,
+      currentColour: item.currentColour,
+      availableColours: item.availableColours ?? [],
+      action: 'keep',
+      preferredColour: NO_PREFERENCE_COLOUR
+    }))
+  };
+}
+
 function OccasionCard({ occasion, active, onSelect, profileGender }) {
   return (
     <button
@@ -372,10 +392,15 @@ function RecommendationResult({
         <h2>{recommendation.title}</h2>
         <p>{recommendation.summary}</p>
         <div className="builder-result-meta">
-          <span className="status-chip">{combinations.length} valid combinations</span>
+          <span className="status-chip">
+            {recommendation.returnedCount ?? combinations.length} of {recommendation.requestedCount ?? combinations.length} combinations returned
+          </span>
           <span className="status-chip">Delivery address: {addressLabel}</span>
           <span className="status-chip">Catalogue-backed ranking</span>
         </div>
+        {recommendation.limitedReason ? (
+          <p className="subtle-copy">{recommendation.limitedReason.message}</p>
+        ) : null}
         {recommendation.styleBrief ? (
           <article className="mini-card builder-suggestion-card">
             <strong>{recommendation.styleBrief.headline}</strong>
@@ -627,6 +652,7 @@ export default function MomentBuilderPage() {
     const recreatedMoment = location.state?.recreatedMoment;
     const wishlistPrefill = location.state?.wishlistPrefill;
     const selectedOccasionFromState = location.state?.selectedOccasion;
+    const remixPrefill = location.state?.remixPrefill;
 
     if (recreatedMoment) {
       setRecommendation(recreatedMoment);
@@ -654,6 +680,29 @@ export default function MomentBuilderPage() {
             : current.styleKeywords,
         accessories: wishlistPrefill.accessories?.length ? wishlistPrefill.accessories : current.accessories
       }));
+    }
+
+    if (remixPrefill?.moment) {
+      const moment = remixPrefill.moment;
+      const occasionSlug = moment.occasion?.trim().toLowerCase().replace(/\s+/g, '-');
+      setWizard((current) => ({
+        ...current,
+        title: `${moment.name} Remix`,
+        occasionId: `occasion-${occasionSlug}`,
+        occasionSlug,
+        occasionName: moment.occasion ?? current.occasionName,
+        requiredDate: moment.requiredDate,
+        maximumBudget: String(moment.budget ?? current.maximumBudget),
+        preferredColours: moment.preferredColours ?? current.preferredColours,
+        avoidedColours: moment.avoidedColours ?? current.avoidedColours,
+        accessories: moment.accessoryCategories ?? current.accessories,
+        size: moment.size ?? current.size,
+        deliveryAddressId:
+          moment.deliveryAddressSnapshot?.id ?? current.deliveryAddressId,
+        styleKeywords: moment.styleKeywords ?? current.styleKeywords,
+        remix: buildRemixState(remixPrefill)
+      }));
+      setStep(5);
     }
   }, [location.state]);
 
@@ -713,6 +762,20 @@ export default function MomentBuilderPage() {
 
   function changeAccessory(accessoryName) {
     updateWizard({ accessories: toggleAccessory(wizard.accessories, accessoryName) });
+  }
+
+  function updateRemixItem(sourceProductId, fields) {
+    if (!wizard.remix) {
+      return;
+    }
+    updateWizard({
+      remix: {
+        ...wizard.remix,
+        itemEdits: wizard.remix.itemEdits.map((item) =>
+          item.sourceProductId === sourceProductId ? { ...item, ...fields } : item
+        )
+      }
+    });
   }
 
   function goNext() {
@@ -1142,6 +1205,61 @@ export default function MomentBuilderPage() {
                     />
                   )}
                   {errors.deliveryAddressId ? <p className="form-error">{errors.deliveryAddressId}</p> : null}
+
+                  {wizard.remix ? (
+                    <div className="builder-address-card">
+                      <div className="split-heading compact-split">
+                        <div>
+                          <p className="eyebrow">Remix Look</p>
+                          <h3>Adjust each saved piece before generating fresh combinations</h3>
+                        </div>
+                      </div>
+                      <div className="builder-selected-list">
+                        {wizard.remix.itemEdits.map((item) => (
+                          <article key={item.sourceProductId} className="mini-card builder-selected-item">
+                            <div className="card-copy">
+                              <p className="eyebrow">{item.category}</p>
+                              <h3>{item.role}</h3>
+                              <p>Current shade: {item.currentColour}</p>
+                              <div className="inline-actions wrap-actions">
+                                <button
+                                  type="button"
+                                  className={`ghost-button compact-button${item.action === 'keep' ? ' active' : ''}`}
+                                  onClick={() => updateRemixItem(item.sourceProductId, { action: 'keep' })}
+                                >
+                                  Keep It
+                                </button>
+                                <button
+                                  type="button"
+                                  className={`ghost-button compact-button${item.action === 'swap' ? ' active' : ''}`}
+                                  onClick={() => updateRemixItem(item.sourceProductId, { action: 'swap' })}
+                                >
+                                  Switch It Up
+                                </button>
+                              </div>
+                              <label>
+                                <span>Pick a Shade</span>
+                                <select
+                                  value={item.preferredColour}
+                                  onChange={(event) =>
+                                    updateRemixItem(item.sourceProductId, {
+                                      preferredColour: event.target.value
+                                    })}
+                                >
+                                  <option value={NO_PREFERENCE_COLOUR}>Any Shade</option>
+                                  {item.availableColours.map((colour) => (
+                                    <option key={`${item.sourceProductId}-${colour}`} value={colour}>
+                                      {colour}
+                                    </option>
+                                  ))}
+                                </select>
+                              </label>
+                            </div>
+                          </article>
+                        ))}
+                      </div>
+                    </div>
+                  ) : null}
                 </div>
 
                 <aside className="builder-summary-card">

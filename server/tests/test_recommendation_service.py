@@ -2,12 +2,19 @@ from __future__ import annotations
 
 from copy import deepcopy
 from datetime import UTC, datetime, timedelta
+from decimal import Decimal
 
 import pytest
 
 from app.ai.schemas import AICandidateScoreEnvelope, CandidateScoreResult
 from app.core.dates import current_ist_date
-from app.schemas.recommendation import DeliveryStatus, RecommendationGenerateRequest
+from app.schemas.recommendation import (
+    DeliveryStatus,
+    RecommendationCombination,
+    RecommendationGenerateRequest,
+    RecommendationScoreBreakdown,
+    RecommendationSelectedItem,
+)
 from app.services.delivery_service import DeliveryService
 from app.services.inventory_service import InventoryService
 from app.services.product_service import ProductService
@@ -124,6 +131,122 @@ def build_payload(**overrides):
     return RecommendationGenerateRequest.model_validate(payload)
 
 
+def build_scored_combo(
+    service: RecommendationService,
+    combo_id: str,
+    product_specs: list[tuple[str, str, str]],
+    *,
+    final_score: float,
+    generation_order: int,
+):
+    selected_products = [
+        RecommendationSelectedItem(
+            productId=product_id,
+            productName=f"Product {product_id}",
+            slug=product_id,
+            brand="Test Brand",
+            category=category,
+            subcategory=category,
+            gender="Women",
+            selectedSku=f"{product_id}-sku",
+            size="M",
+            colour=colour,
+            image=None,
+            discountedPrice=Decimal("1999.00"),
+            originalPrice=Decimal("2499.00"),
+            averageRating=4.5,
+            ratingCount=10,
+            sourceCity="Bengaluru",
+            dispatchHours=24,
+            estimatedDeliveryDate=current_ist_date() + timedelta(days=2),
+            deliveryStatus=DeliveryStatus.ARRIVES_ON_TIME,
+        )
+        for product_id, category, colour in product_specs
+    ]
+    response = RecommendationCombination(
+        combinationId=combo_id,
+        resultLabel="Alternative Style",
+        selectedProducts=selected_products,
+        originalTotal=Decimal("7497.00"),
+        finalTotal=Decimal("5997.00"),
+        amountRemaining=Decimal("2003.00"),
+        deterministicScore=final_score,
+        aiCompatibilityScore=None,
+        finalScore=final_score,
+        scoringMode="rules_based",
+        scoreBreakdown=RecommendationScoreBreakdown(
+            occasion=90,
+            colour=88,
+            accessories=85,
+            delivery=92,
+            ratings=86,
+            budget=80,
+            style=84,
+            occasionMatch=90,
+            colourMatch=88,
+            rating=86,
+            deliverySuitability=92,
+            budgetUtilisation=80,
+            accessoryCompleteness=85,
+            aiCompatibility=0,
+        ),
+        matchReasons=["Strong occasion fit."],
+        badges=[],
+        matchExplanation="A strong match.",
+        stylingTip="Keep the palette balanced.",
+        overallEstimatedArrival=current_ist_date() + timedelta(days=2),
+        deliveryStatus=DeliveryStatus.ARRIVES_ON_TIME,
+        warnings=[],
+        missingAccessoryCategories=[],
+        usedAiScoring=False,
+        relaxationPass=1,
+        relaxationLabel="Exact colours, accessories, and on-time delivery",
+    )
+    full_signature = "|".join(sorted({product_id for product_id, _, _ in product_specs}))
+    core_signature = "|".join(
+        sorted(
+            {
+                product_id
+                for product_id, category, _ in product_specs
+                if service._is_core_product({"category": category})
+            }
+        )
+    )
+    return {
+        "id": combo_id,
+        "response": response,
+        "full_signature": full_signature,
+        "core_signature": core_signature,
+        "product_ids": tuple(sorted({product_id for product_id, _, _ in product_specs})),
+        "generation_order": generation_order,
+        "delivery_status_rank": service._status_rank(DeliveryStatus.ARRIVES_ON_TIME),
+        "delivery_date": current_ist_date() + timedelta(days=2),
+        "rating": 86,
+        "colour": 88,
+        "preference_rank": 1,
+        "remaining": Decimal("2003.00"),
+        "value": Decimal(str(final_score)),
+    }
+
+
+def selected_accessory_matches(
+    service: RecommendationService,
+    product: dict,
+    requested_category: str,
+) -> bool:
+    resolved = service._accessory_category(
+        {
+            "category": product.get("category"),
+            "subcategory": product.get("subcategory"),
+        }
+    )
+    if not resolved:
+        return False
+    if resolved == requested_category:
+        return True
+    return service._category_role(resolved) == service._category_role(requested_category)
+
+
 @pytest.mark.asyncio
 async def test_recommendation_returns_budget_safe_combinations(seed_payloads):
     service = build_service(seed_payloads)
@@ -132,10 +255,427 @@ async def test_recommendation_returns_budget_safe_combinations(seed_payloads):
 
     recommendation = result["recommendation"]
     assert recommendation["combinations"]
-    assert 1 <= len(recommendation["combinations"]) <= 6
+    assert 1 <= len(recommendation["combinations"]) <= 4
     assert all(float(combo["finalTotal"]) <= 12000 for combo in recommendation["combinations"])
     assert recommendation["combinations"][0]["deliveryStatus"] in set(DeliveryStatus)
     assert recommendation["combinations"][0]["selectedProducts"]
+    assert recommendation["requestedCount"] == 4
+    assert recommendation["returnedCount"] == len(recommendation["combinations"])
+
+
+@pytest.mark.asyncio
+async def test_vacation_repro_returns_multiple_unique_outfits(seed_payloads):
+    service = build_service(seed_payloads, user_city="Bengaluru", user_gender="Woman")
+
+    result = await service.generate(
+        "user-001",
+        build_payload(
+            occasionId="occasion-vacation",
+            occasionSlug="vacation",
+            occasion="Vacation",
+            requiredDate="2026-08-20",
+            maximumBudget=20000,
+            preferredColours=[],
+            accessoryCategories=["Trolley Bag", "Sunglasses", "Footwear"],
+            colourFamilies=[],
+            styleKeywords=["comfortable"],
+            title="Vacation regression repro",
+        ),
+    )
+
+    recommendation = result["recommendation"]
+    combinations = recommendation["combinations"]
+
+    assert 2 <= len(combinations) <= 4
+    assert recommendation["requestedCount"] == 4
+    assert recommendation["returnedCount"] == len(combinations)
+    assert recommendation["candidateCount"] >= len(combinations)
+    assert recommendation["validCombinationCount"] >= len(combinations)
+
+    full_signatures = set()
+    core_signatures = set()
+    for combo in combinations:
+        selected_products = combo["selectedProducts"]
+        assert sum(product["category"] == "Trolley Bags" for product in selected_products) == 1
+        assert sum(product["category"] == "Sunglasses" for product in selected_products) == 1
+        assert (
+            sum(
+                product["category"] in {"Sandals", "Footwear"}
+                for product in selected_products
+            )
+            == 1
+        )
+        full_signature = tuple(sorted(product["productId"] for product in selected_products))
+        core_signature = tuple(
+            sorted(
+                product["productId"]
+                for product in selected_products
+                if service._is_core_product({"category": product["category"]})
+            )
+        )
+        full_signatures.add(full_signature)
+        core_signatures.add(core_signature)
+
+    assert len(full_signatures) == len(combinations)
+    assert len(core_signatures) >= 2
+
+
+def test_rank_combinations_dedupes_same_products_even_when_order_changes(seed_payloads):
+    service = build_service(seed_payloads)
+    payload = build_payload()
+    scored = [
+        build_scored_combo(
+            service,
+            "combo-1",
+            [
+                ("prod-top", "Tops", "Black"),
+                ("prod-bottom", "Shorts", "Green"),
+                ("prod-bag", "Handbags", "Purple"),
+                ("prod-shoe", "Footwear", "Black"),
+            ],
+            final_score=82,
+            generation_order=0,
+        ),
+        build_scored_combo(
+            service,
+            "combo-2",
+            [
+                ("prod-shoe", "Footwear", "Black"),
+                ("prod-bag", "Handbags", "Purple"),
+                ("prod-bottom", "Shorts", "Green"),
+                ("prod-top", "Tops", "Black"),
+            ],
+            final_score=91,
+            generation_order=1,
+        ),
+    ]
+
+    ranked = service._rank_combinations(scored, payload)
+
+    assert len(ranked) == 1
+    assert ranked[0]["id"] == "combo-2"
+    assert ranked[0]["response"].finalScore == 91
+
+
+def test_rank_combinations_keeps_core_outfits_diverse_when_accessories_only_change(seed_payloads):
+    service = build_service(seed_payloads)
+    payload = build_payload(
+        occasionId="occasion-vacation",
+        occasionSlug="vacation",
+        occasion="Vacation",
+        accessoryCategories=["Sunglasses"],
+        preferredColours=["Black", "Green"],
+        colourFamilies=[],
+        styleKeywords=["comfortable"],
+    )
+    scored = [
+        build_scored_combo(
+            service,
+            "combo-1",
+            [
+                ("prod-top", "Tops", "Black"),
+                ("prod-bottom", "Shorts", "Green"),
+                ("prod-shoe", "Footwear", "Black"),
+                ("prod-sun-1", "Sunglasses", "Purple"),
+            ],
+            final_score=90,
+            generation_order=0,
+        ),
+        build_scored_combo(
+            service,
+            "combo-2",
+            [
+                ("prod-top", "Tops", "Black"),
+                ("prod-bottom", "Shorts", "Green"),
+                ("prod-shoe", "Footwear", "Black"),
+                ("prod-sun-2", "Sunglasses", "Gold"),
+            ],
+            final_score=89,
+            generation_order=1,
+        ),
+        build_scored_combo(
+            service,
+            "combo-3",
+            [
+                ("prod-dress", "Dresses", "Coral"),
+                ("prod-sandal", "Footwear", "Tan"),
+                ("prod-sun-3", "Sunglasses", "Brown"),
+            ],
+            final_score=84,
+            generation_order=2,
+        ),
+    ]
+
+    ranked = service._rank_combinations(scored, payload)
+
+    assert [entry["id"] for entry in ranked[:2]] == ["combo-1", "combo-3"]
+    assert ranked[2]["id"] == "combo-2"
+    assert ranked[0]["core_signature"] != ranked[1]["core_signature"]
+
+
+def test_rank_combinations_no_preference_does_not_default_to_all_black(seed_payloads):
+    service = build_service(seed_payloads)
+    payload = build_payload(
+        occasionId="occasion-vacation",
+        occasionSlug="vacation",
+        occasion="Vacation",
+        preferredColours=[],
+        colourFamilies=[],
+        styleKeywords=["comfortable"],
+    )
+    scored = [
+        build_scored_combo(
+            service,
+            "combo-all-black",
+            [
+                ("prod-top-black", "Tops", "Black"),
+                ("prod-bottom-black", "Shorts", "Black"),
+                ("prod-shoe-black", "Footwear", "Black"),
+                ("prod-sun-white", "Sunglasses", "White"),
+            ],
+            final_score=80,
+            generation_order=0,
+        ),
+        build_scored_combo(
+            service,
+            "combo-balanced",
+            [
+                ("prod-top-white", "Tops", "White"),
+                ("prod-bottom-green", "Shorts", "Green"),
+                ("prod-shoe-black-2", "Footwear", "Black"),
+                ("prod-sun-black", "Sunglasses", "Black"),
+            ],
+            final_score=80,
+            generation_order=1,
+        ),
+    ]
+
+    ranked = service._rank_combinations(scored, payload)
+
+    assert ranked[0]["id"] == "combo-balanced"
+
+
+def test_rank_combinations_retains_black_matching_option_when_explicitly_requested(
+    seed_payloads,
+):
+    service = build_service(seed_payloads)
+    payload = build_payload(
+        occasionId="occasion-vacation",
+        occasionSlug="vacation",
+        occasion="Vacation",
+        preferredColours=["Black"],
+        colourFamilies=[],
+        styleKeywords=["comfortable"],
+    )
+    scored = [
+        build_scored_combo(
+            service,
+            "combo-all-black",
+            [
+                ("prod-top-black", "Tops", "Black"),
+                ("prod-bottom-black", "Shorts", "Black"),
+                ("prod-shoe-black", "Footwear", "Black"),
+                ("prod-sun-white", "Sunglasses", "White"),
+            ],
+            final_score=80,
+            generation_order=0,
+        ),
+        build_scored_combo(
+            service,
+            "combo-balanced",
+            [
+                ("prod-top-white", "Tops", "White"),
+                ("prod-bottom-green", "Shorts", "Green"),
+                ("prod-shoe-black-2", "Footwear", "Black"),
+                ("prod-sun-black", "Sunglasses", "Black"),
+            ],
+            final_score=80,
+            generation_order=1,
+        ),
+    ]
+
+    ranked = service._rank_combinations(scored, payload)
+
+    assert ranked[0]["preference_rank"] > 0
+    assert any(entry["id"] == "combo-all-black" for entry in ranked)
+
+
+@pytest.mark.parametrize(
+    (
+        "occasion_id",
+        "occasion_slug",
+        "occasion_name",
+        "user_gender",
+        "accessories",
+        "preferred_colours",
+    ),
+    [
+        ("occasion-interview", "interview", "Interview", "Woman", ["footwear"], ["Navy"]),
+        ("occasion-interview", "interview", "Interview", "Man", ["belt"], ["Blue"]),
+        ("occasion-wedding", "wedding", "Wedding", "Woman", ["handbag"], ["Gold"]),
+        ("occasion-wedding", "wedding", "Wedding", "Man", ["mojari"], ["Ivory"]),
+        ("occasion-fest", "fest", "College Fest", "Woman", ["sunglasses"], ["Pink"]),
+        ("occasion-fest", "fest", "College Fest", "Man", ["footwear"], ["Blue"]),
+        ("occasion-vacation", "vacation", "Vacation", "Woman", ["trolley-bag"], ["Pink"]),
+        ("occasion-vacation", "vacation", "Vacation", "Man", ["trolley-bag"], ["Blue"]),
+        ("occasion-date-night", "date-night", "Date Night", "Woman", ["handbag"], ["Red"]),
+        ("occasion-date-night", "date-night", "Date Night", "Man", ["watch"], ["Black"]),
+        ("occasion-casual", "casual", "Casual", "Woman", ["backpack"], ["White"]),
+        ("occasion-casual", "casual", "Casual", "Man", ["watch"], ["Blue"]),
+    ],
+)
+@pytest.mark.asyncio
+async def test_recommendation_matrix_returns_unique_valid_outfits(
+    seed_payloads,
+    occasion_id,
+    occasion_slug,
+    occasion_name,
+    user_gender,
+    accessories,
+    preferred_colours,
+):
+    service = build_service(seed_payloads, user_city="Bengaluru", user_gender=user_gender)
+
+    result = await service.generate(
+        "user-001",
+        build_payload(
+            occasionId=occasion_id,
+            occasionSlug=occasion_slug,
+            occasion=occasion_name,
+            requiredDate="2026-07-31",
+            maximumBudget=15000,
+            preferredColours=preferred_colours,
+            accessoryCategories=accessories,
+            colourFamilies=[],
+            styleKeywords=(
+                ["comfortable"] if occasion_slug in {"vacation", "casual"} else ["elegant"]
+            ),
+            title=f"{occasion_name} matrix test",
+        ),
+    )
+
+    recommendation = result["recommendation"]
+    combinations = recommendation["combinations"]
+    if not combinations:
+        assert recommendation["status"] == "no_results"
+        assert recommendation["reasonCode"] in {
+            "REQUIRED_ACCESSORY_UNAVAILABLE",
+            "NO_INVENTORY",
+            "NO_DELIVERY_ROUTE",
+            "NO_VALID_TEMPLATE",
+        }
+        return
+
+    full_signatures = []
+    core_signatures = []
+    for combo in combinations:
+        selected_products = combo["selectedProducts"]
+        full_signature = tuple(sorted(product["productId"] for product in selected_products))
+        core_signature = tuple(
+            sorted(
+                product["productId"]
+                for product in selected_products
+                if service._is_core_product({"category": product["category"]})
+            )
+        )
+        full_signatures.append(full_signature)
+        core_signatures.append(core_signature)
+        assert len(full_signature) == len(set(full_signature))
+        for accessory in accessories:
+            matched = [
+                product
+                for product in selected_products
+                if selected_accessory_matches(service, product, accessory)
+            ]
+            assert len(matched) == 1
+
+    assert len(full_signatures) == len(set(full_signatures))
+    assert len(core_signatures) == len(set(core_signatures))
+
+
+@pytest.mark.asyncio
+async def test_vacation_trolley_bag_requests_use_gender_specific_catalogue(seed_payloads):
+    women_service = build_service(seed_payloads, user_city="Bengaluru", user_gender="Woman")
+    men_service = build_service(seed_payloads, user_city="Bengaluru", user_gender="Man")
+
+    women_result = await women_service.generate(
+        "user-001",
+        build_payload(
+            occasionId="occasion-vacation",
+            occasionSlug="vacation",
+            occasion="Vacation",
+            requiredDate="2026-07-31",
+            maximumBudget=8000,
+            preferredColours=["Pink"],
+            accessoryCategories=["Trolley Bag"],
+            colourFamilies=[],
+            styleKeywords=["comfortable"],
+            title="Vacation women trolley test",
+        ),
+    )
+    men_result = await men_service.generate(
+        "user-001",
+        build_payload(
+            occasionId="occasion-vacation",
+            occasionSlug="vacation",
+            occasion="Vacation",
+            requiredDate="2026-07-31",
+            maximumBudget=8000,
+            preferredColours=["Blue"],
+            accessoryCategories=["Trolley Bag"],
+            colourFamilies=[],
+            styleKeywords=["comfortable"],
+            title="Vacation men trolley test",
+        ),
+    )
+
+    women_allowed = {"prod-217", "prod-218", "prod-219", "prod-220"}
+    men_allowed = {"prod-245", "prod-246", "prod-247", "prod-248"}
+
+    for combo in women_result["recommendation"]["combinations"]:
+        trolley_items = [
+            product
+            for product in combo["selectedProducts"]
+            if selected_accessory_matches(women_service, product, "trolley-bag")
+        ]
+        assert len(trolley_items) == 1
+        assert trolley_items[0]["productId"] in women_allowed
+
+    for combo in men_result["recommendation"]["combinations"]:
+        trolley_items = [
+            product
+            for product in combo["selectedProducts"]
+            if selected_accessory_matches(men_service, product, "trolley-bag")
+        ]
+        assert len(trolley_items) == 1
+        assert trolley_items[0]["productId"] in men_allowed
+
+
+def test_request_normalization_strips_no_preference_tokens():
+    payload = RecommendationGenerateRequest.model_validate(
+        {
+            "occasionId": "occasion-casual",
+            "occasionSlug": "casual",
+            "occasion": "Casual",
+            "requiredDate": "2026-07-31",
+            "maximumBudget": 3000,
+            "preferredColours": ["No preference", "Pink"],
+            "requiredColours": ["Any"],
+            "avoidedColours": ["None"],
+            "accessoryCategories": ["None", "Trolley Bags", "trolley_bag"],
+            "size": "M",
+            "deliveryAddressId": "addr-001",
+            "styleKeywords": ["Any", "Relaxed"],
+            "colourFamilies": ["Any", "Warm"],
+        }
+    )
+
+    assert payload.preferredColours == ["Pink"]
+    assert payload.requiredColours == []
+    assert payload.avoidedColours == []
+    assert payload.accessoryCategories == ["trolley-bag", "trolley-bag"]
+    assert payload.styleKeywords == ["Relaxed"]
+    assert payload.colourFamilies == ["warm"]
 
 
 @pytest.mark.asyncio
@@ -234,8 +774,7 @@ async def test_recommendation_treats_pink_as_blush_pink_family(seed_payloads):
     )
 
     selected_products = result["recommendation"]["combinations"][0]["selectedProducts"]
-    assert selected_products[0]["productId"] == "prod-001"
-    assert selected_products[0]["colour"] == "Blush Pink"
+    assert any(product["colour"] == "Blush Pink" for product in selected_products)
 
 
 @pytest.mark.asyncio
@@ -303,7 +842,7 @@ async def test_recommendation_respects_required_and_avoided_colours(seed_payload
     result = await service.generate(
         "user-001",
         build_payload(
-            requiredDate="2026-07-28",
+            requiredDate=(current_ist_date() + timedelta(days=1)).isoformat(),
             preferredColours=["Gold"],
             requiredColours=["Gold"],
             avoidedColours=["Black"],
@@ -326,7 +865,7 @@ async def test_recommendation_returns_deterministic_no_result_suggestions(seed_p
     result = await service.generate(
         "user-001",
         build_payload(
-            requiredDate="2026-07-28",
+            requiredDate=(current_ist_date() + timedelta(days=1)).isoformat(),
             maximumBudget=500,
             preferredColours=["Gold"],
             requiredColours=["Gold"],

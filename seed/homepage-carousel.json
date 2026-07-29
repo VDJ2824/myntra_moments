@@ -3,7 +3,7 @@
     "id": "slide-festive-edit",
     "title": "Festive Colour Stories",
     "subtitle": "Explore radiant occasion edits built around coral drapes, statement accessories and bright celebration layers.",
-    "ctaLabel": "Start a Moment",
+    "ctaLabel": "Browse Moments",
     "ctaHref": "/moments",
     "image": {
       "url": "/images/register/festive-pulse.png",
@@ -31,7 +31,7 @@
     "title": "Brunch-Ready Layers",
     "subtitle": "Soft tailoring, playful colours and lightweight accessories curated for easy daytime dressing.",
     "ctaLabel": "Browse Moments",
-    "ctaHref": "/saved-moments",
+    "ctaHref": "/moments",
     "image": {
       "url": "/images/register/sunset-soiree.png",
       "publicId": "local-homepage/slide-2",

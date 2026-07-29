@@ -14,6 +14,7 @@ from app.ai.schemas import (
 )
 from app.core.dates import current_ist_date
 from app.schemas.catalogue_values import (
+    NO_PREFERENCE_TOKENS,
     canonical_accessory,
     canonical_colour_family,
     canonical_occasion,
@@ -45,6 +46,23 @@ class RecommendationGenerateRequest(BaseModel):
     colourFamilies: list[str] = Field(default_factory=list)
     title: str | None = Field(default=None, max_length=120)
     styleDescription: str | None = Field(default=None, max_length=500)
+    requestedCount: int = Field(default=4, ge=1, le=4)
+    remix: "RecommendationRemixRequest | None" = None
+
+    @staticmethod
+    def _normalize_optional_tokens(values: list[str]) -> list[str]:
+        normalized: list[str] = []
+        for value in values:
+            if value is None:
+                continue
+            trimmed = str(value).strip()
+            if not trimmed:
+                continue
+            lowered = trimmed.lower().replace("_", " ").replace("-", " ").strip()
+            if lowered in NO_PREFERENCE_TOKENS:
+                continue
+            normalized.append(trimmed)
+        return normalized
 
     @field_validator("size")
     @classmethod
@@ -56,15 +74,24 @@ class RecommendationGenerateRequest(BaseModel):
     @field_validator("preferredColours", "requiredColours", "avoidedColours")
     @classmethod
     def validate_colours(cls, value: list[str]) -> list[str]:
-        invalid = [item for item in value if item not in SUPPORTED_COLOURS]
+        normalized_values = cls._normalize_optional_tokens(value)
+        colour_map = {item.lower(): item for item in SUPPORTED_COLOURS}
+        normalized: list[str] = []
+        invalid: list[str] = []
+        for item in normalized_values:
+            canonical = colour_map.get(item.lower())
+            if not canonical:
+                invalid.append(item)
+                continue
+            normalized.append(canonical)
         if invalid:
             raise ValueError(f"Unsupported colours: {', '.join(invalid)}")
-        return value
+        return normalized
 
     @field_validator("accessoryCategories")
     @classmethod
     def validate_accessories(cls, value: list[str]) -> list[str]:
-        normalized = [canonical_accessory(item) for item in value]
+        normalized = [canonical_accessory(item) for item in cls._normalize_optional_tokens(value)]
         supported = {canonical_accessory(item) for item in SUPPORTED_ACCESSORIES}
         invalid = [item for item in normalized if item not in supported]
         if invalid:
@@ -74,12 +101,19 @@ class RecommendationGenerateRequest(BaseModel):
     @field_validator("colourFamilies")
     @classmethod
     def validate_colour_families(cls, value: list[str]) -> list[str]:
-        normalized = [canonical_colour_family(item) for item in value]
+        normalized = [
+            canonical_colour_family(item) for item in cls._normalize_optional_tokens(value)
+        ]
         supported = {canonical_colour_family(item) for item in SUPPORTED_COLOUR_FAMILIES}
         invalid = [item for item in normalized if item not in supported]
         if invalid:
             raise ValueError(f"Unsupported colour families: {', '.join(invalid)}")
         return normalized
+
+    @field_validator("styleKeywords")
+    @classmethod
+    def normalize_style_keywords(cls, value: list[str]) -> list[str]:
+        return cls._normalize_optional_tokens(value)
 
     @field_validator("occasionId", "occasionSlug", "occasion", mode="after")
     @classmethod
@@ -198,6 +232,31 @@ class RecommendationStyleBrief(BaseModel):
     avoidNotes: list[str] = Field(default_factory=list)
 
 
+class RecommendationRemixItemEdit(BaseModel):
+    sourceProductId: str = Field(min_length=2, max_length=120)
+    role: str = Field(min_length=2, max_length=120)
+    action: str = Field(pattern="^(keep|swap)$")
+    preferredColours: list[str] = Field(default_factory=list)
+
+    @field_validator("preferredColours")
+    @classmethod
+    def validate_remix_colours(cls, value: list[str]) -> list[str]:
+        return RecommendationGenerateRequest.validate_colours(value)
+
+
+class RecommendationRemixRequest(BaseModel):
+    sourceMomentId: str = Field(min_length=2, max_length=120)
+    sourceCombinationId: str = Field(min_length=2, max_length=120)
+    preserveOriginal: bool = True
+    itemEdits: list[RecommendationRemixItemEdit] = Field(default_factory=list)
+
+
+class RecommendationLimitedReason(BaseModel):
+    code: str
+    message: str
+    rejectionCounts: dict[str, int] = Field(default_factory=dict)
+
+
 class RecommendationResult(BaseModel):
     status: str = "ok"
     reasonCode: str | None = None
@@ -211,6 +270,11 @@ class RecommendationResult(BaseModel):
     rankingWeights: RecommendationWeights
     noResultSuggestions: list[RecommendationSuggestion] = Field(default_factory=list)
     stageCounts: dict[str, int] = Field(default_factory=dict)
+    requestedCount: int = 4
+    candidateCount: int = 0
+    validCombinationCount: int = 0
+    returnedCount: int = 0
+    limitedReason: RecommendationLimitedReason | None = None
     warnings: list[str] = Field(default_factory=list)
     generatedAt: datetime
 

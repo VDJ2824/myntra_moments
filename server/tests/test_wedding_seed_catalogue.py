@@ -292,7 +292,7 @@ def test_catalogue_seed_integrity_for_wedding_and_interview(seed_payloads):
 
 @pytest.mark.asyncio
 @pytest.mark.parametrize("budget", [8000, 10000, 15000])
-async def test_wedding_recommendation_generates_at_least_five_combinations(seed_payloads, budget):
+async def test_wedding_recommendation_generates_up_to_four_combinations(seed_payloads, budget):
     service = build_service(seed_payloads, user_city="Delhi")
 
     result = await service.generate(
@@ -314,7 +314,7 @@ async def test_wedding_recommendation_generates_at_least_five_combinations(seed_
     )
 
     combinations = result["recommendation"]["combinations"]
-    assert len(combinations) >= 5
+    assert 2 <= len(combinations) <= 4
     for combo in combinations:
         assert float(combo["finalTotal"]) <= budget
         main_items = [

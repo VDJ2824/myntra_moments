@@ -335,6 +335,22 @@ class InMemoryHomepageRepository:
         return await self.get_slide(slide["id"])
 
 
+class InMemoryMomentRepository:
+    def __init__(self, moments: list[dict] | None = None):
+        self.moments = [deepcopy(moment) for moment in (moments or [])]
+
+    async def latest_for_user(self, user_id: str):
+        user_moments = [
+            deepcopy(moment) for moment in self.moments if moment.get("userId") == user_id
+        ]
+        user_moments.sort(
+            key=lambda moment: moment.get("updatedAt") or moment.get("createdAt"),
+            reverse=True,
+        )
+        active = [moment for moment in user_moments if moment.get("status", "active") == "active"]
+        return deepcopy(active[0] if active else user_moments[0]) if user_moments else None
+
+
 class InMemoryReviewSummaryRepository:
     def __init__(self):
         self.cache = {}

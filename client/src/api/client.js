@@ -131,14 +131,31 @@ export const apiClient = {
       body: JSON.stringify(data)
     });
   },
-  deleteMoment(momentId) {
-    return request(`/moments/${momentId}`, {
-      method: 'DELETE'
+  updateMomentStatus(momentId, data) {
+    return request(`/moments/${momentId}/status`, {
+      method: 'PATCH',
+      body: JSON.stringify(data)
     });
   },
   recreateMoment(momentId) {
     return request(`/moments/${momentId}/recreate`, {
       method: 'POST'
+    });
+  },
+  remixMoment(momentId) {
+    return request(`/moments/${momentId}/remix`, {
+      method: 'POST'
+    });
+  },
+  getRemixAlternatives(momentId, productId, params) {
+    return request(
+      `/moments/${momentId}/items/${productId}/alternatives${toQueryString(params)}`
+    );
+  },
+  saveMomentRemix(momentId, data) {
+    return request(`/moments/${momentId}/remix/save`, {
+      method: 'POST',
+      body: JSON.stringify(data)
     });
   },
   getWishlist() {

@@ -28,9 +28,19 @@ const homepage = {
       title: 'Slide',
       subtitle: 'Subtitle',
       ctaHref: '/moments',
-      ctaLabel: 'View',
+      ctaLabel: 'Browse Moments',
       image: {
         url: 'https://example.com/slide.jpg'
+      }
+    },
+    {
+      id: 'slide-2',
+      title: 'Slide Two',
+      subtitle: 'Another subtitle',
+      ctaHref: '/moments',
+      ctaLabel: 'Browse Moments',
+      image: {
+        url: 'https://example.com/slide-2.jpg'
       }
     }
   ],
@@ -81,6 +91,48 @@ beforeEach(() => {
 });
 
 describe('DashboardPage', () => {
+  it('shows consistent homepage hero actions', async () => {
+    render(
+      <MemoryRouter>
+        <DashboardPage />
+      </MemoryRouter>
+    );
+
+    expect(await screen.findByRole('link', { name: /start a moment/i })).toHaveAttribute(
+      'href',
+      '/moments/builder'
+    );
+    expect(screen.getAllByRole('link', { name: /browse moments/i }).length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('does not render a duplicate start button when the secondary CTA is missing', async () => {
+    getHomepage.mockResolvedValue({
+      data: {
+        ...homepage,
+        carousel: [
+          {
+            ...homepage.carousel[0],
+            ctaHref: '',
+            ctaLabel: ''
+          }
+        ],
+        featuredSavedMoment: {
+          ...homepage.featuredSavedMoment
+        }
+      }
+    });
+
+    render(
+      <MemoryRouter>
+        <DashboardPage />
+      </MemoryRouter>
+    );
+
+    const startLinks = await screen.findAllByRole('link', { name: /start a moment/i });
+    expect(startLinks).toHaveLength(1);
+    expect(startLinks[0]).toHaveAttribute('href', '/moments/builder');
+  });
+
   it('uses the current profile gender cover in the homepage occasion section', async () => {
     render(
       <MemoryRouter>
@@ -88,7 +140,7 @@ describe('DashboardPage', () => {
       </MemoryRouter>
     );
 
-    const image = await screen.findByRole('img', { name: /vacation/i });
-    expect(image).toHaveAttribute('src', 'https://example.com/vacation-men-card.jpg');
+    const images = await screen.findAllByRole('img', { name: /vacation/i });
+    expect(images[0]).toHaveAttribute('src', 'https://example.com/vacation-men-card.jpg');
   });
 });

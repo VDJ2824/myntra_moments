@@ -80,6 +80,15 @@ ACCESSORY_CATEGORY_SLUGS = {
     "wedding-loafer",
 }
 
+NO_PREFERENCE_TOKENS = {
+    "",
+    "any",
+    "none",
+    "no preference",
+    "no-preference",
+    "not specified",
+}
+
 CANONICAL_OVERRIDES = {
     "casual outing": "casual",
     "date nights": "date-night",
@@ -330,10 +339,18 @@ def canonical_category(value: str | None) -> str:
 def canonical_accessory(value: str | None) -> str:
     slug = canonical_slug(value)
     return {
-        "mojari": "footwear",
-        "wedding-loafer": "footwear",
-        "groom-brooch": "jewellery",
-        "groom-necklace": "jewellery",
+        "formal-shoes": "footwear",
+        "formal-shoe": "footwear",
+        "formal-flats": "footwear",
+        "formal-flat": "footwear",
+        "block-heels": "footwear",
+        "block-heel": "footwear",
+        "casual-shoes": "footwear",
+        "casual-shoe": "footwear",
+        "sandals": "footwear",
+        "sandal": "footwear",
+        "sneakers": "footwear",
+        "sneaker": "footwear",
     }.get(slug, slug)
 
 

@@ -41,6 +41,7 @@ from tests.catalog_fakes import (
     InMemoryDeliveryRuleRepository,
     InMemoryHomepageRepository,
     InMemoryInventoryRepository,
+    InMemoryMomentRepository,
     InMemoryOccasionRepository,
     InMemoryProductRepository,
     InMemoryReviewRepository,
@@ -185,6 +186,7 @@ def catalog_services(seed_payloads):
     occasion_repo = InMemoryOccasionRepository(occasions)
     delivery_rule_repo = InMemoryDeliveryRuleRepository(delivery_rules)
     homepage_repo = InMemoryHomepageRepository(slides)
+    moment_repo = InMemoryMomentRepository()
     review_summary_repo = InMemoryReviewSummaryRepository()
 
     inventory_service = InventoryService(inventory_repo)
@@ -193,7 +195,12 @@ def catalog_services(seed_payloads):
     occasion_service = OccasionService(occasion_repo)
     delivery_rule_service = DeliveryRuleService(delivery_rule_repo)
     delivery_service = DeliveryService(delivery_rule_repo)
-    homepage_service = HomepageService(homepage_repo, occasion_service, product_service)
+    homepage_service = HomepageService(
+        homepage_repo,
+        occasion_service,
+        product_service,
+        moment_repo,
+    )
     image_service = FakeImageService()
     admin_service = AdminService(
         product_repo,
@@ -220,6 +227,7 @@ def catalog_services(seed_payloads):
         "delivery_rule_repo": delivery_rule_repo,
         "occasion_repo": occasion_repo,
         "homepage_repo": homepage_repo,
+        "moment_repo": moment_repo,
         "review_repo": review_repo,
         "review_summary_repo": review_summary_repo,
     }

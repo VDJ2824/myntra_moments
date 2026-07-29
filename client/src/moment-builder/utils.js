@@ -4,6 +4,7 @@ export const TODAY_ISO = new Intl.DateTimeFormat('en-CA', {
 }).format(new Date());
 export const MIN_BUDGET = 500;
 export const MAX_BUDGET = 250000;
+export const DEFAULT_REQUESTED_COUNT = 4;
 export const NO_PREFERENCE_COLOUR = 'No preference';
 export const NO_ACCESSORY_OPTION = 'None';
 
@@ -38,7 +39,11 @@ export const ACCESSORY_LABEL_BY_CANONICAL = {
   sunglasses: 'Sunglasses',
   scarf: 'Scarves',
   backpack: 'Backpacks',
-  'trolley-bag': 'Trolley Bags'
+  'trolley-bag': 'Trolley Bags',
+  mojari: 'Mojaris',
+  'wedding-loafer': 'Wedding Loafers',
+  'groom-brooch': 'Groom Brooches',
+  'groom-necklace': 'Groom Necklaces'
 };
 
 export const ACCESSORY_CANONICAL_BY_LABEL = {
@@ -72,7 +77,15 @@ export const ACCESSORY_CANONICAL_BY_LABEL = {
   Backpack: 'backpack',
   Backpacks: 'backpack',
   'Trolley Bag': 'trolley-bag',
-  'Trolley Bags': 'trolley-bag'
+  'Trolley Bags': 'trolley-bag',
+  Mojari: 'mojari',
+  Mojaris: 'mojari',
+  'Wedding Loafer': 'wedding-loafer',
+  'Wedding Loafers': 'wedding-loafer',
+  'Groom Brooch': 'groom-brooch',
+  'Groom Brooches': 'groom-brooch',
+  'Groom Necklace': 'groom-necklace',
+  'Groom Necklaces': 'groom-necklace'
 };
 
 export const SIZE_OPTIONS = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
@@ -131,7 +144,8 @@ export function getDefaultWizardState(user = null) {
     avoidedColours: [],
     accessories: [],
     size: user?.preferredSize ?? user?.preferredSizes?.[0] ?? '',
-    deliveryAddressId: user?.defaultAddressId ?? ''
+    deliveryAddressId: user?.defaultAddressId ?? '',
+    remix: null
   };
 }
 
@@ -150,6 +164,7 @@ export function isValidDraftShape(draft) {
     typeof draft.maximumBudget === 'string' &&
     typeof draft.size === 'string' &&
     typeof draft.deliveryAddressId === 'string' &&
+    (draft.remix === undefined || draft.remix === null || typeof draft.remix === 'object') &&
     validateArrayOfStrings(draft.styleKeywords) &&
     validateArrayOfStrings(draft.preferredColours) &&
     validateArrayOfStrings(draft.avoidedColours) &&
@@ -373,6 +388,23 @@ export function buildGeneratePayload(wizard, addresses = [], user = null) {
     size: wizard.size,
     styleKeywords: mergeUnique(wizard.styleKeywords),
     colourFamilies,
-    deliveryAddressId
+    deliveryAddressId,
+    requestedCount: DEFAULT_REQUESTED_COUNT,
+    remix: wizard.remix
+      ? {
+          sourceMomentId: wizard.remix.sourceMomentId,
+          sourceCombinationId: wizard.remix.sourceCombinationId,
+          preserveOriginal: true,
+          itemEdits: wizard.remix.itemEdits.map((item) => ({
+            sourceProductId: item.sourceProductId,
+            role: item.role,
+            action: item.action,
+            preferredColours:
+              item.preferredColour && item.preferredColour !== NO_PREFERENCE_COLOUR
+                ? [item.preferredColour]
+                : []
+          }))
+        }
+      : null
   };
 }

@@ -26,6 +26,10 @@ SUPPORTED_ACCESSORIES = [
     "Scarf",
     "Backpack",
     "Trolley Bag",
+    "Mojari",
+    "Wedding Loafer",
+    "Groom Brooch",
+    "Groom Necklace",
 ]
 SUPPORTED_COLOUR_FAMILIES = [
     "Neutrals",

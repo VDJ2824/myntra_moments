@@ -43,6 +43,7 @@ function Carousel({ slides }) {
   }, [isPaused, slides.length]);
 
   const activeSlide = slides[activeIndex];
+  const hasSecondaryAction = Boolean(activeSlide.ctaHref && activeSlide.ctaLabel);
 
   return (
     <section
@@ -60,9 +61,11 @@ function Carousel({ slides }) {
           <Link className="primary-button" to="/moments/builder">
             Start a Moment
           </Link>
-          <Link className="ghost-button" to={activeSlide.ctaHref}>
-            {activeSlide.ctaLabel}
-          </Link>
+          {hasSecondaryAction ? (
+            <Link className="ghost-button" to={activeSlide.ctaHref}>
+              {activeSlide.ctaLabel}
+            </Link>
+          ) : null}
         </div>
       </div>
       <div className="hero-media-wrap">
@@ -147,8 +150,8 @@ function FirstMomentHero() {
             <Link className="primary-button" to="/moments/builder">
               Start a Moment
             </Link>
-            <Link className="ghost-button" to="/products">
-              Browse products
+            <Link className="ghost-button" to="/moments">
+              Browse Moments
             </Link>
           </div>
         </div>

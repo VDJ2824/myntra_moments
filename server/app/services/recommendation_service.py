@@ -19,7 +19,10 @@ from app.ai.schemas import (
 from app.core.colour_harmony import colour_family, harmonises_with_preference, is_neutral_colour
 from app.core.dates import current_ist_date
 from app.schemas.catalogue_values import (
+    ACCESSORY_CATEGORY_SLUGS,
     CATEGORY_SLUGS,
+    DEFAULT_OUTFIT_TEMPLATES,
+    canonical_accessory,
     canonical_category,
     canonical_colour_family,
     canonical_occasion,
@@ -29,6 +32,7 @@ from app.schemas.catalogue_values import (
 from app.schemas.recommendation import (
     DeliveryStatus,
     RecommendationCombination,
+    RecommendationLimitedReason,
     RecommendationResult,
     RecommendationScoreBreakdown,
     RecommendationSelectedItem,
@@ -43,7 +47,12 @@ ROOT_DIR = Path(__file__).resolve().parents[3]
 SEED_DIR = ROOT_DIR / "seed"
 PAISE_MULTIPLIER = Decimal("100")
 ZERO_DECIMAL = Decimal("0")
-MAX_COMBINATIONS = 6
+MAX_COMBINATIONS = 4
+TARGET_COMBINATION_MULTIPLIER = 6
+MIN_CANDIDATE_POOL = 12
+MAX_CANDIDATE_POOL = 48
+METALLIC_COLOURS = {"gold", "silver", "pearl white"}
+BLACK_MONOCHROME_STYLES = {"black", "monochrome", "dark"}
 RANKING_WEIGHTS = RecommendationWeights(
     occasionMatch=25,
     colourMatch=20,
@@ -375,6 +384,10 @@ class RecommendationService:
             destinationCity=destination_address.get("city"),
         )
         style_brief = await self._create_style_brief(style_brief_payload)
+        outfit_templates = self._compile_outfit_templates(occasion)
+        supported_apparel_categories, supported_accessory_categories = (
+            self._compile_supported_moment_categories(occasion, outfit_templates)
+        )
 
         item_candidates = await self._build_item_candidates(
             matching_products,
@@ -384,9 +397,58 @@ class RecommendationService:
             occasion_name,
             style_brief,
         )
+        item_candidates = self._filter_candidates_for_moment(
+            item_candidates,
+            supported_apparel_categories,
+            supported_accessory_categories,
+        )
+        item_candidates, remix_errors = self._apply_remix_constraints(item_candidates, payload)
+        if remix_errors:
+            return self._no_result_response(
+                payload,
+                occasion,
+                occasion_name,
+                "REMIX_COLOUR_UNAVAILABLE",
+                stage_counts,
+                [
+                    RecommendationSuggestion(
+                        type="remix",
+                        action="CHANGE_MOMENT",
+                        label="Adjust remix choices",
+                        message=message,
+                    )
+                    for message in remix_errors
+                ],
+            )
 
         clothing_candidates = [item for item in item_candidates if not item.is_accessory]
         accessory_candidates = [item for item in item_candidates if item.is_accessory]
+        missing_required_accessories = self._missing_required_accessories(
+            accessory_candidates,
+            payload.accessoryCategories,
+        )
+        if missing_required_accessories:
+            missing_accessory_names = ", ".join(
+                display_category(item) for item in missing_required_accessories
+            )
+            return self._no_result_response(
+                payload,
+                occasion,
+                occasion_name,
+                "REQUIRED_ACCESSORY_UNAVAILABLE",
+                stage_counts,
+                [
+                    RecommendationSuggestion(
+                        type="accessory",
+                        action="CHANGE_MOMENT",
+                        label="Adjust accessories",
+                        message=(
+                            "Current stock, size, budget, or delivery rules could not satisfy "
+                            f"these selected accessories: {missing_accessory_names}."
+                        ),
+                    )
+                ],
+            )
         if not clothing_candidates:
             reason_code = self._reason_for_no_clothing(stage_counts)
             suggestions = self._no_result_suggestions(payload, item_candidates, matching_products)
@@ -399,13 +461,15 @@ class RecommendationService:
                 suggestions,
             )
 
-        combinations = self._build_combinations(
+        combinations, combination_metrics = self._build_combinations(
             clothing_candidates,
             accessory_candidates,
             payload,
             budget_limit,
             style_brief,
+            outfit_templates,
         )
+        stage_counts.update(combination_metrics["stageCounts"])
         stage_counts["budgetValidCombinations"] = len(combinations)
         self._log_diagnostics(
             payload,
@@ -479,6 +543,15 @@ class RecommendationService:
             rankingWeights=RANKING_WEIGHTS,
             noResultSuggestions=[],
             stageCounts=stage_counts,
+            requestedCount=payload.requestedCount,
+            candidateCount=combination_metrics["candidateCount"],
+            validCombinationCount=len(ranked),
+            returnedCount=min(len(ranked), payload.requestedCount),
+            limitedReason=self._limited_reason(
+                payload,
+                len(ranked),
+                combination_metrics["rejectionCounts"],
+            ),
             warnings=self._collect_global_warnings(ranked),
             generatedAt=datetime.now(UTC),
         )
@@ -546,7 +619,8 @@ class RecommendationService:
         payload,
         budget_limit: Decimal,
         style_brief: RecommendationStyleBrief,
-    ) -> list[dict]:
+        outfit_templates: list[dict],
+    ) -> tuple[list[dict], dict]:
         ranked_clothing = sorted(
             clothing_candidates,
             key=lambda item: (
@@ -559,11 +633,25 @@ class RecommendationService:
             ),
             reverse=True,
         )
-        apparel_groups = self._build_apparel_groups(ranked_clothing, payload, budget_limit)
+        minimum_required_accessory_total = self._minimum_required_accessory_total(
+            accessory_candidates,
+            payload.accessoryCategories,
+        )
+        if payload.accessoryCategories and minimum_required_accessory_total is None:
+            return [], self._combination_metrics()
+        apparel_budget_limit = budget_limit - (minimum_required_accessory_total or ZERO_DECIMAL)
+        if apparel_budget_limit <= ZERO_DECIMAL:
+            return [], self._combination_metrics()
+        apparel_groups = self._build_apparel_groups(
+            ranked_clothing,
+            payload,
+            apparel_budget_limit,
+            outfit_templates,
+        )
         if self._prefers_layered_outfit(payload):
             apparel_groups = sorted(
                 apparel_groups,
-                key=lambda group: self._has_layer_item(group),
+                key=lambda group: self._has_layer_item(group["items"]),
                 reverse=True,
             )
         accessory_by_category: dict[str, list[CandidateItem]] = {}
@@ -571,97 +659,197 @@ class RecommendationService:
             if item.accessory_category:
                 accessory_by_category.setdefault(item.accessory_category, []).append(item)
 
-        requested_categories = payload.accessoryCategories
+        required_categories = payload.accessoryCategories
+        optional_categories = self._optional_accessory_categories(
+            outfit_templates,
+            required_categories,
+        )
         combinations: list[dict] = []
+        rejection_counts = {
+            "duplicateProducts": 0,
+            "missingRequiredAccessories": 0,
+            "overBudget": 0,
+            "deliveryWindow": 0,
+            "exactDuplicates": 0,
+        }
         seen_signatures: set[tuple[str, ...]] = set()
+        target_pool = self._target_candidate_pool(payload)
         for pass_number in range(1, 6):
             clothing_for_pass = self._filter_items_for_pass(
                 apparel_groups,
                 payload,
                 pass_number,
             )
-            accessory_options = self._accessory_options_for_pass(
+            required_accessory_options = self._accessory_options_for_pass(
                 accessory_by_category,
-                requested_categories,
+                required_categories,
                 payload,
                 pass_number,
+                allow_missing=False,
+            )
+            optional_accessory_options = self._accessory_options_for_pass(
+                accessory_by_category,
+                optional_categories,
+                payload,
+                pass_number,
+                allow_missing=True,
             )
             accessory_groups = [()]
-            if accessory_options:
-                accessory_groups = cartesian_product(*accessory_options)
-
-            for apparel_items in clothing_for_pass:
-                for accessory_group in accessory_groups:
-                    selected_items = list(apparel_items)
-                    missing_categories: list[str] = []
-                    warnings: list[str] = []
-                    for category, accessory in zip(
-                        requested_categories,
-                        accessory_group,
-                        strict=False,
-                    ):
-                        if accessory is None:
-                            missing_categories.append(category)
-                            continue
-                        selected_skus = {entry.variant["sku"] for entry in selected_items}
-                        if accessory.variant["sku"] in selected_skus:
-                            continue
-                        selected_items.append(accessory)
-
-                    if pass_number <= 3 and missing_categories:
-                        continue
-
-                    final_total = sum((entry.price for entry in selected_items), start=ZERO_DECIMAL)
-                    if final_total > budget_limit:
-                        continue
-                    if pass_number <= 4 and any(
-                        entry.delivery.delivery_status == DeliveryStatus.CANNOT_ARRIVE_ON_TIME
-                        for entry in selected_items
-                    ):
-                        continue
-                    signature = tuple(sorted(entry.variant["sku"] for entry in selected_items))
-                    if signature in seen_signatures:
-                        continue
-                    seen_signatures.add(signature)
-                    if missing_categories:
-                        warnings.append(
-                            "Some requested accessory categories could not be fulfilled "
-                            "from current stock."
+            all_accessory_options = [*required_accessory_options, *optional_accessory_options]
+            if all_accessory_options:
+                accessory_groups = cartesian_product(*all_accessory_options)
+            accessory_groups = list(accessory_groups)
+            accessory_index_by_apparel = [0] * len(clothing_for_pass)
+            progress_made = True
+            while (
+                progress_made
+                and len(combinations) < target_pool
+                and clothing_for_pass
+            ):
+                progress_made = False
+                for apparel_index, apparel_group in enumerate(clothing_for_pass):
+                    while accessory_index_by_apparel[apparel_index] < len(accessory_groups):
+                        accessory_group = accessory_groups[
+                            accessory_index_by_apparel[apparel_index]
+                        ]
+                        accessory_index_by_apparel[apparel_index] += 1
+                        candidate = self._compose_combination_candidate(
+                            apparel_group,
+                            accessory_group,
+                            required_categories,
+                            optional_categories,
+                            budget_limit,
+                            pass_number,
                         )
-                    if any(
-                        entry.delivery.delivery_status == DeliveryStatus.CANNOT_ARRIVE_ON_TIME
-                        for entry in selected_items
-                    ):
-                        warnings.append("One or more pieces may arrive after your required date.")
-                    combinations.append(
-                        {
-                            "id": f"combo-{len(combinations) + 1}",
-                            "items": selected_items,
-                            "warnings": warnings,
-                            "missingAccessoryCategories": missing_categories,
-                            "briefAlignmentScore": round(
-                                sum(entry.brief_alignment_score for entry in selected_items)
-                                / len(selected_items)
-                            ),
-                            "relaxationPass": pass_number,
-                            "relaxationLabel": RELAXATION_LABELS[pass_number],
-                        }
-                    )
-                    if len(combinations) >= MAX_COMBINATIONS * 3:
+                        if candidate is None:
+                            rejection_counts["deliveryWindow"] += 0
+                            continue
+                        if candidate["rejection"] is not None:
+                            rejection_counts[candidate["rejection"]] += 1
+                            continue
+                        signature = candidate["signature"]
+                        if signature in seen_signatures:
+                            rejection_counts["exactDuplicates"] += 1
+                            continue
+                        seen_signatures.add(signature)
+                        candidate["combination"]["generationOrder"] = len(combinations)
+                        combinations.append(candidate["combination"])
+                        progress_made = True
                         break
-                if len(combinations) >= MAX_COMBINATIONS * 3:
-                    break
-            if len(combinations) >= MAX_COMBINATIONS:
+                    if len(combinations) >= target_pool:
+                        break
+            if len(combinations) >= target_pool:
                 break
 
-        return combinations
+        if payload.remix and any(item.action == "swap" for item in payload.remix.itemEdits):
+            original_signature = tuple(
+                sorted({item.sourceProductId for item in payload.remix.itemEdits})
+            )
+            combinations = [
+                combo
+                for combo in combinations
+                if self._signature_tuple(combo.get("fullSignature")) != original_signature
+            ]
+
+        return combinations, self._combination_metrics(
+            candidate_count=len(combinations),
+            rejection_counts=rejection_counts,
+            stage_counts={
+                "apparelGroupCount": len(apparel_groups),
+                "generatedCombinationCount": len(combinations),
+            },
+        )
+
+    def _compose_combination_candidate(
+        self,
+        apparel_group: dict,
+        accessory_group: tuple[CandidateItem | None, ...],
+        required_categories: list[str],
+        optional_categories: list[str],
+        budget_limit: Decimal,
+        pass_number: int,
+    ) -> dict:
+        selected_items = list(apparel_group["items"])
+        missing_categories: list[str] = []
+        warnings: list[str] = []
+        all_categories = [*required_categories, *optional_categories]
+        for category, accessory in zip(all_categories, accessory_group, strict=False):
+            if accessory is None:
+                if category in required_categories:
+                    missing_categories.append(category)
+                continue
+            selected_skus = {entry.variant["sku"] for entry in selected_items}
+            if accessory.variant["sku"] in selected_skus:
+                continue
+            selected_items.append(accessory)
+
+        if self._contains_duplicate_products(selected_items):
+            return {"rejection": "duplicateProducts"}
+        if missing_categories:
+            return {"rejection": "missingRequiredAccessories"}
+
+        final_total = sum((entry.price for entry in selected_items), start=ZERO_DECIMAL)
+        if final_total > budget_limit:
+            return {"rejection": "overBudget"}
+        if pass_number <= 4 and any(
+            entry.delivery.delivery_status == DeliveryStatus.CANNOT_ARRIVE_ON_TIME
+            for entry in selected_items
+        ):
+            return {"rejection": "deliveryWindow"}
+
+        signature = self._product_signature(selected_items)
+        if any(
+            entry.delivery.delivery_status == DeliveryStatus.CANNOT_ARRIVE_ON_TIME
+            for entry in selected_items
+        ):
+            warnings.append("One or more pieces may arrive after your required date.")
+        return {
+            "rejection": None,
+            "signature": signature,
+            "combination": {
+                "id": f"outfit-{'-'.join(signature)}",
+                "items": selected_items,
+                "warnings": warnings,
+                "missingAccessoryCategories": missing_categories,
+                "briefAlignmentScore": round(
+                    sum(entry.brief_alignment_score for entry in selected_items)
+                    / len(selected_items)
+                ),
+                "fullSignature": "|".join(signature),
+                "coreSignature": "|".join(self._core_product_signature(selected_items)),
+                "templateName": apparel_group["templateName"],
+                "relaxationPass": pass_number,
+                "relaxationLabel": RELAXATION_LABELS[pass_number],
+                "generationOrder": 0,
+            },
+        }
+
+    @staticmethod
+    def _combination_metrics(
+        *,
+        candidate_count: int = 0,
+        rejection_counts: dict[str, int] | None = None,
+        stage_counts: dict[str, int] | None = None,
+    ) -> dict:
+        return {
+            "candidateCount": candidate_count,
+            "rejectionCounts": rejection_counts or {},
+            "stageCounts": stage_counts or {},
+        }
+
+    @staticmethod
+    def _target_candidate_pool(payload) -> int:
+        return max(
+            MIN_CANDIDATE_POOL,
+            min(MAX_CANDIDATE_POOL, payload.requestedCount * TARGET_COMBINATION_MULTIPLIER),
+        )
 
     def _filter_items_for_pass(
         self,
-        apparel_groups: list[list[CandidateItem]],
+        apparel_groups: list[dict],
         payload,
         pass_number: int,
-    ) -> list[list[CandidateItem]]:
+    ) -> list[dict]:
         if pass_number >= 4:
             return apparel_groups
 
@@ -673,7 +861,8 @@ class RecommendationService:
             group
             for group in apparel_groups
             if any(
-                self._matches_preferred_colour(entry.variant, preferred_colours) for entry in group
+                self._matches_preferred_colour(entry.variant, preferred_colours)
+                for entry in group["items"]
             )
         ]
         return filtered or apparel_groups
@@ -684,12 +873,14 @@ class RecommendationService:
         requested_categories: list[str],
         payload,
         pass_number: int,
+        *,
+        allow_missing: bool,
     ) -> list[list[CandidateItem | None]]:
         options: list[list[CandidateItem | None]] = []
         preferred_colours = set(payload.preferredColours)
         for category in requested_categories:
             ranked_options = sorted(
-                accessory_by_category.get(category, []),
+                self._accessory_candidates_for_request(accessory_by_category, category),
                 key=lambda item: (
                     self._colour_preference_rank(item, payload),
                     item.deterministic_colour_score,
@@ -715,11 +906,13 @@ class RecommendationService:
                     ),
                     reverse=True,
                 )
-            ranked_options = ranked_options[:2]
-            if pass_number <= 3:
+            ranked_options = ranked_options[:3]
+            if allow_missing:
+                options.append(ranked_options[:2] + [None])
+            elif pass_number <= 3:
                 options.append(ranked_options or [None])
             else:
-                options.append(ranked_options[:2] + [None])
+                options.append(ranked_options or [None])
         return options
 
     def _build_apparel_groups(
@@ -727,83 +920,483 @@ class RecommendationService:
         clothing_candidates: list[CandidateItem],
         payload,
         budget_limit: Decimal,
-    ) -> list[list[CandidateItem]]:
-        single_piece_candidates = [
-            item
-            for item in clothing_candidates
-            if canonical_category(item.product.get("category")) in SINGLE_PIECE_CATEGORIES
-        ][:6]
-        top_candidates = [
-            item
-            for item in clothing_candidates
-            if canonical_category(item.product.get("category")) in TOP_CATEGORIES
-        ][:6]
-        bottom_candidates = [
-            item
-            for item in clothing_candidates
-            if canonical_category(item.product.get("category")) in BOTTOM_CATEGORIES
-        ][:6]
-        layer_candidates = [
-            item
-            for item in clothing_candidates
-            if canonical_category(item.product.get("category")) in LAYER_CATEGORIES
-        ][:4]
+        outfit_templates: list[dict],
+    ) -> list[dict]:
+        candidates_by_category: dict[str, list[CandidateItem]] = {}
+        for item in clothing_candidates:
+            candidates_by_category.setdefault(
+                canonical_category(item.product.get("category")),
+                [],
+            ).append(item)
 
-        outfits: list[list[CandidateItem]] = []
+        layer_candidates = self._select_diverse_candidates(
+            [
+                item
+                for item in clothing_candidates
+                if canonical_category(item.product.get("category")) in LAYER_CATEGORIES
+            ],
+            limit=6,
+            payload=payload,
+        )
+
+        outfits: list[dict] = []
         seen_signatures: set[tuple[str, ...]] = set()
 
-        def add_outfit(items: list[CandidateItem]) -> None:
+        def add_outfit(items: list[CandidateItem], template_name: str) -> None:
             total = sum((entry.price for entry in items), start=ZERO_DECIMAL)
             if total > budget_limit:
                 return
-            signature = tuple(sorted(entry.variant["sku"] for entry in items))
+            if self._contains_duplicate_products(items):
+                return
+            signature = self._product_signature(items)
             if signature in seen_signatures:
                 return
             seen_signatures.add(signature)
-            outfits.append(items)
+            outfits.append({"items": items, "templateName": template_name})
 
-        for piece in single_piece_candidates:
-            add_outfit([piece])
-            for layer in layer_candidates:
-                if layer.product["id"] == piece.product["id"]:
-                    continue
-                if layer.price + piece.price > budget_limit:
-                    continue
-                add_outfit([piece, layer])
+        for template in outfit_templates:
+            required_groups = template.get("requiredGroups", [])
+            optional_groups = template.get("optionalGroups", [])
+            template_name = template.get("name", "Shared Edit")
+            one_piece_categories = {
+                category
+                for group in required_groups
+                for category in group
+                if category in SINGLE_PIECE_CATEGORIES
+            }
+            allows_outerwear = any("jacket" in group for group in optional_groups)
 
-        for top in top_candidates:
-            compatible_bottoms = sorted(
-                [
-                    bottom
-                    for bottom in bottom_candidates
-                    if bottom.product["id"] != top.product["id"]
-                ],
-                key=lambda item: (
-                    self._pairing_score(top, item, payload),
-                    item.product.get("averageRating", 0),
-                    -float(item.price),
-                ),
-                reverse=True,
-            )[:4]
-            for bottom in compatible_bottoms:
-                base_items = [top, bottom]
-                add_outfit(base_items)
-                for layer in layer_candidates:
-                    layer_signature_ids = {entry.product["id"] for entry in base_items}
-                    if layer.product["id"] in layer_signature_ids:
+            for category in one_piece_categories:
+                for piece in self._select_diverse_candidates(
+                    candidates_by_category.get(category, []),
+                    limit=8,
+                    payload=payload,
+                ):
+                    add_outfit([piece], template_name)
+                    if allows_outerwear:
+                        for layer in layer_candidates:
+                            if layer.product["id"] == piece.product["id"]:
+                                continue
+                            add_outfit([piece, layer], template_name)
+
+            apparel_groups: list[list[CandidateItem]] = []
+            for group in required_groups:
+                group_categories = [
+                    category for category in group if category not in SINGLE_PIECE_CATEGORIES
+                ]
+                if not group_categories:
+                    continue
+                group_candidates: list[CandidateItem] = []
+                for category in group_categories:
+                    group_candidates.extend(candidates_by_category.get(category, [])[:6])
+                diversified_group = self._select_diverse_candidates(
+                    group_candidates,
+                    limit=8,
+                    payload=payload,
+                )
+                if diversified_group:
+                    apparel_groups.append(diversified_group)
+
+            if apparel_groups:
+                for selected_group in cartesian_product(*apparel_groups):
+                    product_ids = {item.product["id"] for item in selected_group}
+                    if len(product_ids) != len(selected_group):
                         continue
-                    if (
-                        sum((entry.price for entry in [*base_items, layer]), start=ZERO_DECIMAL)
-                        > budget_limit
-                    ):
-                        continue
-                    add_outfit([*base_items, layer])
+                    base_items = list(selected_group)
+                    add_outfit(base_items, template_name)
+                    if allows_outerwear:
+                        for layer in layer_candidates:
+                            if layer.product["id"] in product_ids:
+                                continue
+                            add_outfit([*base_items, layer], template_name)
 
         if not outfits:
-            fallback_items = [[item] for item in clothing_candidates[:6]]
+            fallback_items = [
+                {"items": [item], "templateName": "Fallback Edit"}
+                for item in self._select_diverse_candidates(
+                    clothing_candidates,
+                    limit=6,
+                    payload=payload,
+                )
+            ]
             return fallback_items
 
-        return outfits[:10]
+        ranked_outfits = sorted(
+            outfits,
+            key=lambda outfit: (
+                max(
+                    (
+                        self._colour_preference_rank(item, payload)
+                        for item in outfit["items"]
+                        if not item.is_accessory
+                    ),
+                    default=0,
+                ),
+                self._apparel_colour_coordination_score(outfit["items"], payload),
+                round(
+                    sum(item.brief_alignment_score for item in outfit["items"])
+                    / len(outfit["items"])
+                ),
+                round(
+                    sum(item.deterministic_occasion_score for item in outfit["items"])
+                    / len(outfit["items"])
+                ),
+                round(
+                    sum(item.product.get("averageRating", 0) for item in outfit["items"])
+                    / len(outfit["items"])
+                ),
+            ),
+            reverse=True,
+        )
+        return ranked_outfits[:12]
+
+    def _compile_outfit_templates(self, occasion: dict) -> list[dict]:
+        occasion_slug = canonical_occasion(occasion.get("slug") or occasion.get("name"))
+        raw_templates = occasion.get("outfitTemplates") or DEFAULT_OUTFIT_TEMPLATES.get(
+            occasion_slug,
+            [],
+        )
+        compiled: list[dict] = []
+        for template in raw_templates:
+            required_groups = [
+                [canonical_category(value) for value in group if canonical_category(value)]
+                for group in template.get("requiredGroups", [])
+            ]
+            optional_groups = [
+                [
+                    canonical_accessory(value)
+                    if canonical_accessory(value) in ACCESSORY_CATEGORY_SLUGS
+                    else canonical_category(value)
+                    for value in group
+                    if canonical_category(value) or canonical_accessory(value)
+                ]
+                for group in template.get("optionalGroups", [])
+            ]
+            compiled.append(
+                {
+                    "name": template.get("name", "Shared Edit"),
+                    "requiredGroups": [group for group in required_groups if group],
+                    "optionalGroups": [group for group in optional_groups if group],
+                    "defaultAccessorySuggestions": self._unique_values(
+                        canonical_accessory(value)
+                        for value in template.get("defaultAccessorySuggestions", [])
+                        if canonical_accessory(value)
+                    ),
+                }
+            )
+        return compiled
+
+    def _compile_supported_moment_categories(
+        self,
+        occasion: dict,
+        outfit_templates: list[dict],
+    ) -> tuple[set[str], set[str]]:
+        apparel_categories: set[str] = set()
+        accessory_categories: set[str] = set()
+        for value in occasion.get("supportedCategories", []):
+            category = canonical_category(value)
+            accessory = canonical_accessory(value)
+            if accessory in ACCESSORY_CATEGORY_SLUGS:
+                accessory_categories.add(accessory)
+            elif category in CATEGORY_SLUGS:
+                apparel_categories.add(category)
+        for template in outfit_templates:
+            for group in template.get("requiredGroups", []):
+                apparel_categories.update(group)
+            for group in template.get("optionalGroups", []):
+                for category in group:
+                    if category in ACCESSORY_CATEGORY_SLUGS:
+                        accessory_categories.add(category)
+                    elif category in CATEGORY_SLUGS:
+                        apparel_categories.add(category)
+            accessory_categories.update(template.get("defaultAccessorySuggestions", []))
+        return apparel_categories, accessory_categories
+
+    def _filter_candidates_for_moment(
+        self,
+        item_candidates: list[CandidateItem],
+        supported_apparel_categories: set[str],
+        supported_accessory_categories: set[str],
+    ) -> list[CandidateItem]:
+        filtered: list[CandidateItem] = []
+        for item in item_candidates:
+            category = canonical_category(item.product.get("category"))
+            if item.is_accessory:
+                if not supported_accessory_categories or (
+                    item.accessory_category in supported_accessory_categories
+                    or self._category_role(item.accessory_category)
+                    in supported_accessory_categories
+                ):
+                    filtered.append(item)
+            elif not supported_apparel_categories or category in supported_apparel_categories:
+                filtered.append(item)
+        return filtered or item_candidates
+
+    def _optional_accessory_categories(
+        self,
+        outfit_templates: list[dict],
+        required_categories: list[str],
+    ) -> list[str]:
+        required_set = set(required_categories)
+        categories: list[str] = []
+        for template in outfit_templates:
+            for category in template.get("defaultAccessorySuggestions", []):
+                if category not in required_set:
+                    categories.append(category)
+        return self._unique_values(categories)
+
+    def _missing_required_accessories(
+        self,
+        accessory_candidates: list[CandidateItem],
+        requested_categories: list[str],
+    ) -> list[str]:
+        accessory_by_category: dict[str, list[CandidateItem]] = {}
+        for item in accessory_candidates:
+            if item.accessory_category:
+                accessory_by_category.setdefault(item.accessory_category, []).append(item)
+        return [
+            category
+            for category in requested_categories
+            if not self._accessory_candidates_for_request(accessory_by_category, category)
+        ]
+
+    def _minimum_required_accessory_total(
+        self,
+        accessory_candidates: list[CandidateItem],
+        requested_categories: list[str],
+    ) -> Decimal | None:
+        if not requested_categories:
+            return ZERO_DECIMAL
+        accessory_by_category: dict[str, list[CandidateItem]] = {}
+        for item in accessory_candidates:
+            if item.accessory_category:
+                accessory_by_category.setdefault(item.accessory_category, []).append(item)
+        total = ZERO_DECIMAL
+        for category in requested_categories:
+            matching = self._accessory_candidates_for_request(accessory_by_category, category)
+            if not matching:
+                return None
+            total += min((item.price for item in matching), default=ZERO_DECIMAL)
+        return total
+
+    def _accessory_candidates_for_request(
+        self,
+        accessory_by_category: dict[str, list[CandidateItem]],
+        requested_category: str,
+    ) -> list[CandidateItem]:
+        if requested_category in accessory_by_category:
+            return accessory_by_category[requested_category]
+        requested_role = self._category_role(requested_category)
+        if requested_role == requested_category:
+            return [
+                item
+                for category, entries in accessory_by_category.items()
+                if self._category_role(category) == requested_role
+                for item in entries
+            ]
+        return []
+
+    def _select_diverse_candidates(
+        self,
+        candidates: list[CandidateItem],
+        *,
+        limit: int,
+        payload=None,
+    ) -> list[CandidateItem]:
+        grouped: dict[tuple[str, str], list[CandidateItem]] = {}
+        for item in candidates:
+            category = canonical_category(item.product.get("category"))
+            colour = self._normalized_colour_name(item.variant.get("colour"))
+            grouped.setdefault((category, colour), []).append(item)
+
+        buckets = sorted(
+            grouped.values(),
+            key=lambda bucket: self._candidate_bucket_sort_key(bucket, payload),
+            reverse=True,
+        )
+        selected: list[CandidateItem] = []
+        while buckets and len(selected) < limit:
+            next_buckets: list[list[CandidateItem]] = []
+            for bucket in buckets:
+                if bucket and len(selected) < limit:
+                    selected.append(bucket.pop(0))
+                if bucket:
+                    next_buckets.append(bucket)
+            buckets = next_buckets
+
+        ranked = selected if selected else list(candidates)
+        return sorted(
+            ranked,
+            key=lambda item: (
+                self._candidate_colour_priority(item, payload),
+                item.brief_alignment_score,
+                item.deterministic_occasion_score,
+                item.product.get("averageRating", 0),
+                -float(item.price),
+            ),
+            reverse=True,
+        )
+
+    def _candidate_bucket_sort_key(
+        self,
+        bucket: list[CandidateItem],
+        payload,
+    ) -> tuple:
+        representative = bucket[0]
+        return (
+            self._candidate_colour_priority(representative, payload),
+            max(item.brief_alignment_score for item in bucket),
+            max(item.deterministic_occasion_score for item in bucket),
+            max(item.product.get("averageRating", 0) for item in bucket),
+            -min(float(item.price) for item in bucket),
+        )
+
+    def _candidate_colour_priority(self, item: CandidateItem, payload) -> int:
+        colour_rank = self._colour_preference_rank(item, payload)
+        if payload and payload.preferredColours:
+            return colour_rank * 100
+        colour = self._normalized_colour_name(item.variant.get("colour"))
+        family = colour_family(colour, canonical_colour_family(item.variant.get("colourFamily")))
+        if colour == "black":
+            return -30
+        if colour in {"white", "ivory", "cream"}:
+            return 35
+        if colour in {"blue", "red", "green", "coral", "pink"}:
+            return 30
+        if family in {"blue", "red", "green", "pink", "warm", "purple"}:
+            return 24
+        if colour in {"grey", "beige", "brown", "tan", "navy"} or family in {"neutrals", "earthy"}:
+            return 16
+        if colour in METALLIC_COLOURS or family == "metallic":
+            return 12
+        return 8
+
+    def _apparel_colour_coordination_score(
+        self,
+        items: list[CandidateItem],
+        payload,
+    ) -> int:
+        core_colours = self._core_colour_signature(items)
+        if not core_colours:
+            return 0
+        unique_colours = list(dict.fromkeys(core_colours))
+        accent_colours = [
+            colour for colour in unique_colours if not self._is_neutral_core_colour(colour)
+        ]
+        neutral_colours = [
+            colour for colour in unique_colours if self._is_neutral_core_colour(colour)
+        ]
+        monochrome_requested = any(
+            keyword in " ".join(payload.styleKeywords).lower()
+            for keyword in BLACK_MONOCHROME_STYLES
+        ) or "Black" in payload.preferredColours
+
+        score = 0
+        if payload.preferredColours:
+            preferred_colours = set(payload.preferredColours)
+            preferred_core_matches = sum(
+                1
+                for item in items
+                if self._is_core_product(item.product)
+                and self._matches_preferred_colour(item.variant, preferred_colours)
+            )
+            score += preferred_core_matches * 18
+        if len(unique_colours) == 1:
+            only_colour = unique_colours[0]
+            if only_colour == "black" and not monochrome_requested:
+                score -= 40
+            elif self._is_neutral_core_colour(only_colour):
+                score -= 8
+            else:
+                score += 4
+        elif len(unique_colours) == 2:
+            score += 18
+            if len(accent_colours) == 1 and len(neutral_colours) >= 1:
+                score += 10
+            if "black" in unique_colours and not monochrome_requested:
+                score -= 6
+        elif len(unique_colours) == 3:
+            score += 12
+            if len(accent_colours) > 2:
+                score -= 8
+        else:
+            score -= 10
+
+        if all(colour == "black" for colour in core_colours) and not monochrome_requested:
+            score -= 20
+        return score
+
+    def _core_colour_signature(self, items: list[CandidateItem]) -> tuple[str, ...]:
+        return tuple(
+            self._normalized_colour_name(item.variant.get("colour"))
+            for item in items
+            if self._is_core_product(item.product)
+            and self._normalized_colour_name(item.variant.get("colour"))
+        )
+
+    def _core_colours_from_products(
+        self,
+        products: list[RecommendationSelectedItem],
+    ) -> tuple[str, ...]:
+        return tuple(
+            self._normalized_colour_name(product.colour)
+            for product in products
+            if self._is_core_product({"category": product.category})
+            and self._normalized_colour_name(product.colour)
+        )
+
+    def _dominant_core_colour_from_products(
+        self,
+        products: list[RecommendationSelectedItem],
+    ) -> str:
+        core_colours = self._core_colours_from_products(products)
+        if not core_colours:
+            return ""
+        counts: dict[str, int] = {}
+        for colour in core_colours:
+            counts[colour] = counts.get(colour, 0) + 1
+        return max(counts.items(), key=lambda item: (item[1], item[0]))[0]
+
+    def _accidental_monochrome_penalty(
+        self,
+        products: list[RecommendationSelectedItem],
+    ) -> int:
+        core_colours = self._core_colours_from_products(products)
+        if not core_colours:
+            return 0
+        unique_colours = set(core_colours)
+        if len(unique_colours) == 1 and "black" in unique_colours:
+            return 20
+        if len(unique_colours) == 1:
+            return 6
+        return 0
+
+    @staticmethod
+    def _normalized_colour_name(colour: str | None) -> str:
+        return (colour or "").strip().lower()
+
+    @staticmethod
+    def _is_neutral_core_colour(colour: str) -> bool:
+        return colour in {
+            "black",
+            "white",
+            "grey",
+            "cream",
+            "ivory",
+            "beige",
+            "brown",
+            "tan",
+            "navy",
+        }
+
+    @staticmethod
+    def _category_role(category: str | None) -> str:
+        normalized = canonical_accessory(category) if category else ""
+        if normalized in {"mojari", "wedding-loafer", "footwear"}:
+            return "footwear"
+        if normalized in {"groom-brooch", "groom-necklace", "jewellery"}:
+            return "jewellery"
+        return normalized
 
     def _pairing_score(
         self,
@@ -841,7 +1434,16 @@ class RecommendationService:
         style_brief: RecommendationStyleBrief,
     ) -> tuple[bool, dict[str, dict]]:
         ai_candidates: list[AICandidateInput] = []
-        for combo in combinations[:8]:
+        shortlisted_combinations = sorted(
+            combinations,
+            key=lambda combo: (
+                self._base_deterministic_score(combo, payload),
+                combo.get("briefAlignmentScore", 0),
+                -combo.get("generationOrder", 0),
+            ),
+            reverse=True,
+        )[:12]
+        for combo in shortlisted_combinations:
             total = sum((entry.price for entry in combo["items"]), start=ZERO_DECIMAL)
             ai_candidates.append(
                 AICandidateInput(
@@ -991,6 +1593,14 @@ class RecommendationService:
         return {
             "id": combo["id"],
             "response": response,
+            "full_signature": combo.get("fullSignature")
+            or "|".join(self._product_signature(items)),
+            "core_signature": combo.get("coreSignature") or "|".join(
+                self._core_product_signature(items)
+            ),
+            "template_name": combo.get("templateName", "Shared Edit"),
+            "product_ids": self._product_signature(items),
+            "generation_order": combo.get("generationOrder", 0),
             "delivery_status_rank": self._status_rank(delivery_status),
             "delivery_date": delivery_date or date.max,
             "rating": breakdown.ratings,
@@ -1001,8 +1611,9 @@ class RecommendationService:
         }
 
     def _rank_combinations(self, scored: list[dict], payload) -> list[dict]:
+        deduped = self._dedupe_scored_combinations(scored)
         ranked = sorted(
-            scored,
+            deduped,
             key=lambda combo: (
                 combo["preference_rank"],
                 self._layer_preference_rank(combo, payload),
@@ -1015,9 +1626,201 @@ class RecommendationService:
             ),
             reverse=True,
         )
+        ranked = self._select_diverse_combinations(ranked)
         for entry, label in self._label_assignments(ranked):
             entry["response"].resultLabel = label
         return ranked[:MAX_COMBINATIONS]
+
+    def _dedupe_scored_combinations(self, scored: list[dict]) -> list[dict]:
+        best_by_signature: dict[str, dict] = {}
+        for combo in scored:
+            signature = combo["full_signature"]
+            current = best_by_signature.get(signature)
+            if current is None or self._scored_combo_sort_key(combo) > self._scored_combo_sort_key(
+                current
+            ):
+                best_by_signature[signature] = combo
+        return list(best_by_signature.values())
+
+    def _select_diverse_combinations(self, ranked: list[dict]) -> list[dict]:
+        if not ranked:
+            return []
+
+        selected: list[dict] = [ranked[0]]
+        used_full_signatures: set[str] = set()
+        used_core_signatures: set[str] = set()
+        repeated_product_counts: dict[str, int] = {}
+        repeated_dominant_colours: dict[str, int] = {}
+        for product_id in ranked[0]["product_ids"]:
+            repeated_product_counts[product_id] = repeated_product_counts.get(product_id, 0) + 1
+        dominant_colour = self._dominant_core_colour_from_products(
+            ranked[0]["response"].selectedProducts
+        )
+        if dominant_colour:
+            repeated_dominant_colours[dominant_colour] = (
+                repeated_dominant_colours.get(dominant_colour, 0) + 1
+            )
+        used_full_signatures.add(ranked[0]["full_signature"])
+        used_core_signatures.add(ranked[0]["core_signature"])
+        remaining = list(ranked[1:])
+
+        while remaining and len(selected) < MAX_COMBINATIONS:
+            available = [
+                combo
+                for combo in remaining
+                if combo["full_signature"] not in used_full_signatures
+            ]
+            if not available:
+                break
+            preferred = [
+                combo
+                for combo in available
+                if combo["core_signature"] not in used_core_signatures
+            ]
+            selection_pool = preferred or available
+            next_choice = max(
+                selection_pool,
+                key=lambda combo: (
+                    self._diversity_selection_score(
+                        combo,
+                        repeated_product_counts,
+                        repeated_dominant_colours,
+                    ),
+                    *self._scored_combo_sort_key(combo),
+                ),
+            )
+            selected.append(next_choice)
+            used_full_signatures.add(next_choice["full_signature"])
+            used_core_signatures.add(next_choice["core_signature"])
+            for product_id in next_choice["product_ids"]:
+                repeated_product_counts[product_id] = repeated_product_counts.get(product_id, 0) + 1
+            dominant_colour = self._dominant_core_colour_from_products(
+                next_choice["response"].selectedProducts
+            )
+            if dominant_colour:
+                repeated_dominant_colours[dominant_colour] = (
+                    repeated_dominant_colours.get(dominant_colour, 0) + 1
+                )
+            remaining = [
+                combo
+                for combo in remaining
+                if combo["id"] != next_choice["id"]
+            ]
+
+        return selected
+
+    def _diversity_selection_score(
+        self,
+        combo: dict,
+        repeated_product_counts: dict[str, int],
+        repeated_dominant_colours: dict[str, int],
+    ) -> Decimal:
+        score = Decimal(str(combo["response"].finalScore))
+        colours = {
+            product.colour
+            for product in combo["response"].selectedProducts
+            if product.colour
+        }
+        categories = {
+            canonical_category(product.category)
+            for product in combo["response"].selectedProducts
+            if product.category
+        }
+        colour_bonus = Decimal("1.5") * Decimal(str(len(colours)))
+        category_bonus = Decimal("1.5") * Decimal(str(len(categories)))
+        template_bonus = Decimal("2") if combo.get("template_name") else ZERO_DECIMAL
+        preference_bonus = Decimal("0.75") * Decimal(str(combo["preference_rank"]))
+        core_colour_bonus = Decimal("2") * Decimal(
+            str(len(set(self._core_colours_from_products(combo["response"].selectedProducts))))
+        )
+        repeated_product_penalty = Decimal("8") * Decimal(
+            str(
+                sum(
+                    repeated_product_counts.get(product_id, 0)
+                    for product_id in combo["product_ids"]
+                )
+            )
+        )
+        dominant_colour = self._dominant_core_colour_from_products(
+            combo["response"].selectedProducts
+        )
+        repeated_dominant_colour_penalty = Decimal("10") * Decimal(
+            str(repeated_dominant_colours.get(dominant_colour, 0))
+        )
+        accidental_monochrome_penalty = Decimal(
+            str(max(0, -self._accidental_monochrome_penalty(combo["response"].selectedProducts)))
+        )
+        return (
+            score
+            + colour_bonus
+            + category_bonus
+            + template_bonus
+            + preference_bonus
+            + core_colour_bonus
+            - repeated_product_penalty
+            - repeated_dominant_colour_penalty
+            - accidental_monochrome_penalty
+        )
+
+    def _scored_combo_sort_key(self, combo: dict) -> tuple:
+        return (
+            combo["response"].finalScore,
+            combo["preference_rank"],
+            combo["delivery_status_rank"],
+            combo["rating"],
+            combo["colour"],
+            -int(self._to_paise(combo["remaining"])),
+            -combo["generation_order"],
+        )
+
+    def _product_signature(self, items: list[CandidateItem]) -> tuple[str, ...]:
+        return tuple(
+            sorted(
+                {
+                    str(item.product.get("id"))
+                    for item in items
+                    if item.product.get("id")
+                }
+            )
+        )
+
+    def _core_product_signature(self, items: list[CandidateItem]) -> tuple[str, ...]:
+        return tuple(
+            sorted(
+                {
+                    str(item.product.get("id"))
+                    for item in items
+                    if item.product.get("id") and self._is_core_product(item.product)
+                }
+            )
+        )
+
+    def _contains_duplicate_products(self, items: list[CandidateItem]) -> bool:
+        product_ids = [
+            str(item.product.get("id"))
+            for item in items
+            if item.product.get("id")
+        ]
+        return len(product_ids) != len(set(product_ids))
+
+    def _candidate_role(self, item: CandidateItem) -> str:
+        if item.accessory_category:
+            return self._normalized_remix_role(item.accessory_category)
+        return self._normalized_remix_role(item.product.get("category"))
+
+    @staticmethod
+    def _normalized_remix_role(value: str | None) -> str:
+        return canonical_accessory(value) or canonical_category(value)
+
+    @staticmethod
+    def _is_core_product(product: dict) -> bool:
+        return canonical_category(product.get("category")) in (
+            TOP_CATEGORIES
+            | BOTTOM_CATEGORIES
+            | SINGLE_PIECE_CATEGORIES
+            | LAYER_CATEGORIES
+            | {"footwear"}
+        )
 
     def _layer_preference_rank(self, combo: dict, payload) -> int:
         if not self._prefers_layered_outfit(payload):
@@ -1178,10 +1981,79 @@ class RecommendationService:
             rankingWeights=RANKING_WEIGHTS,
             noResultSuggestions=suggestions,
             stageCounts=stage_counts,
+            requestedCount=payload.requestedCount,
+            candidateCount=0,
+            validCombinationCount=0,
+            returnedCount=0,
+            limitedReason=RecommendationLimitedReason(
+                code=reason_code,
+                message=self._no_result_message(reason_code, occasion_name),
+                rejectionCounts={},
+            ),
             warnings=["Try adjusting one preference to unlock more valid combinations."],
             generatedAt=datetime.now(UTC),
         )
         return {"recommendation": result.model_dump(mode="json")}
+
+    def _limited_reason(
+        self,
+        payload,
+        returned_count: int,
+        rejection_counts: dict[str, int],
+    ) -> RecommendationLimitedReason | None:
+        if returned_count >= payload.requestedCount:
+            return None
+        return RecommendationLimitedReason(
+            code="LIMITED_VALID_COMBINATIONS",
+            message=(
+                f"Only {returned_count} unique valid outfit"
+                f"{'' if returned_count == 1 else 's'} satisfied the current filters."
+            ),
+            rejectionCounts=rejection_counts,
+        )
+
+    def _apply_remix_constraints(
+        self,
+        candidates: list[CandidateItem],
+        payload,
+    ) -> tuple[list[CandidateItem], list[str]]:
+        if not payload.remix or not payload.remix.itemEdits:
+            return candidates, []
+
+        edits_by_role = {
+            self._normalized_remix_role(item.role): item for item in payload.remix.itemEdits
+        }
+        filtered: list[CandidateItem] = []
+        for item in candidates:
+            role = self._candidate_role(item)
+            edit = edits_by_role.get(role)
+            if edit is None:
+                filtered.append(item)
+                continue
+            if edit.action == "keep" and str(item.product.get("id")) != edit.sourceProductId:
+                continue
+            if edit.action == "swap" and str(item.product.get("id")) == edit.sourceProductId:
+                continue
+            if edit.preferredColours and (
+                (item.variant.get("colour") or "").lower()
+                not in {colour.lower() for colour in edit.preferredColours}
+            ):
+                continue
+            filtered.append(item)
+
+        errors: list[str] = []
+        for edit in payload.remix.itemEdits:
+            if not edit.preferredColours:
+                continue
+            role = self._normalized_remix_role(edit.role)
+            if any(self._candidate_role(item) == role for item in filtered):
+                continue
+            shade = edit.preferredColours[0]
+            errors.append(
+                f"No {shade} {display_category(role)} fits your current budget and delivery date. "
+                "Try another shade or keep the existing piece."
+            )
+        return filtered, errors
 
     @staticmethod
     def _no_result_message(reason_code: str, occasion_name: str) -> str:
@@ -1213,11 +2085,25 @@ class RecommendationService:
                 "Matching stocked products exist, but no complete outfit can stay within "
                 "your selected budget."
             ),
+            "REQUIRED_ACCESSORY_UNAVAILABLE": (
+                "At least one selected accessory could not be satisfied with the current "
+                "stock, size, budget, and delivery filters."
+            ),
+            "REMIX_COLOUR_UNAVAILABLE": (
+                "A remix shade choice could not be satisfied with the current stock, size, "
+                "budget, and delivery filters."
+            ),
             "NO_VALID_TEMPLATE": (
                 "The catalogue has candidates, but no valid outfit template could be assembled."
             ),
         }
         return messages.get(reason_code, "No valid catalogue-backed recommendation was found.")
+
+    @staticmethod
+    def _signature_tuple(signature: str | None) -> tuple[str, ...]:
+        if not signature:
+            return ()
+        return tuple(sorted(part for part in signature.split("|") if part))
 
     def _no_result_suggestions(
         self,
@@ -1590,8 +2476,8 @@ class RecommendationService:
             if item.is_accessory and self._matches_preferred_colour(item.variant, preferred_colours)
         )
         if main_matches:
-            return 10 + accessory_matches
-        return accessory_matches
+            return 40 + (main_matches * 10) + accessory_matches
+        return accessory_matches * 2
 
     def _occasion_score(self, item: dict, occasion: str) -> int:
         formality = FORMALITY_SCORE.get(item.get("formalityLevel", "").lower(), 60)
@@ -1969,6 +2855,12 @@ class RecommendationService:
 
     @staticmethod
     def _accessory_category(item: dict) -> str | None:
+        category = canonical_accessory(item.get("category"))
+        if category in ACCESSORY_CATEGORY_SLUGS:
+            return category
+        subcategory = canonical_accessory(item.get("subcategory"))
+        if subcategory in ACCESSORY_CATEGORY_SLUGS:
+            return subcategory
         bucket = f"{item.get('category', '')} {item.get('subcategory', '')}".lower()
         for label, keywords in ACCESSORY_KEYWORD_MAP.items():
             if any(keyword in bucket for keyword in keywords):

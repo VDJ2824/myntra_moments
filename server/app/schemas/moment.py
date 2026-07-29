@@ -58,6 +58,9 @@ class MomentBase(BaseModel):
     productIds: list[str] = Field(default_factory=list)
     selectedSkus: list[str] = Field(default_factory=list)
     themeSnapshot: dict = Field(default_factory=dict)
+    status: str = Field(default="active", pattern="^(active|paused)$")
+    pausedAt: datetime | None = None
+    reactivatedAt: datetime | None = None
 
 
 class MomentPublic(MomentBase):
@@ -91,3 +94,69 @@ class MomentUpdateRequest(BaseModel):
 class MomentRecreateEnvelope(BaseModel):
     recommendation: dict
     warnings: list[str] = Field(default_factory=list)
+
+
+class MomentStatusUpdateRequest(BaseModel):
+    status: str = Field(pattern="^(active|paused)$")
+
+
+class MomentRemixContextItem(BaseModel):
+    slotId: str
+    sourceProductId: str
+    role: str
+    category: str
+    currentColour: str
+    availableColours: list[str] = Field(default_factory=list)
+    required: bool = False
+    image: dict | None = None
+    productName: str | None = None
+    brand: str | None = None
+    size: str | None = None
+    savedPrice: Decimal | None = None
+    currentPrice: Decimal | None = None
+    originalPrice: Decimal | None = None
+    estimatedDeliveryDate: date | None = None
+    deliveryStatus: DeliveryStatus | None = None
+    stockState: str | None = None
+
+
+class MomentRemixEnvelope(BaseModel):
+    moment: MomentPublic
+    remixItems: list[MomentRemixContextItem] = Field(default_factory=list)
+    draftSummary: dict = Field(default_factory=dict)
+
+
+class MomentRemixAlternative(BaseModel):
+    productId: str
+    selectedSku: str
+    productName: str
+    brand: str
+    category: str
+    role: str
+    colour: str
+    size: str
+    discountedPrice: Decimal
+    originalPrice: Decimal
+    averageRating: float = 0
+    image: dict | None = None
+    estimatedDeliveryDate: date | None = None
+    deliveryStatus: DeliveryStatus
+    deltaFromCurrent: Decimal
+
+
+class MomentRemixAlternativesEnvelope(BaseModel):
+    slotId: str
+    categoryScope: str
+    alternatives: list[MomentRemixAlternative] = Field(default_factory=list)
+
+
+class MomentRemixDraftItemUpdate(BaseModel):
+    slotId: str
+    action: str = Field(pattern="^(keep|remove|replace)$")
+    replacementProductId: str | None = None
+    replacementSku: str | None = None
+
+
+class MomentRemixSaveRequest(BaseModel):
+    confirmSave: bool = False
+    itemUpdates: list[MomentRemixDraftItemUpdate] = Field(default_factory=list)
